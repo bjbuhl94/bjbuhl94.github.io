@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-28T19:52:36.076845+00:00",
+  "updatedAt": "2026-11-28T20:33:38.730000+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 39,
     "losses": 21,
-    "pending": 0,
-    "total": 60,
+    "pending": 1,
+    "total": 61,
     "units": 11.07,
     "unitSizeDollars": 10.0,
     "dollarPnl": 110.7
@@ -40,8 +40,8 @@
     "NBA": {
       "wins": 11,
       "losses": 10,
-      "pending": 0,
-      "total": 21,
+      "pending": 1,
+      "total": 22,
       "units": -1.06,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.6
@@ -102,153 +102,21 @@
     }
   },
   "teams": {
-    "CFB": {
-      "West Virginia": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.88,
-        "dollarPnl": 8.8,
-        "staked": 88658.55,
-        "winRate": 100.0,
-        "picks": [
-          "West Virginia (+25.5) (W)"
-        ]
-      },
-      "Miami (OH)": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 2.18,
-        "dollarPnl": 21.8,
-        "staked": 21208.52,
-        "winRate": 100.0,
-        "picks": [
-          "Miami (OH) ML (W)"
-        ]
-      },
-      "Arkansas State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 17098.58,
-        "winRate": 0.0,
-        "picks": [
-          "Arkansas State (+17.5) (L)"
-        ]
-      },
-      "LSU": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 19345.72,
-        "winRate": 0.0,
-        "picks": [
-          "LSU ML (L)"
-        ]
-      },
-      "New Mexico State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 30357.56,
-        "winRate": 0.0,
-        "picks": [
-          "New Mexico State (+2.5) (L)"
-        ]
-      },
-      "CFB Totals (Over/Under)": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 30290.89,
-        "winRate": 100.0,
-        "picks": [
-          "Over 47.5 (W)"
-        ]
-      },
-      "Baylor": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 117545.96,
-        "winRate": 0.0,
-        "picks": [
-          "Baylor (+4.5) (L)"
-        ]
-      },
-      "Wake Forest": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 15542.56,
-        "winRate": 100.0,
-        "picks": [
-          "Wake Forest (-19.5) (W)"
-        ]
-      },
-      "Nebraska": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.51,
-        "dollarPnl": 15.1,
-        "staked": 44797.3,
-        "winRate": 100.0,
-        "picks": [
-          "Nebraska ML (W)"
-        ]
-      },
-      "Boise State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 25250.59,
-        "winRate": 0.0,
-        "picks": [
-          "Boise State (-18.5) (L)"
-        ]
-      },
-      "Air Force": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 15042.29,
-        "winRate": 100.0,
-        "picks": [
-          "Air Force (-21.5) (W)"
-        ]
-      },
-      "Central Michigan": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 45309.2,
-        "winRate": 0.0,
-        "picks": [
-          "Central Michigan (+2.5) (L)"
-        ]
-      }
-    },
     "NBA": {
+      "Magic": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 1,
+        "units": -0.09,
+        "dollarPnl": -0.9,
+        "staked": 208097.34,
+        "winRate": 50.0,
+        "picks": [
+          "Magic ML (OPEN)",
+          "Magic (+1.5) (L)",
+          "Magic (-4.5) (W)"
+        ]
+      },
       "Trail Blazers": {
         "wins": 1,
         "losses": 0,
@@ -271,19 +139,6 @@
         "winRate": 100.0,
         "picks": [
           "76ers ML (W)"
-        ]
-      },
-      "Magic": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.09,
-        "dollarPnl": -0.9,
-        "staked": 162880.74,
-        "winRate": 50.0,
-        "picks": [
-          "Magic (+1.5) (L)",
-          "Magic (-4.5) (W)"
         ]
       },
       "Jazz": {
@@ -444,6 +299,152 @@
         "winRate": 0.0,
         "picks": [
           "Clippers (+2.5) (L)"
+        ]
+      }
+    },
+    "CFB": {
+      "West Virginia": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.88,
+        "dollarPnl": 8.8,
+        "staked": 88658.55,
+        "winRate": 100.0,
+        "picks": [
+          "West Virginia (+25.5) (W)"
+        ]
+      },
+      "Miami (OH)": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 2.18,
+        "dollarPnl": 21.8,
+        "staked": 21208.52,
+        "winRate": 100.0,
+        "picks": [
+          "Miami (OH) ML (W)"
+        ]
+      },
+      "Arkansas State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 17098.58,
+        "winRate": 0.0,
+        "picks": [
+          "Arkansas State (+17.5) (L)"
+        ]
+      },
+      "LSU": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 19345.72,
+        "winRate": 0.0,
+        "picks": [
+          "LSU ML (L)"
+        ]
+      },
+      "New Mexico State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 30357.56,
+        "winRate": 0.0,
+        "picks": [
+          "New Mexico State (+2.5) (L)"
+        ]
+      },
+      "CFB Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 30290.89,
+        "winRate": 100.0,
+        "picks": [
+          "Over 47.5 (W)"
+        ]
+      },
+      "Baylor": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 117545.96,
+        "winRate": 0.0,
+        "picks": [
+          "Baylor (+4.5) (L)"
+        ]
+      },
+      "Wake Forest": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 15542.56,
+        "winRate": 100.0,
+        "picks": [
+          "Wake Forest (-19.5) (W)"
+        ]
+      },
+      "Nebraska": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.51,
+        "dollarPnl": 15.1,
+        "staked": 44797.3,
+        "winRate": 100.0,
+        "picks": [
+          "Nebraska ML (W)"
+        ]
+      },
+      "Boise State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 25250.59,
+        "winRate": 0.0,
+        "picks": [
+          "Boise State (-18.5) (L)"
+        ]
+      },
+      "Air Force": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 15042.29,
+        "winRate": 100.0,
+        "picks": [
+          "Air Force (-21.5) (W)"
+        ]
+      },
+      "Central Michigan": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 45309.2,
+        "winRate": 0.0,
+        "picks": [
+          "Central Michigan (+2.5) (L)"
         ]
       }
     },
@@ -723,9 +724,130 @@
       }
     }
   },
-  "activePicks": [],
+  "activePicks": [
+    {
+      "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
+      "sport": "NBA",
+      "eventSlug": "nba-orl-was-2026-11-28",
+      "eventTitle": "Magic vs. Wizards",
+      "family": "TEAM",
+      "side": "Magic",
+      "pickLabel": "Magic ML",
+      "primaryTitle": "Magic vs. Wizards",
+      "tier": 0,
+      "tierLabel": "2 Top NBA Sharps Aligned (97% Conviction)",
+      "nAligned": 3,
+      "totalStake": 45216.5967,
+      "avgEntry": 0.6088251982956072,
+      "curPrice": 0.6296224749816254,
+      "convictionPct": 97.2,
+      "startEt": "5:00 PM ET",
+      "alignedNames": [
+        "keeptheblueflagflyinghigh",
+        "Multicoloured-Serf",
+        "darkumbreon88"
+      ],
+      "whaleDetails": [
+        {
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 27427.6887,
+          "avgPrice": 0.624174023534473,
+          "pickLabel": "Magic ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 9924.1151,
+          "avgPrice": 0.5813238531463626,
+          "pickLabel": "Magic ML"
+        },
+        {
+          "name": "darkumbreon88",
+          "netCost": 7864.7929,
+          "avgPrice": 0.59,
+          "pickLabel": "Magic ML"
+        }
+      ],
+      "exitWarned": false,
+      "alertedAt": "2026-11-28T20:33:31.505985+00:00",
+      "fanduelOdds": "-194",
+      "fanduelOddsInt": -194,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-194",
+      "polyOdds": "-170",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 3.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    }
+  ],
   "activeExitWarnings": [],
   "picks": [
+    {
+      "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
+      "sport": "NBA",
+      "eventSlug": "nba-orl-was-2026-11-28",
+      "eventTitle": "Magic vs. Wizards",
+      "family": "TEAM",
+      "side": "Magic",
+      "pickLabel": "Magic ML",
+      "primaryTitle": "Magic vs. Wizards",
+      "tier": 0,
+      "tierLabel": "2 Top NBA Sharps Aligned (97% Conviction)",
+      "nAligned": 3,
+      "totalStake": 45216.5967,
+      "avgEntry": 0.6088251982956072,
+      "curPrice": 0.6296224749816254,
+      "convictionPct": 97.2,
+      "startEt": "5:00 PM ET",
+      "alignedNames": [
+        "keeptheblueflagflyinghigh",
+        "Multicoloured-Serf",
+        "darkumbreon88"
+      ],
+      "whaleDetails": [
+        {
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 27427.6887,
+          "avgPrice": 0.624174023534473,
+          "pickLabel": "Magic ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 9924.1151,
+          "avgPrice": 0.5813238531463626,
+          "pickLabel": "Magic ML"
+        },
+        {
+          "name": "darkumbreon88",
+          "netCost": 7864.7929,
+          "avgPrice": 0.59,
+          "pickLabel": "Magic ML"
+        }
+      ],
+      "exitWarned": false,
+      "alertedAt": "2026-11-28T20:33:31.505985+00:00",
+      "fanduelOdds": "-194",
+      "fanduelOddsInt": -194,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-194",
+      "polyOdds": "-170",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 3.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
     {
       "signalKey": "cfb-wvir-utah-2026-11-27::TEAM::West Virginia",
       "sport": "CFB",
