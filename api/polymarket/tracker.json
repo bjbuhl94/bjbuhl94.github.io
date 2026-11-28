@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-28T23:11:20.431696+00:00",
+  "updatedAt": "2026-11-28T23:48:57.182252+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 39,
     "losses": 21,
-    "pending": 3,
-    "total": 63,
+    "pending": 4,
+    "total": 64,
     "units": 11.07,
     "unitSizeDollars": 10.0,
     "dollarPnl": 110.7
@@ -49,8 +49,8 @@
     "NHL": {
       "wins": 5,
       "losses": 2,
-      "pending": 1,
-      "total": 8,
+      "pending": 2,
+      "total": 9,
       "units": 1.96,
       "unitSizeDollars": 10.0,
       "dollarPnl": 19.6
@@ -102,6 +102,94 @@
     }
   },
   "teams": {
+    "NHL": {
+      "Predators": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 66591.67,
+        "winRate": 0.0,
+        "picks": [
+          "Predators ML (OPEN)"
+        ]
+      },
+      "Avalanche": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.94,
+        "dollarPnl": 9.4,
+        "staked": 72199.42,
+        "winRate": 100.0,
+        "picks": [
+          "Avalanche ML (OPEN)",
+          "Avalanche ML (W)"
+        ]
+      },
+      "Hurricanes": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.99,
+        "dollarPnl": 19.9,
+        "staked": 169173.02,
+        "winRate": 100.0,
+        "picks": [
+          "Hurricanes ML (W)",
+          "Hurricanes (-1.5) (W)"
+        ]
+      },
+      "NHL Totals (Over/Under)": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 36288.5,
+        "winRate": 0.0,
+        "picks": [
+          "Under 6.5 (L)"
+        ]
+      },
+      "Maple Leafs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 50801.08,
+        "winRate": 0.0,
+        "picks": [
+          "Maple Leafs ML (L)"
+        ]
+      },
+      "Red Wings": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.44,
+        "dollarPnl": 4.4,
+        "staked": 22397.6,
+        "winRate": 100.0,
+        "picks": [
+          "Red Wings (+1.5) (W)"
+        ]
+      },
+      "Kraken": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.59,
+        "dollarPnl": 5.9,
+        "staked": 44922.6,
+        "winRate": 100.0,
+        "picks": [
+          "Kraken ML (W)"
+        ]
+      }
+    },
     "CFB": {
       "Vanderbilt": {
         "wins": 0,
@@ -109,7 +197,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 30413.64,
+        "staked": 42013.56,
         "winRate": 0.0,
         "picks": [
           "Vanderbilt (+13.5) (OPEN)"
@@ -257,82 +345,6 @@
         "winRate": 0.0,
         "picks": [
           "Central Michigan (+2.5) (L)"
-        ]
-      }
-    },
-    "NHL": {
-      "Avalanche": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 1,
-        "units": 0.94,
-        "dollarPnl": 9.4,
-        "staked": 72199.42,
-        "winRate": 100.0,
-        "picks": [
-          "Avalanche ML (OPEN)",
-          "Avalanche ML (W)"
-        ]
-      },
-      "Hurricanes": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.99,
-        "dollarPnl": 19.9,
-        "staked": 169173.02,
-        "winRate": 100.0,
-        "picks": [
-          "Hurricanes ML (W)",
-          "Hurricanes (-1.5) (W)"
-        ]
-      },
-      "NHL Totals (Over/Under)": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 36288.5,
-        "winRate": 0.0,
-        "picks": [
-          "Under 6.5 (L)"
-        ]
-      },
-      "Maple Leafs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 50801.08,
-        "winRate": 0.0,
-        "picks": [
-          "Maple Leafs ML (L)"
-        ]
-      },
-      "Red Wings": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.44,
-        "dollarPnl": 4.4,
-        "staked": 22397.6,
-        "winRate": 100.0,
-        "picks": [
-          "Red Wings (+1.5) (W)"
-        ]
-      },
-      "Kraken": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.59,
-        "dollarPnl": 5.9,
-        "staked": 44922.6,
-        "winRate": 100.0,
-        "picks": [
-          "Kraken ML (W)"
         ]
       }
     },
@@ -799,6 +811,46 @@
       "dollarPnl": 0.0
     },
     {
+      "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
+      "sport": "NHL",
+      "eventSlug": "nhl-nsh-det-2026-11-28",
+      "eventTitle": "Predators vs. Red Wings",
+      "family": "TEAM",
+      "side": "Predators",
+      "pickLabel": "Predators ML",
+      "primaryTitle": "Predators vs. Red Wings",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 2.0,
+      "recommendedDollars": 20.0,
+      "nAligned": 3,
+      "totalStake": 66591.67,
+      "avgEntry": 0.4998,
+      "curPrice": 0.525,
+      "fanduelOdds": "-120",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-120",
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.0,
+      "polyUnitsPnl": null,
+      "convictionPct": 80.0,
+      "startEt": "7:00 PM ET",
+      "alignedNames": [
+        "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+        "Multicoloured-Serf",
+        "nigiri99"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-28T23:48:30.657088+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
+    {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
       "sport": "CFB",
       "eventSlug": "cfb-tenn-vand-2026-11-28",
@@ -812,9 +864,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 30413.64,
+      "totalStake": 42013.56,
       "avgEntry": 0.4951,
-      "curPrice": 0.495,
+      "curPrice": 0.475,
       "fanduelOdds": "-112",
       "bestBook": "DraftKings",
       "bestBookOdds": "-110",
@@ -826,8 +878,8 @@
       "startEt": "7:00 PM ET",
       "alignedNames": [
         "bands1",
-        "Multicoloured-Serf",
-        "primm"
+        "primm",
+        "Multicoloured-Serf"
       ],
       "exitWarned": false,
       "countsTowardRecord": true,
@@ -883,6 +935,46 @@
   "activeExitWarnings": [],
   "picks": [
     {
+      "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
+      "sport": "NHL",
+      "eventSlug": "nhl-nsh-det-2026-11-28",
+      "eventTitle": "Predators vs. Red Wings",
+      "family": "TEAM",
+      "side": "Predators",
+      "pickLabel": "Predators ML",
+      "primaryTitle": "Predators vs. Red Wings",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 2.0,
+      "recommendedDollars": 20.0,
+      "nAligned": 3,
+      "totalStake": 66591.67,
+      "avgEntry": 0.4998,
+      "curPrice": 0.525,
+      "fanduelOdds": "-120",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-120",
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.0,
+      "polyUnitsPnl": null,
+      "convictionPct": 80.0,
+      "startEt": "7:00 PM ET",
+      "alignedNames": [
+        "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+        "Multicoloured-Serf",
+        "nigiri99"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-28T23:48:30.657088+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
+    {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
       "sport": "CFB",
       "eventSlug": "cfb-tenn-vand-2026-11-28",
@@ -896,9 +988,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 30413.64,
+      "totalStake": 42013.56,
       "avgEntry": 0.4951,
-      "curPrice": 0.495,
+      "curPrice": 0.475,
       "fanduelOdds": "-112",
       "bestBook": "DraftKings",
       "bestBookOdds": "-110",
@@ -910,8 +1002,8 @@
       "startEt": "7:00 PM ET",
       "alignedNames": [
         "bands1",
-        "Multicoloured-Serf",
-        "primm"
+        "primm",
+        "Multicoloured-Serf"
       ],
       "exitWarned": false,
       "countsTowardRecord": true,
