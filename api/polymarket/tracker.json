@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-28T21:14:23.202248+00:00",
+  "updatedAt": "2026-11-28T21:26:45.047912+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 39,
     "losses": 21,
-    "pending": 1,
-    "total": 61,
+    "pending": 2,
+    "total": 62,
     "units": 11.07,
     "unitSizeDollars": 10.0,
     "dollarPnl": 110.7
@@ -49,8 +49,8 @@
     "NHL": {
       "wins": 5,
       "losses": 2,
-      "pending": 0,
-      "total": 7,
+      "pending": 1,
+      "total": 8,
       "units": 1.96,
       "unitSizeDollars": 10.0,
       "dollarPnl": 19.6
@@ -102,6 +102,82 @@
     }
   },
   "teams": {
+    "NHL": {
+      "Avalanche": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.94,
+        "dollarPnl": 9.4,
+        "staked": 72199.42,
+        "winRate": 100.0,
+        "picks": [
+          "Avalanche ML (OPEN)",
+          "Avalanche ML (W)"
+        ]
+      },
+      "Hurricanes": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.99,
+        "dollarPnl": 19.9,
+        "staked": 169173.02,
+        "winRate": 100.0,
+        "picks": [
+          "Hurricanes ML (W)",
+          "Hurricanes (-1.5) (W)"
+        ]
+      },
+      "NHL Totals (Over/Under)": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 36288.5,
+        "winRate": 0.0,
+        "picks": [
+          "Under 6.5 (L)"
+        ]
+      },
+      "Maple Leafs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 50801.08,
+        "winRate": 0.0,
+        "picks": [
+          "Maple Leafs ML (L)"
+        ]
+      },
+      "Red Wings": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.44,
+        "dollarPnl": 4.4,
+        "staked": 22397.6,
+        "winRate": 100.0,
+        "picks": [
+          "Red Wings (+1.5) (W)"
+        ]
+      },
+      "Kraken": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.59,
+        "dollarPnl": 5.9,
+        "staked": 44922.6,
+        "winRate": 100.0,
+        "picks": [
+          "Kraken ML (W)"
+        ]
+      }
+    },
     "NBA": {
       "Magic": {
         "wins": 1,
@@ -109,7 +185,7 @@
         "pending": 1,
         "units": -0.09,
         "dollarPnl": -0.9,
-        "staked": 208097.34,
+        "staked": 259448.19,
         "winRate": 50.0,
         "picks": [
           "Magic ML (OPEN)",
@@ -475,81 +551,6 @@
         ]
       }
     },
-    "NHL": {
-      "Hurricanes": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.99,
-        "dollarPnl": 19.9,
-        "staked": 169173.02,
-        "winRate": 100.0,
-        "picks": [
-          "Hurricanes ML (W)",
-          "Hurricanes (-1.5) (W)"
-        ]
-      },
-      "NHL Totals (Over/Under)": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 36288.5,
-        "winRate": 0.0,
-        "picks": [
-          "Under 6.5 (L)"
-        ]
-      },
-      "Maple Leafs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 50801.08,
-        "winRate": 0.0,
-        "picks": [
-          "Maple Leafs ML (L)"
-        ]
-      },
-      "Red Wings": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.44,
-        "dollarPnl": 4.4,
-        "staked": 22397.6,
-        "winRate": 100.0,
-        "picks": [
-          "Red Wings (+1.5) (W)"
-        ]
-      },
-      "Avalanche": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.94,
-        "dollarPnl": 9.4,
-        "staked": 56229.33,
-        "winRate": 100.0,
-        "picks": [
-          "Avalanche ML (W)"
-        ]
-      },
-      "Kraken": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.59,
-        "dollarPnl": 5.9,
-        "staked": 44922.6,
-        "winRate": 100.0,
-        "picks": [
-          "Kraken ML (W)"
-        ]
-      }
-    },
     "NFL": {
       "Rams": {
         "wins": 1,
@@ -735,29 +736,29 @@
       "pickLabel": "Magic ML",
       "primaryTitle": "Magic vs. Wizards",
       "tier": 0,
-      "tierLabel": "2 Top NBA Sharps Aligned (97% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (96% Conviction)",
       "nAligned": 3,
-      "totalStake": 45216.5967,
+      "totalStake": 96567.44709999999,
       "avgEntry": 0.6088251982956072,
-      "curPrice": 0.6296224749816254,
-      "convictionPct": 97.2,
+      "curPrice": 0.6498245087344762,
+      "convictionPct": 95.8,
       "startEt": "5:00 PM ET",
       "alignedNames": [
+        "robloxgamblemaster-2008-10-18",
         "keeptheblueflagflyinghigh",
-        "Multicoloured-Serf",
         "darkumbreon88"
       ],
       "whaleDetails": [
         {
-          "name": "keeptheblueflagflyinghigh",
-          "netCost": 27427.6887,
-          "avgPrice": 0.624174023534473,
+          "name": "robloxgamblemaster-2008-10-18",
+          "netCost": 52457.0625,
+          "avgPrice": 0.6699,
           "pickLabel": "Magic ML"
         },
         {
-          "name": "Multicoloured-Serf",
-          "netCost": 9924.1151,
-          "avgPrice": 0.5813238531463626,
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 36245.5917,
+          "avgPrice": 0.5988060220252936,
           "pickLabel": "Magic ML"
         },
         {
@@ -771,11 +772,11 @@
       "alertedAt": "2026-11-28T20:33:31.505985+00:00",
       "fanduelOdds": "-194",
       "fanduelOddsInt": -194,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "-194",
-      "polyOdds": "-170",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-222",
+      "polyOdds": "-186",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 3.0,
+      "polySavesVigPct": 4.0,
       "recommendedUnits": 2.0,
       "status": "PENDING",
       "won": null,
@@ -784,10 +785,92 @@
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0
+    },
+    {
+      "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
+      "sport": "NHL",
+      "eventSlug": "nhl-sj-col-2026-11-28",
+      "eventTitle": "Sharks vs. Avalanche",
+      "family": "TEAM",
+      "side": "Avalanche",
+      "pickLabel": "Avalanche ML",
+      "primaryTitle": "Sharks vs. Avalanche",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 10.0,
+      "nAligned": 4,
+      "totalStake": 15970.09,
+      "avgEntry": 0.6779,
+      "curPrice": 0.665,
+      "fanduelOdds": "-235",
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-235",
+      "polyOdds": "-199",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 3.6,
+      "polyUnitsPnl": null,
+      "convictionPct": 81.0,
+      "startEt": "9:00 PM ET",
+      "alignedNames": [
+        "keeptheblueflagflyinghigh",
+        "AnonymousUsername",
+        "nigiri99",
+        "HomeRunHazard"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-28T21:26:38.915423+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
     }
   ],
   "activeExitWarnings": [],
   "picks": [
+    {
+      "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
+      "sport": "NHL",
+      "eventSlug": "nhl-sj-col-2026-11-28",
+      "eventTitle": "Sharks vs. Avalanche",
+      "family": "TEAM",
+      "side": "Avalanche",
+      "pickLabel": "Avalanche ML",
+      "primaryTitle": "Sharks vs. Avalanche",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 10.0,
+      "nAligned": 4,
+      "totalStake": 15970.09,
+      "avgEntry": 0.6779,
+      "curPrice": 0.665,
+      "fanduelOdds": "-235",
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-235",
+      "polyOdds": "-199",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 3.6,
+      "polyUnitsPnl": null,
+      "convictionPct": 81.0,
+      "startEt": "9:00 PM ET",
+      "alignedNames": [
+        "keeptheblueflagflyinghigh",
+        "AnonymousUsername",
+        "nigiri99",
+        "HomeRunHazard"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-28T21:26:38.915423+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
     {
       "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
       "sport": "NBA",
@@ -798,29 +881,29 @@
       "pickLabel": "Magic ML",
       "primaryTitle": "Magic vs. Wizards",
       "tier": 0,
-      "tierLabel": "2 Top NBA Sharps Aligned (97% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (96% Conviction)",
       "nAligned": 3,
-      "totalStake": 45216.5967,
+      "totalStake": 96567.44709999999,
       "avgEntry": 0.6088251982956072,
-      "curPrice": 0.6296224749816254,
-      "convictionPct": 97.2,
+      "curPrice": 0.6498245087344762,
+      "convictionPct": 95.8,
       "startEt": "5:00 PM ET",
       "alignedNames": [
+        "robloxgamblemaster-2008-10-18",
         "keeptheblueflagflyinghigh",
-        "Multicoloured-Serf",
         "darkumbreon88"
       ],
       "whaleDetails": [
         {
-          "name": "keeptheblueflagflyinghigh",
-          "netCost": 27427.6887,
-          "avgPrice": 0.624174023534473,
+          "name": "robloxgamblemaster-2008-10-18",
+          "netCost": 52457.0625,
+          "avgPrice": 0.6699,
           "pickLabel": "Magic ML"
         },
         {
-          "name": "Multicoloured-Serf",
-          "netCost": 9924.1151,
-          "avgPrice": 0.5813238531463626,
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 36245.5917,
+          "avgPrice": 0.5988060220252936,
           "pickLabel": "Magic ML"
         },
         {
@@ -834,11 +917,11 @@
       "alertedAt": "2026-11-28T20:33:31.505985+00:00",
       "fanduelOdds": "-194",
       "fanduelOddsInt": -194,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "-194",
-      "polyOdds": "-170",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-222",
+      "polyOdds": "-186",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 3.0,
+      "polySavesVigPct": 4.0,
       "recommendedUnits": 2.0,
       "status": "PENDING",
       "won": null,
