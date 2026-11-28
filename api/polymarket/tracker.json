@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-28T22:15:29.748438+00:00",
+  "updatedAt": "2026-11-28T22:16:19.198056+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -802,7 +802,7 @@
       "nAligned": 4,
       "totalStake": 15970.09,
       "avgEntry": 0.6779,
-      "curPrice": 0.665,
+      "curPrice": 0.6233,
       "fanduelOdds": "-235",
       "bestBook": "FanDuel",
       "bestBookOdds": "-235",
@@ -846,7 +846,7 @@
       "nAligned": 4,
       "totalStake": 15970.09,
       "avgEntry": 0.6779,
-      "curPrice": 0.665,
+      "curPrice": 0.6233,
       "fanduelOdds": "-235",
       "bestBook": "FanDuel",
       "bestBookOdds": "-235",
