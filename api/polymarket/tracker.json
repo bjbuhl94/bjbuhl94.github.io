@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T02:48:57.138026+00:00",
+  "updatedAt": "2026-11-29T02:50:03.406007+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 47219.88,
+        "staked": 47607.25,
         "winRate": 0.0,
         "picks": [
           "Utah State (+4.5) (OPEN)"
@@ -917,9 +917,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 2,
-      "totalStake": 47219.88,
+      "totalStake": 47607.25,
       "avgEntry": 0.3967,
-      "curPrice": 0.3968,
+      "curPrice": 0.4774,
       "fanduelOdds": "-115",
       "bestBook": "FanDuel",
       "bestBookOdds": "+116",
@@ -1000,9 +1000,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 2,
-      "totalStake": 47219.88,
+      "totalStake": 47607.25,
       "avgEntry": 0.3967,
-      "curPrice": 0.3968,
+      "curPrice": 0.4774,
       "fanduelOdds": "-115",
       "bestBook": "FanDuel",
       "bestBookOdds": "+116",
