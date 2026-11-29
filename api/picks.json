@@ -38,25 +38,6 @@
     "status": "moved"
   },
   {
-    "id": "nfl-hybrid-2026.7-8cd6ef5d5579764401e9f3a427674775-spreads-Jacksonville Jaguars--14.5",
-    "market": "spread",
-    "title": "Jacksonville Jaguars -14.5",
-    "selection": "Jacksonville Jaguars -14.5",
-    "line": "Jacksonville Jaguars -14.5",
-    "game": "Tennessee Titans at Jacksonville Jaguars",
-    "kickoff": "2026-11-29T18:00:00.000Z",
-    "confidence": 56.0,
-    "odds": -104,
-    "impliedProbability": 51.0,
-    "edge": 5.0,
-    "recommendedUnits": 1.0,
-    "recommendedDollars": 10.0,
-    "rationale": "Previously qualified on Telegram at Jacksonville Jaguars -14.5 (-104), but current lines/inputs moved past the model gate. Tracked here for reference only \u2014 only picks still qualified at kickoff count toward the official record.",
-    "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-11-29T17:59:39.727Z",
-    "status": "moved"
-  },
-  {
     "id": "nfl-hybrid-2026.7-731be27fa505fc564d3103662ca68f52-spreads-New England Patriots-1.5",
     "market": "spread",
     "title": "New England Patriots +1.5",
@@ -72,7 +53,7 @@
     "recommendedDollars": 10.0,
     "rationale": "Previously qualified on Telegram at New England Patriots +1.5 (-115), but current lines/inputs moved past the model gate. Tracked here for reference only \u2014 only picks still qualified at kickoff count toward the official record.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-11-29T18:48:46.901Z",
+    "updatedAt": "2026-11-29T20:40:32.350Z",
     "status": "moved"
   },
   {
@@ -91,7 +72,7 @@
     "recommendedDollars": 20.0,
     "rationale": "Previously qualified on Telegram at Washington Commanders -6.5 (-118), but current lines/inputs moved past the model gate. Tracked here for reference only \u2014 only picks still qualified at kickoff count toward the official record.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-11-29T18:48:46.901Z",
+    "updatedAt": "2026-11-29T20:40:32.350Z",
     "status": "moved"
   },
   {

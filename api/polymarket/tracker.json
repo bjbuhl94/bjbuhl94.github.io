@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T20:38:54.238067+00:00",
+  "updatedAt": "2026-11-29T20:40:38.935853+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -4036,17 +4036,17 @@
       "name": "NFL Pick Model",
       "isModel": true,
       "badge": "\ud83e\udd16",
-      "wins": 54,
+      "wins": 55,
       "losses": 24,
       "pushes": 2,
-      "units": 18.26,
+      "units": 19.15,
       "staked": 0.0,
       "dollarPnl": 0.0,
-      "unitDollarPnl": 182.6,
-      "NFL_w": 54,
+      "unitDollarPnl": 191.5,
+      "NFL_w": 55,
       "NFL_l": 24,
       "NFL_p": 2,
-      "NFL_u": 18.26,
+      "NFL_u": 19.15,
       "NBA_w": 0,
       "NBA_l": 0,
       "NBA_u": 0.0,
@@ -5135,7 +5135,7 @@
   },
   "doubleLockParlays": {
     "unitSizeDollars": 10.0,
-    "updatedAt": "2026-11-29T00:29:53.094112+00:00",
+    "updatedAt": "2026-11-29T20:40:32.449929+00:00",
     "summary": {
       "wins": 0,
       "losses": 0,
@@ -5195,7 +5195,7 @@
             "trueProb": 0.5855,
             "kickoffIso": "2026-11-29T18:00:00+00:00",
             "startEt": "1:00 PM ET",
-            "result": null
+            "result": "WIN"
           }
         ]
       }
