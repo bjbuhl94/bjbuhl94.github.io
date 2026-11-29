@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T01:16:18.309671+00:00",
+  "updatedAt": "2026-11-29T01:52:26.168034+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 40,
     "losses": 21,
-    "pending": 4,
-    "total": 65,
+    "pending": 5,
+    "total": 66,
     "units": 12.11,
     "unitSizeDollars": 10.0,
     "dollarPnl": 121.1
@@ -58,8 +58,8 @@
     "CFB": {
       "wins": 6,
       "losses": 6,
-      "pending": 1,
-      "total": 13,
+      "pending": 2,
+      "total": 14,
       "units": 1.3,
       "unitSizeDollars": 10.0,
       "dollarPnl": 13.0
@@ -102,6 +102,176 @@
     }
   },
   "teams": {
+    "CFB": {
+      "Utah State": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 47219.88,
+        "winRate": 0.0,
+        "picks": [
+          "Utah State (+4.5) (OPEN)"
+        ]
+      },
+      "Vanderbilt": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 61164.78,
+        "winRate": 0.0,
+        "picks": [
+          "Vanderbilt (+13.5) (OPEN)"
+        ]
+      },
+      "West Virginia": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.88,
+        "dollarPnl": 8.8,
+        "staked": 88658.55,
+        "winRate": 100.0,
+        "picks": [
+          "West Virginia (+25.5) (W)"
+        ]
+      },
+      "Miami (OH)": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 2.18,
+        "dollarPnl": 21.8,
+        "staked": 21208.52,
+        "winRate": 100.0,
+        "picks": [
+          "Miami (OH) ML (W)"
+        ]
+      },
+      "Arkansas State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 17098.58,
+        "winRate": 0.0,
+        "picks": [
+          "Arkansas State (+17.5) (L)"
+        ]
+      },
+      "LSU": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 19345.72,
+        "winRate": 0.0,
+        "picks": [
+          "LSU ML (L)"
+        ]
+      },
+      "New Mexico State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 30357.56,
+        "winRate": 0.0,
+        "picks": [
+          "New Mexico State (+2.5) (L)"
+        ]
+      },
+      "CFB Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 30290.89,
+        "winRate": 100.0,
+        "picks": [
+          "Over 47.5 (W)"
+        ]
+      },
+      "Baylor": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 117545.96,
+        "winRate": 0.0,
+        "picks": [
+          "Baylor (+4.5) (L)"
+        ]
+      },
+      "Wake Forest": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 15542.56,
+        "winRate": 100.0,
+        "picks": [
+          "Wake Forest (-19.5) (W)"
+        ]
+      },
+      "Nebraska": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.51,
+        "dollarPnl": 15.1,
+        "staked": 44797.3,
+        "winRate": 100.0,
+        "picks": [
+          "Nebraska ML (W)"
+        ]
+      },
+      "Boise State": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 25250.59,
+        "winRate": 0.0,
+        "picks": [
+          "Boise State (-18.5) (L)"
+        ]
+      },
+      "Air Force": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 15042.29,
+        "winRate": 100.0,
+        "picks": [
+          "Air Force (-21.5) (W)"
+        ]
+      },
+      "Central Michigan": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 45309.2,
+        "winRate": 0.0,
+        "picks": [
+          "Central Michigan (+2.5) (L)"
+        ]
+      }
+    },
     "NFL": {
       "Browns": {
         "wins": 1,
@@ -361,164 +531,6 @@
         "winRate": 100.0,
         "picks": [
           "Kraken ML (W)"
-        ]
-      }
-    },
-    "CFB": {
-      "Vanderbilt": {
-        "wins": 0,
-        "losses": 0,
-        "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
-        "staked": 61164.78,
-        "winRate": 0.0,
-        "picks": [
-          "Vanderbilt (+13.5) (OPEN)"
-        ]
-      },
-      "West Virginia": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.88,
-        "dollarPnl": 8.8,
-        "staked": 88658.55,
-        "winRate": 100.0,
-        "picks": [
-          "West Virginia (+25.5) (W)"
-        ]
-      },
-      "Miami (OH)": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 2.18,
-        "dollarPnl": 21.8,
-        "staked": 21208.52,
-        "winRate": 100.0,
-        "picks": [
-          "Miami (OH) ML (W)"
-        ]
-      },
-      "Arkansas State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 17098.58,
-        "winRate": 0.0,
-        "picks": [
-          "Arkansas State (+17.5) (L)"
-        ]
-      },
-      "LSU": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 19345.72,
-        "winRate": 0.0,
-        "picks": [
-          "LSU ML (L)"
-        ]
-      },
-      "New Mexico State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 30357.56,
-        "winRate": 0.0,
-        "picks": [
-          "New Mexico State (+2.5) (L)"
-        ]
-      },
-      "CFB Totals (Over/Under)": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 30290.89,
-        "winRate": 100.0,
-        "picks": [
-          "Over 47.5 (W)"
-        ]
-      },
-      "Baylor": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 117545.96,
-        "winRate": 0.0,
-        "picks": [
-          "Baylor (+4.5) (L)"
-        ]
-      },
-      "Wake Forest": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 15542.56,
-        "winRate": 100.0,
-        "picks": [
-          "Wake Forest (-19.5) (W)"
-        ]
-      },
-      "Nebraska": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.51,
-        "dollarPnl": 15.1,
-        "staked": 44797.3,
-        "winRate": 100.0,
-        "picks": [
-          "Nebraska ML (W)"
-        ]
-      },
-      "Boise State": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 25250.59,
-        "winRate": 0.0,
-        "picks": [
-          "Boise State (-18.5) (L)"
-        ]
-      },
-      "Air Force": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 15042.29,
-        "winRate": 100.0,
-        "picks": [
-          "Air Force (-21.5) (W)"
-        ]
-      },
-      "Central Michigan": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 45309.2,
-        "winRate": 0.0,
-        "picks": [
-          "Central Michigan (+2.5) (L)"
         ]
       }
     },
@@ -798,10 +810,10 @@
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
-      "bestBookOdds": "-260",
+      "bestBookOdds": "-255",
       "polyOdds": "-176",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.5,
+      "polySavesVigPct": 8.1,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
@@ -892,6 +904,45 @@
       "dollarPnl": 0.0
     },
     {
+      "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
+      "sport": "CFB",
+      "eventSlug": "cfb-txst-utahst-2026-11-28",
+      "eventTitle": "Texas State vs. Utah State",
+      "family": "TEAM",
+      "side": "Utah State",
+      "pickLabel": "Utah State (+4.5)",
+      "primaryTitle": "Spread: Texas State (-4.5)",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 10.0,
+      "nAligned": 2,
+      "totalStake": 47219.88,
+      "avgEntry": 0.3967,
+      "curPrice": 0.3968,
+      "fanduelOdds": "-115",
+      "bestBook": "FanDuel",
+      "bestBookOdds": "+116",
+      "polyOdds": "+152",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 6.6,
+      "polyUnitsPnl": null,
+      "convictionPct": 81.0,
+      "startEt": "9:30 PM ET",
+      "alignedNames": [
+        "primm",
+        "bands1"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-29T01:52:19.260849+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
+    {
       "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
       "sport": "NHL",
       "eventSlug": "nhl-sj-col-2026-11-28",
@@ -935,6 +986,45 @@
   ],
   "activeExitWarnings": [],
   "picks": [
+    {
+      "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
+      "sport": "CFB",
+      "eventSlug": "cfb-txst-utahst-2026-11-28",
+      "eventTitle": "Texas State vs. Utah State",
+      "family": "TEAM",
+      "side": "Utah State",
+      "pickLabel": "Utah State (+4.5)",
+      "primaryTitle": "Spread: Texas State (-4.5)",
+      "tier": 0,
+      "tierLabel": "Multi-Whale High-WR Consensus",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 10.0,
+      "nAligned": 2,
+      "totalStake": 47219.88,
+      "avgEntry": 0.3967,
+      "curPrice": 0.3968,
+      "fanduelOdds": "-115",
+      "bestBook": "FanDuel",
+      "bestBookOdds": "+116",
+      "polyOdds": "+152",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 6.6,
+      "polyUnitsPnl": null,
+      "convictionPct": 81.0,
+      "startEt": "9:30 PM ET",
+      "alignedNames": [
+        "primm",
+        "bands1"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "alertedAt": "2026-11-29T01:52:19.260849+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
     {
       "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
       "sport": "NFL",
@@ -982,10 +1072,10 @@
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
-      "bestBookOdds": "-260",
+      "bestBookOdds": "-255",
       "polyOdds": "-176",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.5,
+      "polySavesVigPct": 8.1,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
