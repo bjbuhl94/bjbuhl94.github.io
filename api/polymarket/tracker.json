@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T02:50:03.406007+00:00",
+  "updatedAt": "2026-11-29T03:43:43.408973+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,13 +19,13 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 40,
+    "wins": 41,
     "losses": 21,
-    "pending": 5,
+    "pending": 4,
     "total": 66,
-    "units": 12.11,
+    "units": 13.77,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 121.1
+    "dollarPnl": 137.7
   },
   "summary": {
     "NFL": {
@@ -47,13 +47,13 @@
       "dollarPnl": -0.2
     },
     "NHL": {
-      "wins": 5,
+      "wins": 6,
       "losses": 2,
-      "pending": 2,
+      "pending": 1,
       "total": 9,
-      "units": 1.96,
+      "units": 3.62,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 19.6
+      "dollarPnl": 36.2
     },
     "CFB": {
       "wins": 6,
@@ -448,15 +448,15 @@
     },
     "NHL": {
       "Predators": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
-        "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
+        "pending": 0,
+        "units": 1.66,
+        "dollarPnl": 16.6,
         "staked": 66591.67,
-        "winRate": 0.0,
+        "winRate": 100.0,
         "picks": [
-          "Predators ML (OPEN)"
+          "Predators ML (W)"
         ]
       },
       "Avalanche": {
@@ -824,46 +824,6 @@
       "dollarPnl": 0.0
     },
     {
-      "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
-      "sport": "NHL",
-      "eventSlug": "nhl-nsh-det-2026-11-28",
-      "eventTitle": "Predators vs. Red Wings",
-      "family": "TEAM",
-      "side": "Predators",
-      "pickLabel": "Predators ML",
-      "primaryTitle": "Predators vs. Red Wings",
-      "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
-      "recommendedUnits": 2.0,
-      "recommendedDollars": 20.0,
-      "nAligned": 3,
-      "totalStake": 66591.67,
-      "avgEntry": 0.4998,
-      "curPrice": 0.525,
-      "fanduelOdds": "-120",
-      "bestBook": "DraftKings",
-      "bestBookOdds": "-120",
-      "polyOdds": "-111",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 2.0,
-      "polyUnitsPnl": null,
-      "convictionPct": 80.0,
-      "startEt": "7:00 PM ET",
-      "alignedNames": [
-        "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "Multicoloured-Serf",
-        "nigiri99"
-      ],
-      "exitWarned": false,
-      "countsTowardRecord": true,
-      "alertedAt": "2026-11-28T23:48:30.657088+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
-    },
-    {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
       "sport": "CFB",
       "eventSlug": "cfb-tenn-vand-2026-11-28",
@@ -958,7 +918,7 @@
       "nAligned": 4,
       "totalStake": 15970.09,
       "avgEntry": 0.6779,
-      "curPrice": 0.6233,
+      "curPrice": 0.6115,
       "fanduelOdds": "-235",
       "bestBook": "FanDuel",
       "bestBookOdds": "-235",
@@ -1108,7 +1068,7 @@
       "polyOdds": "-111",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 2.0,
-      "polyUnitsPnl": null,
+      "polyUnitsPnl": 2.0,
       "convictionPct": 80.0,
       "startEt": "7:00 PM ET",
       "alignedNames": [
@@ -1119,11 +1079,11 @@
       "exitWarned": false,
       "countsTowardRecord": true,
       "alertedAt": "2026-11-28T23:48:30.657088+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 1.66,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 16.6
     },
     {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
@@ -1181,7 +1141,7 @@
       "nAligned": 4,
       "totalStake": 15970.09,
       "avgEntry": 0.6779,
-      "curPrice": 0.6233,
+      "curPrice": 0.6115,
       "fanduelOdds": "-235",
       "bestBook": "FanDuel",
       "bestBookOdds": "-235",
@@ -4182,6 +4142,31 @@
       "unitDollarPnl": 33.8
     },
     {
+      "name": "Multicoloured-Serf",
+      "wins": 6,
+      "losses": 1,
+      "NFL_w": 2,
+      "NFL_l": 0,
+      "NBA_w": 2,
+      "NBA_l": 0,
+      "staked": 207950.25,
+      "dollarPnl": 176270.99,
+      "units": 4.58,
+      "NHL_w": 1,
+      "NHL_l": 1,
+      "CFB_w": 1,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 45.8
+    },
+    {
       "name": "HomeRunHazard",
       "wins": 13,
       "losses": 9,
@@ -4207,19 +4192,19 @@
       "unitDollarPnl": 39.0
     },
     {
-      "name": "Multicoloured-Serf",
-      "wins": 5,
-      "losses": 1,
-      "NFL_w": 2,
+      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+      "wins": 3,
+      "losses": 0,
+      "units": 3.65,
+      "staked": 0.0,
+      "dollarPnl": 0.0,
+      "NFL_w": 0,
       "NFL_l": 0,
-      "NBA_w": 2,
+      "NBA_w": 0,
       "NBA_l": 0,
-      "staked": 207950.25,
-      "dollarPnl": 176270.99,
-      "units": 2.92,
-      "NHL_w": 0,
-      "NHL_l": 1,
-      "CFB_w": 1,
+      "NHL_w": 3,
+      "NHL_l": 0,
+      "CFB_w": 0,
       "CFB_l": 0,
       "NCAAB_w": 0,
       "NCAAB_l": 0,
@@ -4229,7 +4214,32 @@
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 29.2
+      "unitDollarPnl": 36.5
+    },
+    {
+      "name": "nigiri99",
+      "wins": 12,
+      "losses": 9,
+      "NFL_w": 2,
+      "NFL_l": 0,
+      "NBA_w": 3,
+      "NBA_l": 4,
+      "staked": 462267.06,
+      "dollarPnl": 344263.31,
+      "units": 3.08,
+      "NHL_w": 3,
+      "NHL_l": 1,
+      "CFB_w": 4,
+      "CFB_l": 4,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 30.8
     },
     {
       "name": "keeptheblueflagflyinghigh",
@@ -4255,31 +4265,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 20.0
-    },
-    {
-      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-      "wins": 2,
-      "losses": 0,
-      "units": 1.99,
-      "staked": 0.0,
-      "dollarPnl": 0.0,
-      "NFL_w": 0,
-      "NFL_l": 0,
-      "NBA_w": 0,
-      "NBA_l": 0,
-      "NHL_w": 2,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 19.9
     },
     {
       "name": "darkumbreon88",
@@ -4330,31 +4315,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 14.9
-    },
-    {
-      "name": "nigiri99",
-      "wins": 11,
-      "losses": 9,
-      "NFL_w": 2,
-      "NFL_l": 0,
-      "NBA_w": 3,
-      "NBA_l": 4,
-      "staked": 462267.06,
-      "dollarPnl": 344263.31,
-      "units": 1.42,
-      "NHL_w": 2,
-      "NHL_l": 1,
-      "CFB_w": 4,
-      "CFB_l": 4,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 14.2
     },
     {
       "name": "googleplay",
