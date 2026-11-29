@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T20:40:38.935853+00:00",
+  "updatedAt": "2026-11-29T20:43:36.643541+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": -0.17,
         "dollarPnl": -1.7,
-        "staked": 697212.88,
+        "staked": 841168.66,
         "winRate": 50.0,
         "picks": [
           "Grizzlies ML (OPEN)",
@@ -772,20 +772,34 @@
       "side": "Grizzlies",
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
-      "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (95% Conviction)",
-      "nAligned": 3,
-      "totalStake": 53261.5543,
-      "avgEntry": 0.3983997630116348,
-      "curPrice": 0.3949253708035328,
-      "convictionPct": 94.9,
+      "tier": 0,
+      "tierLabel": "2 Top NBA Sharps Aligned (98% Conviction)",
+      "nAligned": 5,
+      "totalStake": 197217.3345,
+      "avgEntry": 0.37439527945420026,
+      "curPrice": 0.37637312886155044,
+      "convictionPct": 98.0,
       "startEt": "4:00 PM ET",
       "alignedNames": [
+        "BreakTheBank",
+        "robloxgamblemaster-2008-10-18",
         "Multicoloured-Serf",
         "HomeRunHazard",
         "Flaznorp"
       ],
       "whaleDetails": [
+        {
+          "name": "BreakTheBank",
+          "netCost": 89955.7802,
+          "avgPrice": 0.3728694738564448,
+          "pickLabel": "Grizzlies ML"
+        },
+        {
+          "name": "robloxgamblemaster-2008-10-18",
+          "netCost": 54000.0,
+          "avgPrice": 0.36,
+          "pickLabel": "Grizzlies ML"
+        },
         {
           "name": "Multicoloured-Serf",
           "netCost": 27130.8997,
@@ -811,15 +825,15 @@
       "fanduelOddsInt": 164,
       "bestBook": "DraftKings",
       "bestBookOdds": "+169",
-      "polyOdds": "+153",
-      "steamEdgePct": 2.3,
+      "polyOdds": "+166",
+      "steamEdgePct": 0.5,
       "polySavesVigPct": 0.0,
-      "recommendedUnits": 1.0,
+      "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
       "countsTowardRecord": true,
-      "recommendedDollars": 10.0,
+      "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0
     }
@@ -897,20 +911,34 @@
       "side": "Grizzlies",
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
-      "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (95% Conviction)",
-      "nAligned": 3,
-      "totalStake": 53261.5543,
-      "avgEntry": 0.3983997630116348,
-      "curPrice": 0.3949253708035328,
-      "convictionPct": 94.9,
+      "tier": 0,
+      "tierLabel": "2 Top NBA Sharps Aligned (98% Conviction)",
+      "nAligned": 5,
+      "totalStake": 197217.3345,
+      "avgEntry": 0.37439527945420026,
+      "curPrice": 0.37637312886155044,
+      "convictionPct": 98.0,
       "startEt": "4:00 PM ET",
       "alignedNames": [
+        "BreakTheBank",
+        "robloxgamblemaster-2008-10-18",
         "Multicoloured-Serf",
         "HomeRunHazard",
         "Flaznorp"
       ],
       "whaleDetails": [
+        {
+          "name": "BreakTheBank",
+          "netCost": 89955.7802,
+          "avgPrice": 0.3728694738564448,
+          "pickLabel": "Grizzlies ML"
+        },
+        {
+          "name": "robloxgamblemaster-2008-10-18",
+          "netCost": 54000.0,
+          "avgPrice": 0.36,
+          "pickLabel": "Grizzlies ML"
+        },
         {
           "name": "Multicoloured-Serf",
           "netCost": 27130.8997,
@@ -936,15 +964,15 @@
       "fanduelOddsInt": 164,
       "bestBook": "DraftKings",
       "bestBookOdds": "+169",
-      "polyOdds": "+153",
-      "steamEdgePct": 2.3,
+      "polyOdds": "+166",
+      "steamEdgePct": 0.5,
       "polySavesVigPct": 0.0,
-      "recommendedUnits": 1.0,
+      "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
       "countsTowardRecord": true,
-      "recommendedDollars": 10.0,
+      "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0
     },
