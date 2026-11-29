@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T15:25:48.728902+00:00",
+  "updatedAt": "2026-11-29T15:29:08.662431+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 43,
     "losses": 22,
-    "pending": 0,
-    "total": 65,
+    "pending": 1,
+    "total": 66,
     "units": 14.07,
     "unitSizeDollars": 10.0,
     "dollarPnl": 140.7
@@ -40,8 +40,8 @@
     "NBA": {
       "wins": 12,
       "losses": 10,
-      "pending": 0,
-      "total": 22,
+      "pending": 1,
+      "total": 23,
       "units": -0.02,
       "unitSizeDollars": 10.0,
       "dollarPnl": -0.2
@@ -102,6 +102,207 @@
     }
   },
   "teams": {
+    "NBA": {
+      "Grizzlies": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 1,
+        "units": -0.17,
+        "dollarPnl": -1.7,
+        "staked": 666944.48,
+        "winRate": 50.0,
+        "picks": [
+          "Grizzlies ML (OPEN)",
+          "Grizzlies ML (L)",
+          "Grizzlies ML (W)"
+        ]
+      },
+      "Magic": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
+        "staked": 259448.19,
+        "winRate": 66.7,
+        "picks": [
+          "Magic ML (W)",
+          "Magic (+1.5) (L)",
+          "Magic (-4.5) (W)"
+        ]
+      },
+      "Trail Blazers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.93,
+        "dollarPnl": 9.3,
+        "staked": 65827.53,
+        "winRate": 100.0,
+        "picks": [
+          "Trail Blazers (-9.5) (W)"
+        ]
+      },
+      "76ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.02,
+        "dollarPnl": 10.2,
+        "staked": 75682.1,
+        "winRate": 100.0,
+        "picks": [
+          "76ers ML (W)"
+        ]
+      },
+      "Jazz": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 203847.46,
+        "winRate": 0.0,
+        "picks": [
+          "Jazz ML (L)"
+        ]
+      },
+      "NBA Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.09,
+        "dollarPnl": -0.9,
+        "staked": 53151.99,
+        "winRate": 50.0,
+        "picks": [
+          "Under 234.5 (L)",
+          "Under 222.5 (W)"
+        ]
+      },
+      "Spurs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 119187.22,
+        "winRate": 0.0,
+        "picks": [
+          "Spurs (-9.5) (L)"
+        ]
+      },
+      "Heat": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.07,
+        "dollarPnl": 10.7,
+        "staked": 617475.02,
+        "winRate": 100.0,
+        "picks": [
+          "Heat ML (W)"
+        ]
+      },
+      "Pacers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.62,
+        "dollarPnl": 6.2,
+        "staked": 180440.66,
+        "winRate": 100.0,
+        "picks": [
+          "Pacers ML (W)"
+        ]
+      },
+      "Raptors": {
+        "wins": 0,
+        "losses": 2,
+        "pending": 0,
+        "units": -2.0,
+        "dollarPnl": -20.0,
+        "staked": 127780.43,
+        "winRate": 0.0,
+        "picks": [
+          "Raptors ML (L)",
+          "Raptors (+2.5) (L)"
+        ]
+      },
+      "Warriors": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.99,
+        "dollarPnl": 9.9,
+        "staked": 287567.44,
+        "winRate": 100.0,
+        "picks": [
+          "Warriors ML (W)",
+          "Warriors ML (W)"
+        ]
+      },
+      "Bucks": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 23000.86,
+        "winRate": 0.0,
+        "picks": [
+          "Bucks (+10.5) (L)"
+        ]
+      },
+      "Hawks": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.49,
+        "dollarPnl": 4.9,
+        "staked": 97052.03,
+        "winRate": 100.0,
+        "picks": [
+          "Hawks ML (W)"
+        ]
+      },
+      "Wizards": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.17,
+        "dollarPnl": 11.7,
+        "staked": 12334.51,
+        "winRate": 100.0,
+        "picks": [
+          "Wizards ML (W)"
+        ]
+      },
+      "Suns": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 17047.69,
+        "winRate": 0.0,
+        "picks": [
+          "Suns ML (L)"
+        ]
+      },
+      "Clippers": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 13248.77,
+        "winRate": 0.0,
+        "picks": [
+          "Clippers (+2.5) (L)"
+        ]
+      }
+    },
     "CFB": {
       "Utah State": {
         "wins": 1,
@@ -360,206 +561,6 @@
         ]
       }
     },
-    "NBA": {
-      "Magic": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.95,
-        "dollarPnl": 9.5,
-        "staked": 259448.19,
-        "winRate": 66.7,
-        "picks": [
-          "Magic ML (W)",
-          "Magic (+1.5) (L)",
-          "Magic (-4.5) (W)"
-        ]
-      },
-      "Trail Blazers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.93,
-        "dollarPnl": 9.3,
-        "staked": 65827.53,
-        "winRate": 100.0,
-        "picks": [
-          "Trail Blazers (-9.5) (W)"
-        ]
-      },
-      "76ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.02,
-        "dollarPnl": 10.2,
-        "staked": 75682.1,
-        "winRate": 100.0,
-        "picks": [
-          "76ers ML (W)"
-        ]
-      },
-      "Jazz": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 203847.46,
-        "winRate": 0.0,
-        "picks": [
-          "Jazz ML (L)"
-        ]
-      },
-      "NBA Totals (Over/Under)": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.09,
-        "dollarPnl": -0.9,
-        "staked": 53151.99,
-        "winRate": 50.0,
-        "picks": [
-          "Under 234.5 (L)",
-          "Under 222.5 (W)"
-        ]
-      },
-      "Spurs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 119187.22,
-        "winRate": 0.0,
-        "picks": [
-          "Spurs (-9.5) (L)"
-        ]
-      },
-      "Heat": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.07,
-        "dollarPnl": 10.7,
-        "staked": 617475.02,
-        "winRate": 100.0,
-        "picks": [
-          "Heat ML (W)"
-        ]
-      },
-      "Grizzlies": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.17,
-        "dollarPnl": -1.7,
-        "staked": 643951.33,
-        "winRate": 50.0,
-        "picks": [
-          "Grizzlies ML (L)",
-          "Grizzlies ML (W)"
-        ]
-      },
-      "Pacers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.62,
-        "dollarPnl": 6.2,
-        "staked": 180440.66,
-        "winRate": 100.0,
-        "picks": [
-          "Pacers ML (W)"
-        ]
-      },
-      "Raptors": {
-        "wins": 0,
-        "losses": 2,
-        "pending": 0,
-        "units": -2.0,
-        "dollarPnl": -20.0,
-        "staked": 127780.43,
-        "winRate": 0.0,
-        "picks": [
-          "Raptors ML (L)",
-          "Raptors (+2.5) (L)"
-        ]
-      },
-      "Warriors": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.99,
-        "dollarPnl": 9.9,
-        "staked": 287567.44,
-        "winRate": 100.0,
-        "picks": [
-          "Warriors ML (W)",
-          "Warriors ML (W)"
-        ]
-      },
-      "Bucks": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 23000.86,
-        "winRate": 0.0,
-        "picks": [
-          "Bucks (+10.5) (L)"
-        ]
-      },
-      "Hawks": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.49,
-        "dollarPnl": 4.9,
-        "staked": 97052.03,
-        "winRate": 100.0,
-        "picks": [
-          "Hawks ML (W)"
-        ]
-      },
-      "Wizards": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.17,
-        "dollarPnl": 11.7,
-        "staked": 12334.51,
-        "winRate": 100.0,
-        "picks": [
-          "Wizards ML (W)"
-        ]
-      },
-      "Suns": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 17047.69,
-        "winRate": 0.0,
-        "picks": [
-          "Suns ML (L)"
-        ]
-      },
-      "Clippers": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 13248.77,
-        "winRate": 0.0,
-        "picks": [
-          "Clippers (+2.5) (L)"
-        ]
-      }
-    },
     "SOCCER": {
       "SOCCER Totals (Over/Under)": {
         "wins": 2,
@@ -761,7 +762,61 @@
       }
     }
   },
-  "activePicks": [],
+  "activePicks": [
+    {
+      "signalKey": "nba-lal-mem-2026-11-29::TEAM::Grizzlies",
+      "sport": "NBA",
+      "eventSlug": "nba-lal-mem-2026-11-29",
+      "eventTitle": "Lakers vs. Grizzlies",
+      "family": "TEAM",
+      "side": "Grizzlies",
+      "pickLabel": "Grizzlies ML",
+      "primaryTitle": "Lakers vs. Grizzlies",
+      "tier": 1,
+      "tierLabel": "Top NBA Sharp Consensus (86% Conviction)",
+      "nAligned": 2,
+      "totalStake": 22993.1541,
+      "avgEntry": 0.3983997630116348,
+      "curPrice": 0.39677177954024156,
+      "convictionPct": 86.1,
+      "startEt": "4:00 PM ET",
+      "alignedNames": [
+        "HomeRunHazard",
+        "Multicoloured-Serf"
+      ],
+      "whaleDetails": [
+        {
+          "name": "HomeRunHazard",
+          "netCost": 13384.1763,
+          "avgPrice": 0.4331476800951882,
+          "pickLabel": "Grizzlies ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 9608.9778,
+          "avgPrice": 0.35,
+          "pickLabel": "Grizzlies ML"
+        }
+      ],
+      "exitWarned": false,
+      "alertedAt": "2026-11-29T15:28:59.038658+00:00",
+      "fanduelOdds": "+164",
+      "fanduelOddsInt": 164,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "+164",
+      "polyOdds": "+152",
+      "steamEdgePct": 1.8,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    }
+  ],
   "activeExitWarnings": [
     {
       "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
@@ -826,6 +881,59 @@
     }
   ],
   "picks": [
+    {
+      "signalKey": "nba-lal-mem-2026-11-29::TEAM::Grizzlies",
+      "sport": "NBA",
+      "eventSlug": "nba-lal-mem-2026-11-29",
+      "eventTitle": "Lakers vs. Grizzlies",
+      "family": "TEAM",
+      "side": "Grizzlies",
+      "pickLabel": "Grizzlies ML",
+      "primaryTitle": "Lakers vs. Grizzlies",
+      "tier": 1,
+      "tierLabel": "Top NBA Sharp Consensus (86% Conviction)",
+      "nAligned": 2,
+      "totalStake": 22993.1541,
+      "avgEntry": 0.3983997630116348,
+      "curPrice": 0.39677177954024156,
+      "convictionPct": 86.1,
+      "startEt": "4:00 PM ET",
+      "alignedNames": [
+        "HomeRunHazard",
+        "Multicoloured-Serf"
+      ],
+      "whaleDetails": [
+        {
+          "name": "HomeRunHazard",
+          "netCost": 13384.1763,
+          "avgPrice": 0.4331476800951882,
+          "pickLabel": "Grizzlies ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 9608.9778,
+          "avgPrice": 0.35,
+          "pickLabel": "Grizzlies ML"
+        }
+      ],
+      "exitWarned": false,
+      "alertedAt": "2026-11-29T15:28:59.038658+00:00",
+      "fanduelOdds": "+164",
+      "fanduelOddsInt": 164,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "+164",
+      "polyOdds": "+152",
+      "steamEdgePct": 1.8,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
     {
       "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
       "sport": "CFB",
