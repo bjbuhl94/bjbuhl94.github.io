@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-28T23:53:07.472553+00:00",
+  "updatedAt": "2026-11-29T00:29:59.425474+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,32 +19,32 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 39,
+    "wins": 40,
     "losses": 21,
     "pending": 4,
-    "total": 64,
-    "units": 11.07,
+    "total": 65,
+    "units": 12.11,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 110.7
+    "dollarPnl": 121.1
   },
   "summary": {
     "NFL": {
       "wins": 14,
       "losses": 3,
-      "pending": 0,
-      "total": 17,
+      "pending": 1,
+      "total": 18,
       "units": 6.37,
       "unitSizeDollars": 10.0,
       "dollarPnl": 63.7
     },
     "NBA": {
-      "wins": 11,
+      "wins": 12,
       "losses": 10,
-      "pending": 1,
+      "pending": 0,
       "total": 22,
-      "units": -1.06,
+      "units": -0.02,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.6
+      "dollarPnl": -0.2
     },
     "NHL": {
       "wins": 5,
@@ -102,6 +102,180 @@
     }
   },
   "teams": {
+    "NFL": {
+      "Browns": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.71,
+        "dollarPnl": 7.1,
+        "staked": 186941.87,
+        "winRate": 100.0,
+        "picks": [
+          "Browns ML (OPEN)",
+          "Browns (+3.5) (W)"
+        ]
+      },
+      "Rams": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.72,
+        "dollarPnl": 7.2,
+        "staked": 209099.35,
+        "winRate": 100.0,
+        "picks": [
+          "Rams ML (W)"
+        ]
+      },
+      "NFL Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.82,
+        "dollarPnl": 8.2,
+        "staked": 140603.06,
+        "winRate": 66.7,
+        "picks": [
+          "Under 54.5 (W)",
+          "Under 44.5 (L)",
+          "Over 46.5 (W)"
+        ]
+      },
+      "49ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 125505.59,
+        "winRate": 100.0,
+        "picks": [
+          "49ers (-3.5) (W)"
+        ]
+      },
+      "Ravens": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 39883.07,
+        "winRate": 0.0,
+        "picks": [
+          "Ravens ML (L)"
+        ]
+      },
+      "Bengals": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.67,
+        "dollarPnl": 6.7,
+        "staked": 144397.17,
+        "winRate": 100.0,
+        "picks": [
+          "Bengals (-3.5) (W)"
+        ]
+      },
+      "Colts": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.61,
+        "dollarPnl": 6.1,
+        "staked": 186429.06,
+        "winRate": 100.0,
+        "picks": [
+          "Colts ML (W)"
+        ]
+      },
+      "Chiefs": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.53,
+        "dollarPnl": 5.3,
+        "staked": 272998.72,
+        "winRate": 100.0,
+        "picks": [
+          "Chiefs ML (W)"
+        ]
+      },
+      "Bears": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.61,
+        "dollarPnl": 16.1,
+        "staked": 283929.15,
+        "winRate": 100.0,
+        "picks": [
+          "Bears ML (W)",
+          "Bears (+2.5) (W)"
+        ]
+      },
+      "Buccaneers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.22,
+        "dollarPnl": 2.2,
+        "staked": 34731.92,
+        "winRate": 100.0,
+        "picks": [
+          "Buccaneers (+14.5) (W)"
+        ]
+      },
+      "Commanders": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.36,
+        "dollarPnl": 3.6,
+        "staked": 257214.63,
+        "winRate": 100.0,
+        "picks": [
+          "Commanders ML (W)"
+        ]
+      },
+      "Eagles": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 312367.3,
+        "winRate": 0.0,
+        "picks": [
+          "Eagles (+5.5) (L)"
+        ]
+      },
+      "Patriots": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.26,
+        "dollarPnl": 2.6,
+        "staked": 84420.66,
+        "winRate": 100.0,
+        "picks": [
+          "Patriots ML (W)"
+        ]
+      },
+      "Broncos": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
+        "staked": 12717.07,
+        "winRate": 100.0,
+        "picks": [
+          "Broncos ML (W)"
+        ]
+      }
+    },
     "NHL": {
       "Predators": {
         "wins": 0,
@@ -197,7 +371,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 42013.56,
+        "staked": 61164.78,
         "winRate": 0.0,
         "picks": [
           "Vanderbilt (+13.5) (OPEN)"
@@ -350,15 +524,15 @@
     },
     "NBA": {
       "Magic": {
-        "wins": 1,
+        "wins": 2,
         "losses": 1,
-        "pending": 1,
-        "units": -0.09,
-        "dollarPnl": -0.9,
+        "pending": 0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
         "staked": 259448.19,
-        "winRate": 50.0,
+        "winRate": 66.7,
         "picks": [
-          "Magic ML (OPEN)",
+          "Magic ML (W)",
           "Magic (+1.5) (L)",
           "Magic (-4.5) (W)"
         ]
@@ -574,239 +748,66 @@
           "Nottingham Forest FC 3-Way ML (W)"
         ]
       }
-    },
-    "NFL": {
-      "Rams": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.72,
-        "dollarPnl": 7.2,
-        "staked": 209099.35,
-        "winRate": 100.0,
-        "picks": [
-          "Rams ML (W)"
-        ]
-      },
-      "NFL Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.82,
-        "dollarPnl": 8.2,
-        "staked": 140603.06,
-        "winRate": 66.7,
-        "picks": [
-          "Under 54.5 (W)",
-          "Under 44.5 (L)",
-          "Over 46.5 (W)"
-        ]
-      },
-      "49ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 125505.59,
-        "winRate": 100.0,
-        "picks": [
-          "49ers (-3.5) (W)"
-        ]
-      },
-      "Ravens": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 39883.07,
-        "winRate": 0.0,
-        "picks": [
-          "Ravens ML (L)"
-        ]
-      },
-      "Bengals": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.67,
-        "dollarPnl": 6.7,
-        "staked": 144397.17,
-        "winRate": 100.0,
-        "picks": [
-          "Bengals (-3.5) (W)"
-        ]
-      },
-      "Colts": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.61,
-        "dollarPnl": 6.1,
-        "staked": 186429.06,
-        "winRate": 100.0,
-        "picks": [
-          "Colts ML (W)"
-        ]
-      },
-      "Chiefs": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.53,
-        "dollarPnl": 5.3,
-        "staked": 272998.72,
-        "winRate": 100.0,
-        "picks": [
-          "Chiefs ML (W)"
-        ]
-      },
-      "Bears": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.61,
-        "dollarPnl": 16.1,
-        "staked": 283929.15,
-        "winRate": 100.0,
-        "picks": [
-          "Bears ML (W)",
-          "Bears (+2.5) (W)"
-        ]
-      },
-      "Buccaneers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.22,
-        "dollarPnl": 2.2,
-        "staked": 34731.92,
-        "winRate": 100.0,
-        "picks": [
-          "Buccaneers (+14.5) (W)"
-        ]
-      },
-      "Browns": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.71,
-        "dollarPnl": 7.1,
-        "staked": 46925.56,
-        "winRate": 100.0,
-        "picks": [
-          "Browns (+3.5) (W)"
-        ]
-      },
-      "Commanders": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.36,
-        "dollarPnl": 3.6,
-        "staked": 257214.63,
-        "winRate": 100.0,
-        "picks": [
-          "Commanders ML (W)"
-        ]
-      },
-      "Eagles": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 312367.3,
-        "winRate": 0.0,
-        "picks": [
-          "Eagles (+5.5) (L)"
-        ]
-      },
-      "Patriots": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.26,
-        "dollarPnl": 2.6,
-        "staked": 84420.66,
-        "winRate": 100.0,
-        "picks": [
-          "Patriots ML (W)"
-        ]
-      },
-      "Broncos": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.95,
-        "dollarPnl": 9.5,
-        "staked": 12717.07,
-        "winRate": 100.0,
-        "picks": [
-          "Broncos ML (W)"
-        ]
-      }
     }
   },
   "activePicks": [
     {
-      "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
-      "sport": "NBA",
-      "eventSlug": "nba-orl-was-2026-11-28",
-      "eventTitle": "Magic vs. Wizards",
+      "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
+      "sport": "NFL",
+      "eventSlug": "nfl-lv-cle-2026-11-29",
+      "eventTitle": "Raiders vs. Browns",
       "family": "TEAM",
-      "side": "Magic",
-      "pickLabel": "Magic ML",
-      "primaryTitle": "Magic vs. Wizards",
+      "side": "Browns",
+      "pickLabel": "Browns ML",
+      "primaryTitle": "Raiders vs. Browns",
       "tier": 0,
-      "tierLabel": "Top NBA Sharp Consensus (96% Conviction)",
+      "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
       "nAligned": 3,
-      "totalStake": 96567.44709999999,
-      "avgEntry": 0.6088251982956072,
-      "curPrice": 0.6498245087344762,
-      "convictionPct": 95.8,
-      "startEt": "5:00 PM ET",
+      "totalStake": 140016.31339999998,
+      "avgEntry": 0.6130402455184283,
+      "curPrice": 0.6376468912363411,
+      "convictionPct": 97.8,
+      "startEt": "8:20 PM ET",
       "alignedNames": [
-        "robloxgamblemaster-2008-10-18",
-        "keeptheblueflagflyinghigh",
-        "darkumbreon88"
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "gmpm2",
+        "HomeRunHazard"
       ],
       "whaleDetails": [
         {
-          "name": "robloxgamblemaster-2008-10-18",
-          "netCost": 52457.0625,
-          "avgPrice": 0.6699,
-          "pickLabel": "Magic ML"
+          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+          "netCost": 56548.0893,
+          "avgPrice": 0.6130402455184283,
+          "pickLabel": "Browns ML"
         },
         {
-          "name": "keeptheblueflagflyinghigh",
-          "netCost": 36245.5917,
-          "avgPrice": 0.5988060220252936,
-          "pickLabel": "Magic ML"
+          "name": "gmpm2",
+          "netCost": 47036.1715,
+          "avgPrice": 0.5199,
+          "pickLabel": "Browns (-4.5)"
         },
         {
-          "name": "darkumbreon88",
-          "netCost": 7864.7929,
-          "avgPrice": 0.59,
-          "pickLabel": "Magic ML"
+          "name": "HomeRunHazard",
+          "netCost": 36432.0526,
+          "avgPrice": 0.5677053011937626,
+          "pickLabel": "Browns (-3.5)"
         }
       ],
       "exitWarned": false,
-      "alertedAt": "2026-11-28T20:33:31.505985+00:00",
-      "fanduelOdds": "-194",
-      "fanduelOddsInt": -194,
-      "bestBook": "DraftKings",
-      "bestBookOdds": "-222",
-      "polyOdds": "-186",
+      "alertedAt": "2026-11-29T00:29:48.914330+00:00",
+      "fanduelOdds": "-260",
+      "fanduelOddsInt": -260,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-260",
+      "polyOdds": "-176",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 4.0,
-      "recommendedUnits": 2.0,
+      "polySavesVigPct": 8.5,
+      "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
       "countsTowardRecord": true,
-      "recommendedDollars": 20.0,
+      "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0
     },
@@ -864,9 +865,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 42013.56,
+      "totalStake": 61164.78,
       "avgEntry": 0.4951,
-      "curPrice": 0.475,
+      "curPrice": 0.51,
       "fanduelOdds": "-112",
       "bestBook": "DraftKings",
       "bestBookOdds": "-110",
@@ -878,8 +879,8 @@
       "startEt": "7:00 PM ET",
       "alignedNames": [
         "bands1",
-        "primm",
-        "Multicoloured-Serf"
+        "Multicoloured-Serf",
+        "primm"
       ],
       "exitWarned": false,
       "countsTowardRecord": true,
@@ -935,6 +936,66 @@
   "activeExitWarnings": [],
   "picks": [
     {
+      "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
+      "sport": "NFL",
+      "eventSlug": "nfl-lv-cle-2026-11-29",
+      "eventTitle": "Raiders vs. Browns",
+      "family": "TEAM",
+      "side": "Browns",
+      "pickLabel": "Browns ML",
+      "primaryTitle": "Raiders vs. Browns",
+      "tier": 0,
+      "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
+      "nAligned": 3,
+      "totalStake": 140016.31339999998,
+      "avgEntry": 0.6130402455184283,
+      "curPrice": 0.6376468912363411,
+      "convictionPct": 97.8,
+      "startEt": "8:20 PM ET",
+      "alignedNames": [
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "gmpm2",
+        "HomeRunHazard"
+      ],
+      "whaleDetails": [
+        {
+          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+          "netCost": 56548.0893,
+          "avgPrice": 0.6130402455184283,
+          "pickLabel": "Browns ML"
+        },
+        {
+          "name": "gmpm2",
+          "netCost": 47036.1715,
+          "avgPrice": 0.5199,
+          "pickLabel": "Browns (-4.5)"
+        },
+        {
+          "name": "HomeRunHazard",
+          "netCost": 36432.0526,
+          "avgPrice": 0.5677053011937626,
+          "pickLabel": "Browns (-3.5)"
+        }
+      ],
+      "exitWarned": false,
+      "alertedAt": "2026-11-29T00:29:48.914330+00:00",
+      "fanduelOdds": "-260",
+      "fanduelOddsInt": -260,
+      "bestBook": "FanDuel",
+      "bestBookOdds": "-260",
+      "polyOdds": "-176",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 8.5,
+      "recommendedUnits": 3.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 30.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
+    {
       "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
       "sport": "NHL",
       "eventSlug": "nhl-nsh-det-2026-11-28",
@@ -988,9 +1049,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 42013.56,
+      "totalStake": 61164.78,
       "avgEntry": 0.4951,
-      "curPrice": 0.475,
+      "curPrice": 0.51,
       "fanduelOdds": "-112",
       "bestBook": "DraftKings",
       "bestBookOdds": "-110",
@@ -1002,8 +1063,8 @@
       "startEt": "7:00 PM ET",
       "alignedNames": [
         "bands1",
-        "primm",
-        "Multicoloured-Serf"
+        "Multicoloured-Serf",
+        "primm"
       ],
       "exitWarned": false,
       "countsTowardRecord": true,
@@ -1107,13 +1168,14 @@
       "steamEdgePct": 0.0,
       "polySavesVigPct": 4.0,
       "recommendedUnits": 2.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 1.04,
       "countsTowardRecord": true,
+      "polyUnitsPnl": 1.28,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 10.4
     },
     {
       "signalKey": "cfb-wvir-utah-2026-11-27::TEAM::West Virginia",
@@ -4080,6 +4142,31 @@
       "unitDollarPnl": 29.2
     },
     {
+      "name": "keeptheblueflagflyinghigh",
+      "wins": 7,
+      "losses": 4,
+      "NFL_w": 1,
+      "NFL_l": 0,
+      "NBA_w": 3,
+      "NBA_l": 1,
+      "staked": 138872.48,
+      "dollarPnl": 101270.22,
+      "units": 2.0,
+      "NHL_w": 2,
+      "NHL_l": 1,
+      "CFB_w": 1,
+      "CFB_l": 2,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 20.0
+    },
+    {
       "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
       "wins": 2,
       "losses": 0,
@@ -4103,6 +4190,31 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 19.9
+    },
+    {
+      "name": "darkumbreon88",
+      "wins": 2,
+      "losses": 0,
+      "NFL_w": 1,
+      "NFL_l": 0,
+      "NBA_w": 1,
+      "NBA_l": 0,
+      "staked": 10244.47,
+      "dollarPnl": 6986.79,
+      "units": 1.95,
+      "NHL_w": 0,
+      "NHL_l": 0,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 19.5
     },
     {
       "name": "justwins",
@@ -4205,20 +4317,20 @@
       "unitDollarPnl": 11.4
     },
     {
-      "name": "keeptheblueflagflyinghigh",
-      "wins": 6,
-      "losses": 4,
+      "name": "robloxgamblemaster-2008-10-18",
+      "wins": 5,
+      "losses": 3,
       "NFL_w": 1,
       "NFL_l": 0,
-      "NBA_w": 2,
-      "NBA_l": 1,
-      "staked": 102626.89,
-      "dollarPnl": 76986.04,
-      "units": 0.96,
-      "NHL_w": 2,
+      "NBA_w": 4,
+      "NBA_l": 2,
+      "staked": 787114.26,
+      "dollarPnl": 257391.8,
+      "units": 0.76,
+      "NHL_w": 0,
       "NHL_l": 1,
-      "CFB_w": 1,
-      "CFB_l": 2,
+      "CFB_w": 0,
+      "CFB_l": 0,
       "NCAAB_w": 0,
       "NCAAB_l": 0,
       "UFC_w": 0,
@@ -4227,7 +4339,7 @@
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 9.6
+      "unitDollarPnl": 7.6
     },
     {
       "name": "drainedandpoor",
@@ -4303,31 +4415,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 10.2
-    },
-    {
-      "name": "darkumbreon88",
-      "wins": 1,
-      "losses": 0,
-      "NFL_w": 1,
-      "NFL_l": 0,
-      "NBA_w": 0,
-      "NBA_l": 0,
-      "staked": 2379.68,
-      "dollarPnl": 1521.43,
-      "units": 0.91,
-      "NHL_w": 0,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 9.1
     },
     {
       "name": "RJW1",
@@ -4478,31 +4565,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 2.2
-    },
-    {
-      "name": "robloxgamblemaster-2008-10-18",
-      "wins": 4,
-      "losses": 3,
-      "NFL_w": 1,
-      "NFL_l": 0,
-      "NBA_w": 3,
-      "NBA_l": 2,
-      "staked": 734657.2,
-      "dollarPnl": 231543.05,
-      "units": -0.28,
-      "NHL_w": 0,
-      "NHL_l": 1,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": -2.8
     },
     {
       "name": "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186",
@@ -4971,16 +5033,71 @@
   },
   "doubleLockParlays": {
     "unitSizeDollars": 10.0,
-    "updatedAt": "2026-11-27T17:15:00+00:00",
+    "updatedAt": "2026-11-29T00:29:53.094112+00:00",
     "summary": {
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "open": 0,
+      "open": 1,
       "units": 0.0,
       "dollarPnl": 0.0
     },
-    "parlays": {}
+    "parlays": {
+      "2026-11-29": {
+        "id": "double-lock-2026-11-29",
+        "date": "2026-11-29",
+        "createdAt": "2026-11-29T00:29:52.487113+00:00",
+        "stakeUnits": 1.0,
+        "stakeDollars": 10.0,
+        "combinedDecimal": 3.6933,
+        "combinedOddsInt": 269,
+        "combinedOddsStr": "+269",
+        "estHitProb": 0.3533,
+        "evPct": 30.5,
+        "status": "OPEN",
+        "result": null,
+        "won": null,
+        "unitsPnl": 0.0,
+        "dollarPnl": 0.0,
+        "telegramSent": true,
+        "legs": [
+          {
+            "sourceType": "NFL_MODEL",
+            "sourceBadge": "\ud83e\udd16 NFL Pick Model",
+            "signalKey": "nfl-hybrid-2026.7-6f69dd4ddee778e9337d2090f785a2c8-totals-Under-48.5",
+            "sport": "NFL",
+            "date": "2026-11-29",
+            "game": "New Orleans Saints at Cincinnati Bengals",
+            "matchupKey": "NFL::bengals::saints",
+            "selection": "Under +48.5",
+            "oddsInt": -110,
+            "oddsStr": "-110",
+            "book": "DraftKings",
+            "trueProb": 0.6035,
+            "kickoffIso": "2026-11-29T18:00:00+00:00",
+            "startEt": "1:00 PM ET",
+            "result": null
+          },
+          {
+            "sourceType": "NFL_MODEL",
+            "sourceBadge": "\ud83e\udd16 NFL Pick Model",
+            "signalKey": "nfl-hybrid-2026.7-8cd6ef5d5579764401e9f3a427674775-spreads-Jacksonville Jaguars--14",
+            "sport": "NFL",
+            "date": "2026-11-29",
+            "game": "Tennessee Titans at Jacksonville Jaguars",
+            "matchupKey": "NFL::jaguars::titans",
+            "selection": "Jacksonville Jaguars -14",
+            "oddsInt": -107,
+            "oddsStr": "-107",
+            "book": "DraftKings",
+            "trueProb": 0.5855,
+            "kickoffIso": "2026-11-29T18:00:00+00:00",
+            "startEt": "1:00 PM ET",
+            "result": null
+          }
+        ]
+      }
+    }
   },
   "modelVsWhales": {
     "unitSizeDollars": 10.0,
