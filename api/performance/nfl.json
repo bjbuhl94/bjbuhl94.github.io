@@ -1,15 +1,57 @@
 {
   "sport": "nfl",
-  "settled": 81,
-  "wins": 55,
+  "settled": 84,
+  "wins": 58,
   "losses": 24,
   "pushes": 2,
-  "units": 19.15,
+  "units": 21.8,
   "unitSizeDollars": 10.0,
-  "stakeCents": 40500,
+  "stakeCents": 42000,
   "picks": [
     {
       "id": "nfl-settled-0",
+      "sport": "nfl",
+      "selection": "Under +47.5",
+      "game": "New Orleans Saints at Cincinnati Bengals",
+      "kickoff": "2026-11-29T18:00:00.000Z",
+      "odds": -110,
+      "confidence": 57,
+      "stakeUnits": 1.0,
+      "result": "win",
+      "profitCents": 455,
+      "settledAt": "2026-11-29T18:00:00.000Z",
+      "finalScore": "New Orleans Saints 9 \u2013 Cincinnati Bengals 19"
+    },
+    {
+      "id": "nfl-settled-1",
+      "sport": "nfl",
+      "selection": "New York Giants -3.5",
+      "game": "New York Giants at Indianapolis Colts",
+      "kickoff": "2026-11-29T18:00:00.000Z",
+      "odds": -115,
+      "confidence": 56,
+      "stakeUnits": 1.0,
+      "result": "win",
+      "profitCents": 435,
+      "settledAt": "2026-11-29T18:00:00.000Z",
+      "finalScore": "New York Giants 34 \u2013 Indianapolis Colts 30"
+    },
+    {
+      "id": "nfl-settled-2",
+      "sport": "nfl",
+      "selection": "Cincinnati Bengals -8.5",
+      "game": "New Orleans Saints at Cincinnati Bengals",
+      "kickoff": "2026-11-29T18:00:00.000Z",
+      "odds": -115,
+      "confidence": 56,
+      "stakeUnits": 1.0,
+      "result": "win",
+      "profitCents": 435,
+      "settledAt": "2026-11-29T18:00:00.000Z",
+      "finalScore": "New Orleans Saints 9 \u2013 Cincinnati Bengals 19"
+    },
+    {
+      "id": "nfl-settled-3",
       "sport": "nfl",
       "selection": "Jacksonville Jaguars -13.5",
       "game": "Tennessee Titans at Jacksonville Jaguars",
@@ -20,10 +62,10 @@
       "result": "win",
       "profitCents": 442,
       "settledAt": "2026-11-29T18:00:00.000Z",
-      "finalScore": "Tennessee Titans 7 \u2013 Jacksonville Jaguars 41"
+      "finalScore": "Tennessee Titans 20 \u2013 Jacksonville Jaguars 37"
     },
     {
-      "id": "nfl-settled-1",
+      "id": "nfl-settled-4",
       "sport": "nfl",
       "selection": "Buffalo Bills",
       "game": "Kansas City Chiefs at Buffalo Bills",
@@ -37,7 +79,7 @@
       "finalScore": "Kansas City Chiefs 10 \u2013 Buffalo Bills 13"
     },
     {
-      "id": "nfl-settled-2",
+      "id": "nfl-settled-5",
       "sport": "nfl",
       "selection": "Los Angeles Rams",
       "game": "Green Bay Packers at Los Angeles Rams",
@@ -51,7 +93,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-3",
+      "id": "nfl-settled-6",
       "sport": "nfl",
       "selection": "Cincinnati Bengals -5.5",
       "game": "Cincinnati Bengals at Washington Commanders",
@@ -65,7 +107,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-4",
+      "id": "nfl-settled-7",
       "sport": "nfl",
       "selection": "Under +46.5",
       "game": "Jacksonville Jaguars at New York Giants",
@@ -79,7 +121,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-5",
+      "id": "nfl-settled-8",
       "sport": "nfl",
       "selection": "Under +44.5",
       "game": "Baltimore Ravens at Carolina Panthers",
@@ -93,7 +135,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-6",
+      "id": "nfl-settled-9",
       "sport": "nfl",
       "selection": "Kansas City Chiefs -16.5",
       "game": "Arizona Cardinals at Kansas City Chiefs",
@@ -107,7 +149,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-7",
+      "id": "nfl-settled-10",
       "sport": "nfl",
       "selection": "Chicago Bears -11.5",
       "game": "New Orleans Saints at Chicago Bears",
@@ -121,7 +163,7 @@
       "finalScore": null
     },
     {
-      "id": "nfl-settled-8",
+      "id": "nfl-settled-11",
       "sport": "nfl",
       "selection": "Buffalo Bills -16.5",
       "game": "Miami Dolphins at Buffalo Bills",
