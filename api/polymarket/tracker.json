@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T18:48:52.570626+00:00",
+  "updatedAt": "2026-11-29T18:57:43.755152+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": -0.17,
         "dollarPnl": -1.7,
-        "staked": 688670.21,
+        "staked": 693043.51,
         "winRate": 50.0,
         "picks": [
           "Grizzlies ML (OPEN)",
@@ -775,10 +775,10 @@
       "tier": 1,
       "tierLabel": "Top NBA Sharp Consensus (94% Conviction)",
       "nAligned": 3,
-      "totalStake": 44718.8781,
+      "totalStake": 49092.1827,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.36820334176719877,
-      "convictionPct": 93.6,
+      "curPrice": 0.39457359062382863,
+      "convictionPct": 94.3,
       "startEt": "4:00 PM ET",
       "alignedNames": [
         "HomeRunHazard",
@@ -794,8 +794,8 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 18588.2235,
-          "avgPrice": 0.345,
+          "netCost": 22961.5281,
+          "avgPrice": 0.37261702811059866,
           "pickLabel": "Grizzlies ML"
         },
         {
@@ -811,9 +811,9 @@
       "fanduelOddsInt": 164,
       "bestBook": "DraftKings",
       "bestBookOdds": "+169",
-      "polyOdds": "+172",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.4,
+      "polyOdds": "+153",
+      "steamEdgePct": 2.3,
+      "polySavesVigPct": 0.0,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
@@ -900,10 +900,10 @@
       "tier": 1,
       "tierLabel": "Top NBA Sharp Consensus (94% Conviction)",
       "nAligned": 3,
-      "totalStake": 44718.8781,
+      "totalStake": 49092.1827,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.36820334176719877,
-      "convictionPct": 93.6,
+      "curPrice": 0.39457359062382863,
+      "convictionPct": 94.3,
       "startEt": "4:00 PM ET",
       "alignedNames": [
         "HomeRunHazard",
@@ -919,8 +919,8 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 18588.2235,
-          "avgPrice": 0.345,
+          "netCost": 22961.5281,
+          "avgPrice": 0.37261702811059866,
           "pickLabel": "Grizzlies ML"
         },
         {
@@ -936,9 +936,9 @@
       "fanduelOddsInt": 164,
       "bestBook": "DraftKings",
       "bestBookOdds": "+169",
-      "polyOdds": "+172",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.4,
+      "polyOdds": "+153",
+      "steamEdgePct": 2.3,
+      "polySavesVigPct": 0.0,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
