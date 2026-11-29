@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T16:16:04.260739+00:00",
+  "updatedAt": "2026-11-29T16:22:42.398544+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": -0.17,
         "dollarPnl": -1.7,
-        "staked": 666944.48,
+        "staked": 674933.93,
         "winRate": 50.0,
         "picks": [
           "Grizzlies ML (OPEN)",
@@ -773,28 +773,28 @@
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
       "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (86% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (89% Conviction)",
       "nAligned": 2,
-      "totalStake": 22993.1541,
+      "totalStake": 30982.602,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.39677177954024156,
-      "convictionPct": 86.1,
+      "curPrice": 0.378490647815829,
+      "convictionPct": 89.3,
       "startEt": "4:00 PM ET",
       "alignedNames": [
-        "HomeRunHazard",
-        "Multicoloured-Serf"
+        "Multicoloured-Serf",
+        "HomeRunHazard"
       ],
       "whaleDetails": [
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 17598.4257,
+          "avgPrice": 0.3453,
+          "pickLabel": "Grizzlies ML"
+        },
         {
           "name": "HomeRunHazard",
           "netCost": 13384.1763,
           "avgPrice": 0.4331476800951882,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "Multicoloured-Serf",
-          "netCost": 9608.9778,
-          "avgPrice": 0.35,
           "pickLabel": "Grizzlies ML"
         }
       ],
@@ -802,10 +802,10 @@
       "alertedAt": "2026-11-29T15:28:59.038658+00:00",
       "fanduelOdds": "+164",
       "fanduelOddsInt": 164,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "+164",
-      "polyOdds": "+152",
-      "steamEdgePct": 1.8,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+169",
+      "polyOdds": "+164",
+      "steamEdgePct": 0.7,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 1.0,
       "status": "PENDING",
@@ -891,28 +891,28 @@
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
       "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (86% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (89% Conviction)",
       "nAligned": 2,
-      "totalStake": 22993.1541,
+      "totalStake": 30982.602,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.39677177954024156,
-      "convictionPct": 86.1,
+      "curPrice": 0.378490647815829,
+      "convictionPct": 89.3,
       "startEt": "4:00 PM ET",
       "alignedNames": [
-        "HomeRunHazard",
-        "Multicoloured-Serf"
+        "Multicoloured-Serf",
+        "HomeRunHazard"
       ],
       "whaleDetails": [
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 17598.4257,
+          "avgPrice": 0.3453,
+          "pickLabel": "Grizzlies ML"
+        },
         {
           "name": "HomeRunHazard",
           "netCost": 13384.1763,
           "avgPrice": 0.4331476800951882,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "Multicoloured-Serf",
-          "netCost": 9608.9778,
-          "avgPrice": 0.35,
           "pickLabel": "Grizzlies ML"
         }
       ],
@@ -920,10 +920,10 @@
       "alertedAt": "2026-11-29T15:28:59.038658+00:00",
       "fanduelOdds": "+164",
       "fanduelOddsInt": 164,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "+164",
-      "polyOdds": "+152",
-      "steamEdgePct": 1.8,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+169",
+      "polyOdds": "+164",
+      "steamEdgePct": 0.7,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 1.0,
       "status": "PENDING",
