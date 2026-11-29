@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T23:14:01.842795+00:00",
+  "updatedAt": "2026-11-29T23:17:44.046255+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -851,9 +851,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
       "nAligned": 4,
-      "totalStake": 157795.6359,
+      "totalStake": 162365.4297,
       "avgEntry": 0.6130402455184283,
-      "curPrice": 0.6376468912363411,
+      "curPrice": 0.6428674655060361,
       "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
@@ -883,7 +883,7 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 17699.0385,
+          "netCost": 22268.8323,
           "avgPrice": 0.48,
           "pickLabel": "Browns (-6.5)"
         }
@@ -893,10 +893,10 @@
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
-      "bestBookOdds": "-255",
-      "polyOdds": "-176",
+      "bestBookOdds": "-260",
+      "polyOdds": "-180",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.1,
+      "polySavesVigPct": 7.9,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
@@ -1034,9 +1034,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
       "nAligned": 4,
-      "totalStake": 157795.6359,
+      "totalStake": 162365.4297,
       "avgEntry": 0.6130402455184283,
-      "curPrice": 0.6376468912363411,
+      "curPrice": 0.6428674655060361,
       "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
@@ -1066,7 +1066,7 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 17699.0385,
+          "netCost": 22268.8323,
           "avgPrice": 0.48,
           "pickLabel": "Browns (-6.5)"
         }
@@ -1076,10 +1076,10 @@
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
-      "bestBookOdds": "-255",
-      "polyOdds": "-176",
+      "bestBookOdds": "-260",
+      "polyOdds": "-180",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.1,
+      "polySavesVigPct": 7.9,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
