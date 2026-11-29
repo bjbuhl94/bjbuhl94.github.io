@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T19:45:21.438934+00:00",
+  "updatedAt": "2026-11-29T19:52:48.620339+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": -0.17,
         "dollarPnl": -1.7,
-        "staked": 693043.51,
+        "staked": 697212.88,
         "winRate": 50.0,
         "picks": [
           "Grizzlies ML (OPEN)",
@@ -773,29 +773,29 @@
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
       "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (94% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (95% Conviction)",
       "nAligned": 3,
-      "totalStake": 49092.1827,
+      "totalStake": 53261.5543,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.39457359062382863,
-      "convictionPct": 94.3,
+      "curPrice": 0.3949253708035328,
+      "convictionPct": 94.9,
       "startEt": "4:00 PM ET",
       "alignedNames": [
-        "HomeRunHazard",
         "Multicoloured-Serf",
+        "HomeRunHazard",
         "Flaznorp"
       ],
       "whaleDetails": [
         {
-          "name": "HomeRunHazard",
-          "netCost": 24563.7125,
-          "avgPrice": 0.395225129317077,
+          "name": "Multicoloured-Serf",
+          "netCost": 27130.8997,
+          "avgPrice": 0.39065598865857,
           "pickLabel": "Grizzlies ML"
         },
         {
-          "name": "Multicoloured-Serf",
-          "netCost": 22961.5281,
-          "avgPrice": 0.37261702811059866,
+          "name": "HomeRunHazard",
+          "netCost": 24563.7125,
+          "avgPrice": 0.395225129317077,
           "pickLabel": "Grizzlies ML"
         },
         {
@@ -898,29 +898,29 @@
       "pickLabel": "Grizzlies ML",
       "primaryTitle": "Lakers vs. Grizzlies",
       "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (94% Conviction)",
+      "tierLabel": "Top NBA Sharp Consensus (95% Conviction)",
       "nAligned": 3,
-      "totalStake": 49092.1827,
+      "totalStake": 53261.5543,
       "avgEntry": 0.3983997630116348,
-      "curPrice": 0.39457359062382863,
-      "convictionPct": 94.3,
+      "curPrice": 0.3949253708035328,
+      "convictionPct": 94.9,
       "startEt": "4:00 PM ET",
       "alignedNames": [
-        "HomeRunHazard",
         "Multicoloured-Serf",
+        "HomeRunHazard",
         "Flaznorp"
       ],
       "whaleDetails": [
         {
-          "name": "HomeRunHazard",
-          "netCost": 24563.7125,
-          "avgPrice": 0.395225129317077,
+          "name": "Multicoloured-Serf",
+          "netCost": 27130.8997,
+          "avgPrice": 0.39065598865857,
           "pickLabel": "Grizzlies ML"
         },
         {
-          "name": "Multicoloured-Serf",
-          "netCost": 22961.5281,
-          "avgPrice": 0.37261702811059866,
+          "name": "HomeRunHazard",
+          "netCost": 24563.7125,
+          "avgPrice": 0.395225129317077,
           "pickLabel": "Grizzlies ML"
         },
         {
