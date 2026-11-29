@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-29T21:30:00.603560+00:00",
+  "updatedAt": "2026-11-29T21:31:49.195586+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -850,16 +850,17 @@
       "primaryTitle": "Raiders vs. Browns",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
-      "nAligned": 3,
-      "totalStake": 140016.31339999998,
+      "nAligned": 4,
+      "totalStake": 156712.5817,
       "avgEntry": 0.6130402455184283,
       "curPrice": 0.6376468912363411,
-      "convictionPct": 97.8,
+      "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
         "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
         "gmpm2",
-        "HomeRunHazard"
+        "HomeRunHazard",
+        "Multicoloured-Serf"
       ],
       "whaleDetails": [
         {
@@ -879,17 +880,23 @@
           "netCost": 36432.0526,
           "avgPrice": 0.5677053011937626,
           "pickLabel": "Browns (-3.5)"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 16696.2683,
+          "avgPrice": 0.48,
+          "pickLabel": "Browns (-6.5)"
         }
       ],
       "exitWarned": true,
       "alertedAt": "2026-11-29T00:29:48.914330+00:00",
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "-255",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-251",
       "polyOdds": "-176",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.1,
+      "polySavesVigPct": 7.7,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
@@ -1026,16 +1033,17 @@
       "primaryTitle": "Raiders vs. Browns",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
-      "nAligned": 3,
-      "totalStake": 140016.31339999998,
+      "nAligned": 4,
+      "totalStake": 156712.5817,
       "avgEntry": 0.6130402455184283,
       "curPrice": 0.6376468912363411,
-      "convictionPct": 97.8,
+      "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
         "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
         "gmpm2",
-        "HomeRunHazard"
+        "HomeRunHazard",
+        "Multicoloured-Serf"
       ],
       "whaleDetails": [
         {
@@ -1055,17 +1063,23 @@
           "netCost": 36432.0526,
           "avgPrice": 0.5677053011937626,
           "pickLabel": "Browns (-3.5)"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 16696.2683,
+          "avgPrice": 0.48,
+          "pickLabel": "Browns (-6.5)"
         }
       ],
       "exitWarned": true,
       "alertedAt": "2026-11-29T00:29:48.914330+00:00",
       "fanduelOdds": "-260",
       "fanduelOddsInt": -260,
-      "bestBook": "FanDuel",
-      "bestBookOdds": "-255",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-251",
       "polyOdds": "-176",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 8.1,
+      "polySavesVigPct": 7.7,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
