@@ -1,0 +1,95 @@
+{
+  "brand": "SharpAlign",
+  "legalEntity": "SharpAlign Analytics LLC (Maryland)",
+  "updatedAt": "2026-11-30T18:04:25.662257+00:00",
+  "launchTargetDate": "2026-12-04",
+  "monthlyPriceDollars": 25.0,
+  "subscribers": {
+    "paidActive": 0,
+    "paidChannelTotalSeats": 2,
+    "freeProspects": 0,
+    "freeChannelTotalSeats": 2,
+    "conversionPct": 0.0,
+    "netNewPaid7d": 0,
+    "netNewFree7d": 0,
+    "churnedTotal": 0,
+    "referredSubscribers": 0
+  },
+  "revenue": {
+    "grossMrrDollars": 0.0,
+    "arrRunRateDollars": 0.0,
+    "estWhopFeesDollars": 0.0,
+    "netOperatingMrrDollars": 0.0,
+    "taxVault28PctDollars": 0.0,
+    "netAfterTaxMrrDollars": 0.0,
+    "startupCostDollars": 164.94,
+    "startupRecoveredPct": 0.0
+  },
+  "channels": {
+    "botUsername": "@SharpAlignOfficialBot",
+    "botConnected": true,
+    "freeHandle": "@SharpAlignProof",
+    "freeUrl": "https://t.me/SharpAlignProof",
+    "paidChannelTitle": "SharpAlign \u2014 All Access Feed",
+    "checkoutUrl": "https://whop.com/sharpalign/",
+    "publicSiteUrl": "https://sharpaligned.com",
+    "whopApiConnected": false
+  },
+  "broadcastStats": {
+    "paidSignalsTotal": 2,
+    "paidExitWarningsTotal": 0,
+    "freeLocksTotal": 2,
+    "freeMidGameUnblursTotal": 0,
+    "lastDailyRecapDate": "2026-11-29 (Seeded)"
+  },
+  "publicAuditRecord": {
+    "wins": 71,
+    "losses": 37,
+    "pushes": 1,
+    "settled": 109,
+    "win_rate_pct": 65.7,
+    "units": 24.16
+  },
+  "milestones": [
+    {
+      "label": "Month 1 Launch Target (Dec 2026)",
+      "targetSubs": 15,
+      "targetMrrDollars": 375,
+      "currentSubs": 0,
+      "progressPct": 0.0
+    },
+    {
+      "label": "NFL Playoffs & Super Bowl (Jan\u2013Feb 2027)",
+      "targetSubs": 50,
+      "targetMrrDollars": 1250,
+      "currentSubs": 0,
+      "progressPct": 0.0
+    },
+    {
+      "label": "March Madness & NBA Playoffs (Mar\u2013May 2027)",
+      "targetSubs": 125,
+      "targetMrrDollars": 3125,
+      "currentSubs": 0,
+      "progressPct": 0.0
+    },
+    {
+      "label": "2027 NFL Season Kickoff (Sep 2027)",
+      "targetSubs": 400,
+      "targetMrrDollars": 10000,
+      "currentSubs": 0,
+      "progressPct": 0.0
+    }
+  ],
+  "dailyHistory": [
+    {
+      "date": "2026-11-30",
+      "paidSubscribers": 0,
+      "freeProspects": 0,
+      "freeChannelTotalSeats": 2,
+      "paidChannelTotalSeats": 2,
+      "grossMrrDollars": 0.0,
+      "netAfterTaxMrrDollars": 0.0,
+      "conversionPct": 0.0
+    }
+  ]
+}
