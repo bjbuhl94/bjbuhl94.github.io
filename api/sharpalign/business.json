@@ -1,11 +1,13 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-11-30T18:04:25.662257+00:00",
+  "updatedAt": "2026-11-30T18:19:16.423479+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
+    "totalActiveUsers": 0,
     "paidActive": 0,
+    "compActive": 0,
     "paidChannelTotalSeats": 2,
     "freeProspects": 0,
     "freeChannelTotalSeats": 2,
@@ -14,6 +16,26 @@
     "netNewFree7d": 0,
     "churnedTotal": 0,
     "referredSubscribers": 0
+  },
+  "cohorts": {
+    "summary": {
+      "totalActiveUsers": 0,
+      "paidActiveCount": 0,
+      "compActiveCount": 0,
+      "overallAvgUnitsSinceJoined": 0.0,
+      "overallAvgDollarsSinceJoined": 0.0,
+      "paidAvgUnitsSinceJoined": 0.0,
+      "paidAvgDollarsSinceJoined": 0.0,
+      "compAvgUnitsSinceJoined": 0.0,
+      "compAvgDollarsSinceJoined": 0.0,
+      "overallAvgTenureDays": 0.0,
+      "paidAvgTenureDays": 0.0,
+      "compAvgTenureDays": 0.0,
+      "usersInProfitCount": 0,
+      "pctUsersInProfit": 0.0
+    },
+    "paidMembers": [],
+    "compMembers": []
   },
   "revenue": {
     "grossMrrDollars": 0.0,
@@ -83,10 +105,13 @@
   "dailyHistory": [
     {
       "date": "2026-11-30",
+      "totalActiveUsers": 0,
       "paidSubscribers": 0,
+      "compSubscribers": 0,
       "freeProspects": 0,
       "freeChannelTotalSeats": 2,
       "paidChannelTotalSeats": 2,
+      "overallAvgUnits": 0.0,
       "grossMrrDollars": 0.0,
       "netAfterTaxMrrDollars": 0.0,
       "conversionPct": 0.0
