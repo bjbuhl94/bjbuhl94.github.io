@@ -1134,5 +1134,34 @@
       "finalScore": "KC 27 \u2013 BAL 20"
     }
   ],
-  "movedReferencePicks": []
+  "movedReferencePicks": [
+    {
+      "sport": "nfl",
+      "selection": "Washington Commanders -6.5",
+      "game": "Washington Commanders at Arizona Cardinals",
+      "kickoff": "2026-11-29T21:25:00.000Z",
+      "odds": -118,
+      "confidence": 56,
+      "stakeUnits": 2,
+      "result": "win",
+      "profit_cents": 917,
+      "finalScore": "Washington Commanders 27 \u2013 Arizona Cardinals 17",
+      "countsTowardRecord": false,
+      "note": "Excluded from official record (no longer qualified at kickoff)"
+    },
+    {
+      "sport": "nfl",
+      "selection": "New England Patriots +1.5",
+      "game": "New England Patriots at Los Angeles Chargers",
+      "kickoff": "2026-11-29T21:05:00.000Z",
+      "odds": -115,
+      "confidence": 56,
+      "stakeUnits": 1,
+      "result": "win",
+      "profit_cents": 431,
+      "finalScore": "New England Patriots 35 \u2013 Los Angeles Chargers 10",
+      "countsTowardRecord": false,
+      "note": "Excluded from official record (no longer qualified at kickoff)"
+    }
+  ]
 }
