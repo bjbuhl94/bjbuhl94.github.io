@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-30T21:29:46.304941+00:00",
+  "updatedAt": "2026-11-30T21:32:50.445521+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,13 +19,13 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 39,
+    "wins": 40,
     "losses": 20,
-    "pending": 2,
+    "pending": 1,
     "total": 61,
-    "units": 11.09,
+    "units": 12.33,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 110.9
+    "dollarPnl": 123.3
   },
   "summary": {
     "NFL": {
@@ -47,13 +47,13 @@
       "dollarPnl": -27.8
     },
     "NHL": {
-      "wins": 7,
+      "wins": 8,
       "losses": 2,
-      "pending": 1,
+      "pending": 0,
       "total": 10,
-      "units": 4.05,
+      "units": 5.29,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 40.5
+      "dollarPnl": 52.9
     },
     "CFB": {
       "wins": 7,
@@ -104,15 +104,15 @@
   "teams": {
     "NHL": {
       "Senators": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
-        "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
+        "pending": 0,
+        "units": 1.24,
+        "dollarPnl": 12.4,
         "staked": 74967.25,
-        "winRate": 0.0,
+        "winRate": 100.0,
         "picks": [
-          "Senators ML (OPEN)"
+          "Senators ML (W)"
         ]
       },
       "Predators": {
@@ -715,46 +715,6 @@
   },
   "activePicks": [
     {
-      "signalKey": "nhl-ott-nsh-2026-11-30::TEAM::Senators",
-      "sport": "NHL",
-      "eventSlug": "nhl-ott-nsh-2026-11-30",
-      "eventTitle": "Senators vs. Predators",
-      "family": "TEAM",
-      "side": "Senators",
-      "pickLabel": "Senators ML",
-      "primaryTitle": "Senators vs. Predators",
-      "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
-      "recommendedUnits": 2.0,
-      "recommendedDollars": 20.0,
-      "nAligned": 3,
-      "totalStake": 74967.25,
-      "avgEntry": 0.5799,
-      "curPrice": 0.564,
-      "fanduelOdds": "-162",
-      "bestBook": "DraftKings",
-      "bestBookOdds": "-142",
-      "polyOdds": "-147",
-      "steamEdgePct": 0.8,
-      "polySavesVigPct": 0.0,
-      "polyUnitsPnl": null,
-      "convictionPct": 84.0,
-      "startEt": "1:00 PM ET",
-      "alignedNames": [
-        "robloxgamblemaster-2008-10-18",
-        "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-        "purplegatto"
-      ],
-      "exitWarned": false,
-      "countsTowardRecord": true,
-      "alertedAt": "2026-11-30T17:49:11.354087+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
-    },
-    {
       "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
       "sport": "NBA",
       "eventSlug": "nba-okc-bkn-2026-11-30",
@@ -833,7 +793,7 @@
       "polyOdds": "-147",
       "steamEdgePct": 0.8,
       "polySavesVigPct": 0.0,
-      "polyUnitsPnl": null,
+      "polyUnitsPnl": 1.44,
       "convictionPct": 84.0,
       "startEt": "1:00 PM ET",
       "alignedNames": [
@@ -844,11 +804,11 @@
       "exitWarned": false,
       "countsTowardRecord": true,
       "alertedAt": "2026-11-30T17:49:11.354087+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 1.24,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 12.4
     },
     {
       "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
@@ -4222,6 +4182,31 @@
       "unitDollarPnl": 3.8
     },
     {
+      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+      "wins": 4,
+      "losses": 0,
+      "units": 4.89,
+      "staked": 0.0,
+      "dollarPnl": 0.0,
+      "NFL_w": 0,
+      "NFL_l": 0,
+      "NBA_w": 0,
+      "NBA_l": 0,
+      "NHL_w": 4,
+      "NHL_l": 0,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 48.9
+    },
+    {
       "name": "keeptheblueflagflyinghigh",
       "wins": 8,
       "losses": 4,
@@ -4245,31 +4230,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 24.3
-    },
-    {
-      "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-      "wins": 3,
-      "losses": 0,
-      "units": 3.65,
-      "staked": 0.0,
-      "dollarPnl": 0.0,
-      "NFL_w": 0,
-      "NFL_l": 0,
-      "NBA_w": 0,
-      "NBA_l": 0,
-      "NHL_w": 3,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 36.5
     },
     {
       "name": "darkumbreon88",
@@ -4497,6 +4457,56 @@
       "unitDollarPnl": -4.2
     },
     {
+      "name": "robloxgamblemaster-2008-10-18",
+      "wins": 6,
+      "losses": 4,
+      "NFL_w": 1,
+      "NFL_l": 0,
+      "NBA_w": 4,
+      "NBA_l": 3,
+      "staked": 841114.26,
+      "dollarPnl": 203391.8,
+      "units": -1.0,
+      "NHL_w": 1,
+      "NHL_l": 1,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": -10.0
+    },
+    {
+      "name": "purplegatto",
+      "wins": 1,
+      "losses": 0,
+      "units": 1.24,
+      "staked": 0.0,
+      "dollarPnl": 0.0,
+      "NFL_w": 0,
+      "NFL_l": 0,
+      "NBA_w": 0,
+      "NBA_l": 0,
+      "NHL_w": 1,
+      "NHL_l": 0,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 12.4
+    },
+    {
       "name": "RJW1",
       "wins": 1,
       "losses": 0,
@@ -4645,31 +4655,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": -6.8
-    },
-    {
-      "name": "robloxgamblemaster-2008-10-18",
-      "wins": 5,
-      "losses": 4,
-      "NFL_w": 1,
-      "NFL_l": 0,
-      "NBA_w": 4,
-      "NBA_l": 3,
-      "staked": 841114.26,
-      "dollarPnl": 203391.8,
-      "units": -2.24,
-      "NHL_w": 0,
-      "NHL_l": 1,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": -22.4
     },
     {
       "name": "monkeymashingkeyboard",
