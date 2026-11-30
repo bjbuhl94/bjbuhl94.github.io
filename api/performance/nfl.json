@@ -96,7 +96,7 @@
       "result": "win",
       "profitCents": 373,
       "settledAt": "2026-11-26T01:00:00.000Z",
-      "finalScore": null
+      "finalScore": "Green Bay Packers 13 \u2013 Los Angeles Rams 26"
     },
     {
       "id": "nfl-settled-6",
@@ -111,7 +111,7 @@
       "result": "loss",
       "profitCents": -500,
       "settledAt": "2026-11-24T01:15:00.000Z",
-      "finalScore": null
+      "finalScore": "Cincinnati Bengals 20 \u2013 Washington Commanders 22"
     },
     {
       "id": "nfl-settled-7",
@@ -126,7 +126,7 @@
       "result": "win",
       "profitCents": 455,
       "settledAt": "2026-11-22T21:25:00.000Z",
-      "finalScore": null
+      "finalScore": "Jacksonville Jaguars 18 \u2013 New York Giants 23"
     },
     {
       "id": "nfl-settled-8",
@@ -141,7 +141,7 @@
       "result": "loss",
       "profitCents": -500,
       "settledAt": "2026-11-22T18:00:00.000Z",
-      "finalScore": null
+      "finalScore": "Baltimore Ravens 33 \u2013 Carolina Panthers 35"
     },
     {
       "id": "nfl-settled-9",
@@ -156,7 +156,7 @@
       "result": "win",
       "profitCents": 476,
       "settledAt": "2026-11-22T18:00:00.000Z",
-      "finalScore": null
+      "finalScore": "Arizona Cardinals 7 \u2013 Kansas City Chiefs 34"
     },
     {
       "id": "nfl-settled-10",
@@ -171,7 +171,7 @@
       "result": "loss",
       "profitCents": -500,
       "settledAt": "2026-11-22T18:00:00.000Z",
-      "finalScore": null
+      "finalScore": "New Orleans Saints 13 \u2013 Chicago Bears 21"
     },
     {
       "id": "nfl-settled-11",
@@ -186,7 +186,7 @@
       "result": "win",
       "profitCents": 463,
       "settledAt": "2026-11-22T18:00:00.000Z",
-      "finalScore": null
+      "finalScore": "Miami Dolphins 9 \u2013 Buffalo Bills 26"
     },
     {
       "id": "nfl-hybrid-2026.7-6c932a965110f3f89ec4a5f1a6ac256e-spreads-Los Angeles Rams--8.5",
