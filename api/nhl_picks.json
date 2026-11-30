@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -110",
     "rationale": "Offered at DraftKings (-110). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Jacob Fowler (0.910 reg SV%) vs Karel Vejmelka (Exp) (0.871 reg SV%). Skater availability: Mikhail Sergachev DTD; Kaiden Guhle DTD. Offered odds imply 52.4% vs 59.2% conservative downside estimate (+6.8% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-11-30T00:24:03.025251+00:00",
+    "updatedAt": "2026-11-30T01:59:05.541473+00:00",
     "status": "qualified"
   },
   {
@@ -44,7 +44,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel +100 (beats DraftKings -102)",
     "rationale": "Best available price at FanDuel (+100 vs DraftKings -102). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Cam Talbot (Exp) (0.902 reg SV%) vs Arturs Silovs (Exp) (0.879 reg SV%). Skater availability: Rickard Rakell DTD. Offered odds imply 50.0% vs 55.2% conservative downside estimate (+5.2% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-11-30T00:24:03.025251+00:00",
+    "updatedAt": "2026-11-30T01:59:05.541473+00:00",
     "status": "qualified"
   },
   {
@@ -68,7 +68,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -134 (beats DraftKings -135)",
     "rationale": "Best available price at FanDuel (-134 vs DraftKings -135). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Anthony Stolarz (Exp) (0.903 reg SV%) vs Dan Vladar (Exp) (0.889 reg SV%). Offered odds imply 57.3% vs 60.5% conservative downside estimate (+3.2% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-11-30T00:24:03.025251+00:00",
+    "updatedAt": "2026-11-30T01:59:05.541473+00:00",
     "status": "qualified"
   }
 ]
