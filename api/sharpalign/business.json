@@ -1,13 +1,13 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-11-30T19:56:57.728196+00:00",
+  "updatedAt": "2026-11-30T20:31:26.711641+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
-    "totalActiveUsers": 3,
+    "totalActiveUsers": 0,
     "paidActive": 0,
-    "compActive": 3,
+    "compActive": 0,
     "paidChannelTotalSeats": 2,
     "freeProspects": 0,
     "freeChannelTotalSeats": 2,
@@ -19,9 +19,9 @@
   },
   "cohorts": {
     "summary": {
-      "totalActiveUsers": 3,
+      "totalActiveUsers": 0,
       "paidActiveCount": 0,
-      "compActiveCount": 3,
+      "compActiveCount": 0,
       "overallAvgUnitsSinceJoined": 0.0,
       "overallAvgDollarsSinceJoined": 0.0,
       "paidAvgUnitsSinceJoined": 0.0,
@@ -32,80 +32,11 @@
       "paidAvgTenureDays": 0.0,
       "compAvgTenureDays": 0.0,
       "usersInProfitCount": 0,
-      "pctUsersInProfit": 0.0
+      "pctUsersInProfit": 0.0,
+      "pendingInvitesCount": 3
     },
     "paidMembers": [],
-    "compMembers": [
-      {
-        "memberId": "COMP-003",
-        "alias": "Friend #2 (Beta Tester)",
-        "tier": "COMP",
-        "status": "ACTIVE",
-        "joinedAt": "2026-11-30T19:12:34.861486+00:00",
-        "joinedDateEt": "Nov 30, 2026",
-        "tenureDays": 0.0,
-        "tenureLabel": "Today (1h)",
-        "monthlyRateDollars": 0.0,
-        "tokenMask": "SA-FRIEND-\u2022\u2022\u2022\u2022-732C",
-        "wins": 0,
-        "losses": 0,
-        "pushes": 0,
-        "playsSinceJoined": 0,
-        "winRatePct": 0.0,
-        "unitsSinceJoined": 0.0,
-        "dollarsSinceJoined": 0.0,
-        "activeDevicesCount": 0,
-        "maxDevices": 2,
-        "blockedAttempts": 0,
-        "sharingFlagged": false
-      },
-      {
-        "memberId": "COMP-002",
-        "alias": "Friend #1 (Beta Tester)",
-        "tier": "COMP",
-        "status": "ACTIVE",
-        "joinedAt": "2026-11-30T19:12:34.399637+00:00",
-        "joinedDateEt": "Nov 30, 2026",
-        "tenureDays": 0.0,
-        "tenureLabel": "Today (1h)",
-        "monthlyRateDollars": 0.0,
-        "tokenMask": "SA-FRIEND-\u2022\u2022\u2022\u2022-A3DB",
-        "wins": 0,
-        "losses": 0,
-        "pushes": 0,
-        "playsSinceJoined": 0,
-        "winRatePct": 0.0,
-        "unitsSinceJoined": 0.0,
-        "dollarsSinceJoined": 0.0,
-        "activeDevicesCount": 0,
-        "maxDevices": 2,
-        "blockedAttempts": 0,
-        "sharingFlagged": false
-      },
-      {
-        "memberId": "COMP-001",
-        "alias": "Ben (Founder Test)",
-        "tier": "COMP",
-        "status": "ACTIVE",
-        "joinedAt": "2026-11-30T18:47:54.706599+00:00",
-        "joinedDateEt": "Nov 30, 2026",
-        "tenureDays": 0.0,
-        "tenureLabel": "Today (1h)",
-        "monthlyRateDollars": 0.0,
-        "tokenMask": "SA-FRIEND-\u2022\u2022\u2022\u2022-143F",
-        "wins": 0,
-        "losses": 0,
-        "pushes": 0,
-        "playsSinceJoined": 0,
-        "winRatePct": 0.0,
-        "unitsSinceJoined": 0.0,
-        "dollarsSinceJoined": 0.0,
-        "activeDevicesCount": 0,
-        "maxDevices": 2,
-        "blockedAttempts": 0,
-        "sharingFlagged": false
-      }
-    ]
+    "compMembers": []
   },
   "revenue": {
     "grossMrrDollars": 0.0,
@@ -124,7 +55,7 @@
     "freeUrl": "https://t.me/SharpAlignProof",
     "paidChannelTitle": "SharpAlign \u2014 All Access Feed",
     "checkoutUrl": "https://whop.com/sharpalign/",
-    "publicSiteUrl": "",
+    "publicSiteUrl": "https://sharpaligned.com",
     "whopApiConnected": false
   },
   "broadcastStats": {
@@ -175,9 +106,9 @@
   "dailyHistory": [
     {
       "date": "2026-11-30",
-      "totalActiveUsers": 3,
+      "totalActiveUsers": 0,
       "paidSubscribers": 0,
-      "compSubscribers": 3,
+      "compSubscribers": 0,
       "freeProspects": 0,
       "freeChannelTotalSeats": 2,
       "paidChannelTotalSeats": 2,
