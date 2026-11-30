@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-11-30T00:00:11.783401+00:00",
+  "updatedAt": "2026-11-30T00:07:15.399134+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -20,12 +20,12 @@
   ],
   "overall": {
     "wins": 43,
-    "losses": 22,
-    "pending": 1,
+    "losses": 23,
+    "pending": 0,
     "total": 66,
-    "units": 14.07,
+    "units": 11.07,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 140.7
+    "dollarPnl": 110.7
   },
   "summary": {
     "NFL": {
@@ -39,12 +39,12 @@
     },
     "NBA": {
       "wins": 12,
-      "losses": 10,
-      "pending": 1,
+      "losses": 11,
+      "pending": 0,
       "total": 23,
-      "units": -0.02,
+      "units": -3.02,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -0.2
+      "dollarPnl": -30.2
     },
     "NHL": {
       "wins": 7,
@@ -105,14 +105,14 @@
     "NBA": {
       "Grizzlies": {
         "wins": 1,
-        "losses": 1,
-        "pending": 1,
-        "units": -0.17,
-        "dollarPnl": -1.7,
+        "losses": 2,
+        "pending": 0,
+        "units": -3.17,
+        "dollarPnl": -31.7,
         "staked": 841168.66,
-        "winRate": 50.0,
+        "winRate": 33.3,
         "picks": [
-          "Grizzlies ML (OPEN)",
+          "Grizzlies ML (L)",
           "Grizzlies ML (L)",
           "Grizzlies ML (W)"
         ]
@@ -762,82 +762,7 @@
       }
     }
   },
-  "activePicks": [
-    {
-      "signalKey": "nba-lal-mem-2026-11-29::TEAM::Grizzlies",
-      "sport": "NBA",
-      "eventSlug": "nba-lal-mem-2026-11-29",
-      "eventTitle": "Lakers vs. Grizzlies",
-      "family": "TEAM",
-      "side": "Grizzlies",
-      "pickLabel": "Grizzlies ML",
-      "primaryTitle": "Lakers vs. Grizzlies",
-      "tier": 0,
-      "tierLabel": "2 Top NBA Sharps Aligned (98% Conviction)",
-      "nAligned": 5,
-      "totalStake": 197217.3345,
-      "avgEntry": 0.37439527945420026,
-      "curPrice": 0.37637312886155044,
-      "convictionPct": 98.0,
-      "startEt": "4:00 PM ET",
-      "alignedNames": [
-        "BreakTheBank",
-        "robloxgamblemaster-2008-10-18",
-        "Multicoloured-Serf",
-        "HomeRunHazard",
-        "Flaznorp"
-      ],
-      "whaleDetails": [
-        {
-          "name": "BreakTheBank",
-          "netCost": 89955.7802,
-          "avgPrice": 0.3728694738564448,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "robloxgamblemaster-2008-10-18",
-          "netCost": 54000.0,
-          "avgPrice": 0.36,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "Multicoloured-Serf",
-          "netCost": 27130.8997,
-          "avgPrice": 0.39065598865857,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "HomeRunHazard",
-          "netCost": 24563.7125,
-          "avgPrice": 0.395225129317077,
-          "pickLabel": "Grizzlies ML"
-        },
-        {
-          "name": "Flaznorp",
-          "netCost": 1566.9421,
-          "avgPrice": 0.35,
-          "pickLabel": "Grizzlies ML"
-        }
-      ],
-      "exitWarned": false,
-      "alertedAt": "2026-11-29T15:28:59.038658+00:00",
-      "fanduelOdds": "+164",
-      "fanduelOddsInt": 164,
-      "bestBook": "DraftKings",
-      "bestBookOdds": "+169",
-      "polyOdds": "+166",
-      "steamEdgePct": 0.5,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 3.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "countsTowardRecord": true,
-      "recommendedDollars": 30.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
-    }
-  ],
+  "activePicks": [],
   "activeExitWarnings": [
     {
       "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
@@ -851,9 +776,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
       "nAligned": 4,
-      "totalStake": 162365.4297,
+      "totalStake": 164317.4236,
       "avgEntry": 0.6130402455184283,
-      "curPrice": 0.6428674655060361,
+      "curPrice": 0.6480880397757312,
       "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
@@ -883,7 +808,7 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 22268.8323,
+          "netCost": 24220.8262,
           "avgPrice": 0.48,
           "pickLabel": "Browns (-6.5)"
         }
@@ -894,9 +819,9 @@
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
       "bestBookOdds": "-260",
-      "polyOdds": "-180",
+      "polyOdds": "-184",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 7.9,
+      "polySavesVigPct": 7.4,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
@@ -975,13 +900,14 @@
       "steamEdgePct": 0.5,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 3.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": false,
+      "unitsPnl": -3.0,
       "countsTowardRecord": true,
+      "polyUnitsPnl": -3.0,
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": -30.0
     },
     {
       "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
@@ -1034,9 +960,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (98% Conviction)",
       "nAligned": 4,
-      "totalStake": 162365.4297,
+      "totalStake": 164317.4236,
       "avgEntry": 0.6130402455184283,
-      "curPrice": 0.6428674655060361,
+      "curPrice": 0.6480880397757312,
       "convictionPct": 98.0,
       "startEt": "8:20 PM ET",
       "alignedNames": [
@@ -1066,7 +992,7 @@
         },
         {
           "name": "Multicoloured-Serf",
-          "netCost": 22268.8323,
+          "netCost": 24220.8262,
           "avgPrice": 0.48,
           "pickLabel": "Browns (-6.5)"
         }
@@ -1077,9 +1003,9 @@
       "fanduelOddsInt": -260,
       "bestBook": "FanDuel",
       "bestBookOdds": "-260",
-      "polyOdds": "-180",
+      "polyOdds": "-184",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 7.9,
+      "polySavesVigPct": 7.4,
       "recommendedUnits": 3.0,
       "status": "PENDING",
       "won": null,
@@ -4164,14 +4090,14 @@
     {
       "name": "BreakTheBank",
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "NFL_w": 7,
       "NFL_l": 1,
       "NBA_w": 2,
-      "NBA_l": 2,
-      "staked": 1295133.2,
-      "dollarPnl": 175703.2,
-      "units": 3.38,
+      "NBA_l": 3,
+      "staked": 1385088.98,
+      "dollarPnl": 85747.42,
+      "units": 0.38,
       "NHL_w": 0,
       "NHL_l": 0,
       "CFB_w": 0,
@@ -4184,57 +4110,7 @@
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 33.8
-    },
-    {
-      "name": "HomeRunHazard",
-      "wins": 14,
-      "losses": 9,
-      "NFL_w": 4,
-      "NFL_l": 3,
-      "NBA_w": 4,
-      "NBA_l": 2,
-      "staked": 242419.96,
-      "dollarPnl": 71129.82,
-      "units": 4.33,
-      "NHL_w": 3,
-      "NHL_l": 1,
-      "CFB_w": 3,
-      "CFB_l": 3,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 43.3
-    },
-    {
-      "name": "Multicoloured-Serf",
-      "wins": 6,
-      "losses": 2,
-      "NFL_w": 2,
-      "NFL_l": 0,
-      "NBA_w": 2,
-      "NBA_l": 0,
-      "staked": 207950.25,
-      "dollarPnl": 176270.99,
-      "units": 3.58,
-      "NHL_w": 1,
-      "NHL_l": 1,
-      "CFB_w": 1,
-      "CFB_l": 1,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 35.8
+      "unitDollarPnl": 3.8
     },
     {
       "name": "nigiri99",
@@ -4287,6 +4163,31 @@
       "unitDollarPnl": 24.3
     },
     {
+      "name": "HomeRunHazard",
+      "wins": 14,
+      "losses": 10,
+      "NFL_w": 4,
+      "NFL_l": 3,
+      "NBA_w": 4,
+      "NBA_l": 3,
+      "staked": 266983.67,
+      "dollarPnl": 46566.11,
+      "units": 1.33,
+      "NHL_w": 3,
+      "NHL_l": 1,
+      "CFB_w": 3,
+      "CFB_l": 3,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 13.3
+    },
+    {
       "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
       "wins": 3,
       "losses": 0,
@@ -4310,6 +4211,31 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 36.5
+    },
+    {
+      "name": "Multicoloured-Serf",
+      "wins": 6,
+      "losses": 3,
+      "NFL_w": 2,
+      "NFL_l": 0,
+      "NBA_w": 2,
+      "NBA_l": 1,
+      "staked": 235081.15,
+      "dollarPnl": 149140.09,
+      "units": 0.58,
+      "NHL_w": 1,
+      "NHL_l": 1,
+      "CFB_w": 1,
+      "CFB_l": 1,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 5.8
     },
     {
       "name": "darkumbreon88",
@@ -4412,31 +4338,6 @@
       "unitDollarPnl": 11.4
     },
     {
-      "name": "robloxgamblemaster-2008-10-18",
-      "wins": 5,
-      "losses": 3,
-      "NFL_w": 1,
-      "NFL_l": 0,
-      "NBA_w": 4,
-      "NBA_l": 2,
-      "staked": 787114.26,
-      "dollarPnl": 257391.8,
-      "units": 0.76,
-      "NHL_w": 0,
-      "NHL_l": 1,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 7.6
-    },
-    {
       "name": "drainedandpoor",
       "wins": 6,
       "losses": 4,
@@ -4485,31 +4386,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": -1.6
-    },
-    {
-      "name": "Flaznorp",
-      "wins": 1,
-      "losses": 0,
-      "NFL_w": 0,
-      "NFL_l": 0,
-      "NBA_w": 1,
-      "NBA_l": 0,
-      "staked": 5760.08,
-      "dollarPnl": 6367.34,
-      "units": 1.02,
-      "NHL_w": 0,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 10.2
     },
     {
       "name": "RJW1",
@@ -4687,6 +4563,31 @@
       "unitDollarPnl": 2.2
     },
     {
+      "name": "robloxgamblemaster-2008-10-18",
+      "wins": 5,
+      "losses": 4,
+      "NFL_w": 1,
+      "NFL_l": 0,
+      "NBA_w": 4,
+      "NBA_l": 3,
+      "staked": 841114.26,
+      "dollarPnl": 203391.8,
+      "units": -2.24,
+      "NHL_w": 0,
+      "NHL_l": 1,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": -22.4
+    },
+    {
       "name": "NHL Pick Model",
       "isModel": true,
       "badge": "\ud83e\udd16",
@@ -4823,6 +4724,31 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": -8.0
+    },
+    {
+      "name": "Flaznorp",
+      "wins": 1,
+      "losses": 1,
+      "NFL_w": 0,
+      "NFL_l": 0,
+      "NBA_w": 1,
+      "NBA_l": 1,
+      "staked": 7327.02,
+      "dollarPnl": 4800.4,
+      "units": -1.98,
+      "NHL_w": 0,
+      "NHL_l": 0,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": -19.8
     },
     {
       "name": "monkeymashingkeyboard",
