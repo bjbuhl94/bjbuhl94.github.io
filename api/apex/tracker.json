@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:12:56.897598+00:00",
+  "updatedAt": "2026-12-01T17:16:39.865415+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -170,8 +170,8 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 12.29,
-        "endDate": "",
+        "daysLeft": 12.28,
+        "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
       }
@@ -224,7 +224,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-01T17:07:29.715461+00:00",
+    "updatedAt": "2026-12-01T17:16:32.436236+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -466,7 +466,7 @@
         ],
         "totalStake": 188342.0,
         "refPrice": 0.855,
-        "daysLeft": 15.286477721643518,
+        "daysLeft": 15.280204745983797,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -484,7 +484,25 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 8.286477721643518,
+        "daysLeft": 8.280204745983797,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a::NO",
+        "cid": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
+        "title": "Next Israeli government formed by December 6, 2026?",
+        "slug": "next-israeli-government-formed-by",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 7943.0,
+        "refPrice": 0.71,
+        "daysLeft": 6.280204745983796,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -502,30 +520,12 @@
         ],
         "totalStake": 7927.0,
         "refPrice": 0.765,
-        "daysLeft": 12.286477721643518,
+        "daysLeft": 12.280204745983797,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
         "usQuote": 0.74,
         "radarStatus": "OPEN_POSITION"
-      },
-      {
-        "signalKey": "apex5::0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a::NO",
-        "cid": "0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a",
-        "title": "Next Israeli government formed by December 6, 2026?",
-        "slug": "next-israeli-government-formed-by",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 7496.0,
-        "refPrice": 0.67,
-        "daysLeft": 6.286477721643519,
-        "category": "Special Events",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
       },
       {
         "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
@@ -538,9 +538,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5604.0,
-        "refPrice": 0.315,
-        "daysLeft": 15.286477721643518,
+        "totalStake": 5427.0,
+        "refPrice": 0.305,
+        "daysLeft": 15.280204745983797,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -556,9 +556,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3677.0,
-        "refPrice": 0.25,
-        "daysLeft": 19.286477721643518,
+        "totalStake": 3750.0,
+        "refPrice": 0.255,
+        "daysLeft": 19.2802047459838,
         "category": "Culture & Media",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -576,7 +576,7 @@
         ],
         "totalStake": 3512.0,
         "refPrice": 0.855,
-        "daysLeft": 15.286477721643518,
+        "daysLeft": 15.280204745983797,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -594,7 +594,7 @@
         ],
         "totalStake": 3160.0,
         "refPrice": 0.215,
-        "daysLeft": 16.286477721643518,
+        "daysLeft": 16.2802047459838,
         "category": "Macro & Fed",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -742,6 +742,6 @@
       }
     ],
     "byCategory": [],
-    "updatedAt": "2026-12-01T17:07:27.241865+00:00"
+    "updatedAt": "2026-12-01T17:16:29.235995+00:00"
   }
 }
