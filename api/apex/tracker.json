@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T22:34:24.804507+00:00",
+  "updatedAt": "2026-12-01T23:03:40.468455+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
   "combinedAccount": {
     "startingBankroll": 1000.0,
     "settledEquity": 1000.0,
-    "mtmEquity": 999.4,
+    "mtmEquity": 1000.0,
     "realizedPnl": 0.0,
-    "unrealizedPnl": -0.6,
-    "netPnl": -0.6,
+    "unrealizedPnl": 0.0,
+    "netPnl": 0.0,
     "settledReturnPct": 0.0,
-    "mtmReturnPct": -0.06,
+    "mtmReturnPct": 0.0,
     "lockedCapital": 11.7,
     "freeCash": 988.3,
     "openCount": 1,
@@ -28,12 +28,12 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 500.0,
-    "mtmEquity": 499.4,
+    "mtmEquity": 500.0,
     "realizedPnl": 0.0,
-    "unrealizedPnl": -0.6,
-    "netPnl": -0.6,
+    "unrealizedPnl": 0.0,
+    "netPnl": 0.0,
     "settledReturnPct": 0.0,
-    "mtmReturnPct": -0.12,
+    "mtmReturnPct": 0.0,
     "lockedCapital": 11.7,
     "freeCash": 488.3,
     "utilizationPct": 2.3,
@@ -59,7 +59,7 @@
       "bandFloorEquity": 400.0,
       "sizeUpTargetEquity": 750.0,
       "dollarsToSizeUp": 250.0,
-      "mtmDollarsToSizeUp": 250.6,
+      "mtmDollarsToSizeUp": 250.0,
       "ifAllOpenWinEquity": 503.3,
       "dollarsToSizeUpIfAllOpenWin": 246.7,
       "nextUpLabel": "Tier 3 \u00b7 Mid-Scale Bridge ($750\u2013$999)",
@@ -72,14 +72,14 @@
       "canSizeDown": true,
       "sizeDownTriggerEquity": 399.99,
       "dollarsAboveSizeDown": 100.01,
-      "mtmDollarsAboveSizeDown": 99.41,
+      "mtmDollarsAboveSizeDown": 100.01,
       "sizeDownTiers": {
         "1u": 8.0,
         "2u": 16.0,
         "3u": 24.0
       },
       "bandProgressPct": 28.6,
-      "mtmBandProgressPct": 28.4,
+      "mtmBandProgressPct": 28.6,
       "ladder": [
         {
           "id": "drawdown_shield",
@@ -147,12 +147,12 @@
         "units": 1,
         "contracts": 15,
         "entryPrice": 0.78,
-        "currentPrice": 0.74,
-        "priceDeltaCents": -4.0,
+        "currentPrice": 0.78,
+        "priceDeltaCents": 0.0,
         "costDollars": 11.7,
-        "currentValueDollars": 11.1,
-        "unrealizedPnlDollars": -0.6,
-        "unrealizedRoiPct": -5.1,
+        "currentValueDollars": 11.7,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
         "maxPayoutDollars": 15.0,
         "toWinProfitDollars": 3.3,
         "settled": false,
@@ -170,7 +170,7 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 12.11,
+        "daysLeft": 12.04,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
@@ -205,7 +205,7 @@
         "label": "1u Tier",
         "openCount": 1,
         "lockedDollars": 11.7,
-        "unrealizedPnl": -0.6,
+        "unrealizedPnl": 0.0,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
@@ -217,14 +217,14 @@
         "category": "Politics & Gov",
         "openCount": 1,
         "lockedDollars": 11.7,
-        "unrealizedPnl": -0.6,
+        "unrealizedPnl": 0.0,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-01T21:19:37.802970+00:00",
+    "updatedAt": "2026-12-01T23:03:34.978010+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -234,11 +234,11 @@
         "auditedRoi": 14.8,
         "openCount": 1,
         "lockedDollars": 11.7,
-        "unrealizedPnl": -0.6,
+        "unrealizedPnl": 0.0,
         "wins": 0,
         "losses": 0,
         "realizedPnl": 0.0,
-        "netPnl": -0.6
+        "netPnl": 0.0
       },
       {
         "name": "WarriorPooh",
@@ -466,7 +466,7 @@
         ],
         "totalStake": 188342.0,
         "refPrice": 0.855,
-        "daysLeft": 15.111376757164352,
+        "daysLeft": 15.039192029652778,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -484,7 +484,7 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 8.11137675716435,
+        "daysLeft": 8.039192029652778,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -500,9 +500,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 8455.0,
-        "refPrice": 0.755,
-        "daysLeft": 6.111376757164352,
+        "totalStake": 8874.0,
+        "refPrice": 0.775,
+        "daysLeft": 6.039192029652778,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -518,14 +518,32 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 7927.0,
-        "refPrice": 0.765,
-        "daysLeft": 12.11137675716435,
+        "totalStake": 8342.0,
+        "refPrice": 0.805,
+        "daysLeft": 12.039192029652778,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
-        "usQuote": 0.74,
+        "usQuote": 0.78,
         "radarStatus": "OPEN_POSITION"
+      },
+      {
+        "signalKey": "apex5::0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630::NO",
+        "cid": "0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630",
+        "title": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
+        "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 7372.0,
+        "refPrice": 0.81,
+        "daysLeft": 15.039192029652778,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
       },
       {
         "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
@@ -538,9 +556,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5071.0,
-        "refPrice": 0.285,
-        "daysLeft": 15.111376757164352,
+        "totalStake": 5515.0,
+        "refPrice": 0.31,
+        "daysLeft": 15.039192029652778,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -556,28 +574,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3897.0,
-        "refPrice": 0.265,
-        "daysLeft": 19.111376757164354,
+        "totalStake": 3824.0,
+        "refPrice": 0.26,
+        "daysLeft": 19.039192029652778,
         "category": "Culture & Media",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630::NO",
-        "cid": "0xdc738460652d488aadba749f8ec540afcbf1011bb004aea01d065a289e494630",
-        "title": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-        "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 3594.0,
-        "refPrice": 0.875,
-        "daysLeft": 15.111376757164352,
-        "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -592,9 +592,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3193.0,
+        "totalStake": 3334.0,
         "refPrice": 0.215,
-        "daysLeft": 16.111376757164354,
+        "daysLeft": 16.039192029652778,
         "category": "Macro & Fed",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -742,6 +742,6 @@
       }
     ],
     "byCategory": [],
-    "updatedAt": "2026-12-01T21:19:35.956982+00:00"
+    "updatedAt": "2026-12-01T23:03:32.704016+00:00"
   }
 }

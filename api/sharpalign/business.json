@@ -1,7 +1,7 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-12-01T22:34:17.427841+00:00",
+  "updatedAt": "2026-12-01T23:03:30.830851+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
@@ -165,8 +165,8 @@
         "excludeFromUnitMath": false,
         "joinedAt": "2026-12-01T19:18:10+00:00",
         "joinedDateEt": "Dec 01, 2026",
-        "tenureDays": 0.1,
-        "tenureLabel": "Today (2h)",
+        "tenureDays": 0.2,
+        "tenureLabel": "Today (5h)",
         "monthlyRateDollars": 0.0,
         "tokenMask": "BB-Friend-7",
         "wins": 0,
