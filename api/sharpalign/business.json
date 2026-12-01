@@ -1,7 +1,7 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-12-01T01:22:14.146891+00:00",
+  "updatedAt": "2026-12-01T03:20:39.357699+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
@@ -28,26 +28,26 @@
       "paidAvgDollarsSinceJoined": 0.0,
       "compAvgUnitsSinceJoined": 0.0,
       "compAvgDollarsSinceJoined": 0.0,
-      "overallAvgTenureDays": 0.2,
+      "overallAvgTenureDays": 0.3,
       "paidAvgTenureDays": 0.0,
-      "compAvgTenureDays": 0.2,
+      "compAvgTenureDays": 0.3,
       "usersInProfitCount": 0,
       "pctUsersInProfit": 0.0,
-      "pendingInvitesCount": 2
+      "pendingInvitesCount": 10
     },
     "paidMembers": [],
     "compMembers": [
       {
-        "memberId": "COMP-001",
-        "alias": "Ben (Founder Test)",
+        "memberId": "BB-SELF",
+        "alias": "BB-Self (Ben Test)",
         "tier": "COMP",
         "status": "ACTIVE",
         "joinedAt": "2026-11-30T20:35:57+00:00",
         "joinedDateEt": "Nov 30, 2026",
-        "tenureDays": 0.2,
-        "tenureLabel": "Today (5h)",
+        "tenureDays": 0.3,
+        "tenureLabel": "Today (7h)",
         "monthlyRateDollars": 0.0,
-        "tokenMask": "SA-FRIEND-\u2022\u2022\u2022\u2022-143F",
+        "tokenMask": "BB-Self",
         "wins": 0,
         "losses": 0,
         "pushes": 0,
@@ -79,7 +79,7 @@
     "freeUrl": "https://t.me/SharpAlignProof",
     "paidChannelTitle": "SharpAlign \u2014 All Access Feed",
     "checkoutUrl": "https://whop.com/sharpalign/",
-    "publicSiteUrl": "",
+    "publicSiteUrl": "https://sharpaligned.com",
     "whopApiConnected": false
   },
   "broadcastStats": {
