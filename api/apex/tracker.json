@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-01T17:06:55.942557+00:00",
-  "liveAuthVerified": false,
-  "liveLinkVerifiedAt": null,
+  "updatedAt": "2026-12-01T17:07:36.733433+00:00",
+  "liveAuthVerified": true,
+  "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
   "combinedAccount": {
     "startingBankroll": 1000.0,
     "settledEquity": 1000.0,
-    "mtmEquity": 1000.0,
+    "mtmEquity": 999.4,
     "realizedPnl": 0.0,
-    "unrealizedPnl": 0.0,
-    "netPnl": 0.0,
+    "unrealizedPnl": -0.6,
+    "netPnl": -0.6,
     "settledReturnPct": 0.0,
-    "mtmReturnPct": 0.0,
-    "lockedCapital": 0.0,
-    "freeCash": 1000.0,
-    "openCount": 0,
+    "mtmReturnPct": -0.06,
+    "lockedCapital": 11.7,
+    "freeCash": 988.3,
+    "openCount": 1,
     "settledCount": 0,
     "wins": 0,
     "losses": 0,
     "winRatePct": null,
-    "openToWinProfit": 0.0,
-    "openMaxPayout": 0.0
+    "openToWinProfit": 3.3,
+    "openMaxPayout": 15.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -28,25 +28,25 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 500.0,
-    "mtmEquity": 500.0,
+    "mtmEquity": 499.4,
     "realizedPnl": 0.0,
-    "unrealizedPnl": 0.0,
-    "netPnl": 0.0,
+    "unrealizedPnl": -0.6,
+    "netPnl": -0.6,
     "settledReturnPct": 0.0,
-    "mtmReturnPct": 0.0,
-    "lockedCapital": 0.0,
-    "freeCash": 500.0,
-    "utilizationPct": 0.0,
+    "mtmReturnPct": -0.12,
+    "lockedCapital": 11.7,
+    "freeCash": 488.3,
+    "utilizationPct": 2.3,
     "reserve3uDollars": 75.0,
-    "deployable1uCash": 425.0,
-    "openCount": 0,
+    "deployable1uCash": 413.3,
+    "openCount": 1,
     "settledCount": 0,
     "wins": 0,
     "losses": 0,
     "winRatePct": null,
     "roiOnRiskedPct": null,
-    "openToWinProfit": 0.0,
-    "openMaxPayout": 0.0,
+    "openToWinProfit": 3.3,
+    "openMaxPayout": 15.0,
     "sizing": {
       "currentTierId": "seed_500",
       "currentTierLabel": "Tier 2 \u00b7 Seed Growth ($400\u2013$749)",
@@ -59,9 +59,9 @@
       "bandFloorEquity": 400.0,
       "sizeUpTargetEquity": 750.0,
       "dollarsToSizeUp": 250.0,
-      "mtmDollarsToSizeUp": 250.0,
-      "ifAllOpenWinEquity": 500.0,
-      "dollarsToSizeUpIfAllOpenWin": 250.0,
+      "mtmDollarsToSizeUp": 250.6,
+      "ifAllOpenWinEquity": 503.3,
+      "dollarsToSizeUpIfAllOpenWin": 246.7,
       "nextUpLabel": "Tier 3 \u00b7 Mid-Scale Bridge ($750\u2013$999)",
       "nextUpTiers": {
         "1u": 18.0,
@@ -72,14 +72,14 @@
       "canSizeDown": true,
       "sizeDownTriggerEquity": 399.99,
       "dollarsAboveSizeDown": 100.01,
-      "mtmDollarsAboveSizeDown": 100.01,
+      "mtmDollarsAboveSizeDown": 99.41,
       "sizeDownTiers": {
         "1u": 8.0,
         "2u": 16.0,
         "3u": 24.0
       },
       "bandProgressPct": 28.6,
-      "mtmBandProgressPct": 28.6,
+      "mtmBandProgressPct": 28.4,
       "ladder": [
         {
           "id": "drawdown_shield",
@@ -133,7 +133,49 @@
         }
       ]
     },
-    "openPositions": [],
+    "openPositions": [
+      {
+        "signalKey": "apex5::0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e::NO",
+        "engine": "Apex5",
+        "marketSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
+        "orderId": "E2DMY6Q015PA",
+        "title": "Government Shutdown? \u2014 By December 12, 2026",
+        "category": "Politics & Gov",
+        "outcome": "No",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 15,
+        "entryPrice": 0.78,
+        "currentPrice": 0.74,
+        "priceDeltaCents": -4.0,
+        "costDollars": 11.7,
+        "currentValueDollars": 11.1,
+        "unrealizedPnlDollars": -0.6,
+        "unrealizedRoiPct": -5.1,
+        "maxPayoutDollars": 15.0,
+        "toWinProfitDollars": 3.3,
+        "settled": false,
+        "exitedPregame": false,
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "anoin123",
+            "wallet": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
+            "walletShort": "0x9648\u20266825",
+            "auditedWr": 67.2,
+            "auditedRoi": 14.8
+          }
+        ],
+        "totalSharpStake": 7927.0,
+        "daysLeft": 12.29,
+        "endDate": "",
+        "createdAt": "2026-12-01T17:07:28.508699+00:00",
+        "settledAt": ""
+      }
+    ],
     "settledPositions": [],
     "byUnitTier": [
       {
@@ -161,18 +203,43 @@
       {
         "units": 1,
         "label": "1u Tier",
-        "openCount": 0,
-        "lockedDollars": 0.0,
-        "unrealizedPnl": 0.0,
+        "openCount": 1,
+        "lockedDollars": 11.7,
+        "unrealizedPnl": -0.6,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
         "realizedPnl": 0.0
       }
     ],
-    "byCategory": [],
-    "updatedAt": "2026-12-01T16:30:08.285978+00:00",
+    "byCategory": [
+      {
+        "category": "Politics & Gov",
+        "openCount": 1,
+        "lockedDollars": 11.7,
+        "unrealizedPnl": -0.6,
+        "settledCount": 0,
+        "wins": 0,
+        "losses": 0,
+        "realizedPnl": 0.0
+      }
+    ],
+    "updatedAt": "2026-12-01T17:07:29.715461+00:00",
     "eliteRoster": [
+      {
+        "name": "anoin123",
+        "wallet": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
+        "walletShort": "0x9648\u20266825",
+        "auditedWinRate": 67.2,
+        "auditedRoi": 14.8,
+        "openCount": 1,
+        "lockedDollars": 11.7,
+        "unrealizedPnl": -0.6,
+        "wins": 0,
+        "losses": 0,
+        "realizedPnl": 0.0,
+        "netPnl": -0.6
+      },
       {
         "name": "WarriorPooh",
         "wallet": "0x853c37a959a5791b849e3f3225c7f5963746bd03",
@@ -382,20 +449,6 @@
         "losses": 0,
         "realizedPnl": 0.0,
         "netPnl": 0.0
-      },
-      {
-        "name": "anoin123",
-        "wallet": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
-        "walletShort": "0x9648\u20266825",
-        "auditedWinRate": 67.2,
-        "auditedRoi": 14.8,
-        "openCount": 0,
-        "lockedDollars": 0.0,
-        "unrealizedPnl": 0.0,
-        "wins": 0,
-        "losses": 0,
-        "realizedPnl": 0.0,
-        "netPnl": 0.0
       }
     ],
     "radarSignals": [
@@ -413,7 +466,7 @@
         ],
         "totalStake": 188342.0,
         "refPrice": 0.855,
-        "daysLeft": 15.31241163085648,
+        "daysLeft": 15.286477721643518,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -431,10 +484,30 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 8.31241163085648,
+        "daysLeft": 8.286477721643518,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e::NO",
+        "cid": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+        "title": "Government shutdown by December 12?",
+        "slug": "government-shutdown-by",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 7927.0,
+        "refPrice": 0.765,
+        "daysLeft": 12.286477721643518,
+        "category": "Politics & Gov",
+        "usMatched": true,
+        "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
+        "usQuote": 0.74,
+        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0xe156282693435477a5d10935c45ee2324e5a9345633dc0f544baf9f7d5d2ed5a::NO",
@@ -447,9 +520,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 7104.0,
-        "refPrice": 0.635,
-        "daysLeft": 6.312411630856481,
+        "totalStake": 7496.0,
+        "refPrice": 0.67,
+        "daysLeft": 6.286477721643519,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -465,9 +538,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5249.0,
-        "refPrice": 0.295,
-        "daysLeft": 15.31241163085648,
+        "totalStake": 5604.0,
+        "refPrice": 0.315,
+        "daysLeft": 15.286477721643518,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -483,9 +556,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3750.0,
-        "refPrice": 0.255,
-        "daysLeft": 19.31241163085648,
+        "totalStake": 3677.0,
+        "refPrice": 0.25,
+        "daysLeft": 19.286477721643518,
         "category": "Culture & Media",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -503,7 +576,7 @@
         ],
         "totalStake": 3512.0,
         "refPrice": 0.855,
-        "daysLeft": 15.31241163085648,
+        "daysLeft": 15.286477721643518,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -521,7 +594,7 @@
         ],
         "totalStake": 3160.0,
         "refPrice": 0.215,
-        "daysLeft": 16.31241163085648,
+        "daysLeft": 16.286477721643518,
         "category": "Macro & Fed",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -669,6 +742,6 @@
       }
     ],
     "byCategory": [],
-    "updatedAt": "2026-12-01T16:30:06.547389+00:00"
+    "updatedAt": "2026-12-01T17:07:27.241865+00:00"
   }
 }
