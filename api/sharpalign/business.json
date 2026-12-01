@@ -1,7 +1,7 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-12-01T01:22:14.146891+00:00",
+  "updatedAt": "2026-12-01T01:30:59.032326+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
@@ -33,13 +33,13 @@
       "compAvgTenureDays": 0.2,
       "usersInProfitCount": 0,
       "pctUsersInProfit": 0.0,
-      "pendingInvitesCount": 2
+      "pendingInvitesCount": 10
     },
     "paidMembers": [],
     "compMembers": [
       {
-        "memberId": "COMP-001",
-        "alias": "Ben (Founder Test)",
+        "memberId": "BB-SELF",
+        "alias": "BB-Self (Ben Test)",
         "tier": "COMP",
         "status": "ACTIVE",
         "joinedAt": "2026-11-30T20:35:57+00:00",
@@ -47,7 +47,7 @@
         "tenureDays": 0.2,
         "tenureLabel": "Today (5h)",
         "monthlyRateDollars": 0.0,
-        "tokenMask": "SA-FRIEND-\u2022\u2022\u2022\u2022-143F",
+        "tokenMask": "BB-Self",
         "wins": 0,
         "losses": 0,
         "pushes": 0,
@@ -83,9 +83,9 @@
     "whopApiConnected": false
   },
   "broadcastStats": {
-    "paidSignalsTotal": 2,
+    "paidSignalsTotal": 3,
     "paidExitWarningsTotal": 0,
-    "freeLocksTotal": 2,
+    "freeLocksTotal": 3,
     "freeMidGameUnblursTotal": 2,
     "lastDailyRecapDate": "2026-11-29 (Seeded)"
   },
