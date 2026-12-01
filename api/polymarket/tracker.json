@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-01T16:50:56.328825+00:00",
+  "updatedAt": "2026-12-01T17:02:35.604937+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -726,7 +726,7 @@
       "pickLabel": "Senators ML",
       "primaryTitle": "Senators vs. Predators",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 2.0,
       "recommendedDollars": 20.0,
       "nAligned": 3,
@@ -849,7 +849,7 @@
       "unitsPnl": -1.0,
       "steamEdgePct": 1.8,
       "polySavesVigPct": 2.5,
-      "tierLabel": "6 NFL Whales Aligned \u00b7 Alt Spread Value (98% Conviction)",
+      "tierLabel": "6 NFL Alignments Aligned \u00b7 Alt Spread Value (98% Conviction)",
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
@@ -978,7 +978,7 @@
       "pickLabel": "Utah State (+4.5)",
       "primaryTitle": "Spread: Texas State (-4.5)",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 2,
@@ -1017,7 +1017,7 @@
       "pickLabel": "Predators ML",
       "primaryTitle": "Predators vs. Red Wings",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 2.0,
       "recommendedDollars": 20.0,
       "nAligned": 3,
@@ -1057,7 +1057,7 @@
       "pickLabel": "Vanderbilt (+13.5)",
       "primaryTitle": "Spread: Tennessee (-13.5)",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
@@ -1097,7 +1097,7 @@
       "pickLabel": "Avalanche ML",
       "primaryTitle": "Sharks vs. Avalanche",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 4,
@@ -1199,7 +1199,7 @@
       "pickLabel": "West Virginia (+25.5)",
       "primaryTitle": "Spread: Utah (-25.5)",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
@@ -1354,7 +1354,7 @@
       "pickLabel": "Double Chance: Nottingham Forest FC or Tie",
       "primaryTitle": "Will Chelsea FC win on 2026-11-27?",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 4,
@@ -1395,7 +1395,7 @@
       "pickLabel": "Nottingham Forest FC 3-Way ML",
       "primaryTitle": "Will Nottingham Forest FC win on 2026-11-27?",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 1,
@@ -1433,7 +1433,7 @@
       "pickLabel": "Double Chance: CF Am\u00e9rica or Tie",
       "primaryTitle": "Will CF Monterrey win on 2026-11-25?",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 2,
@@ -1472,7 +1472,7 @@
       "pickLabel": "Hurricanes ML",
       "primaryTitle": "Hurricanes vs. Lightning",
       "tier": 0,
-      "tierLabel": "Multi-Whale High-WR Consensus",
+      "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 2,
@@ -4639,7 +4639,7 @@
       "staked": 0.0,
       "dollarPnl": 0.0,
       "unitDollarPnl": 0.0,
-      "walkForwardNote": "Whale-Sync Only \u00b7 36-25 WF",
+      "walkForwardNote": "Alignment-Sync Only \u00b7 36-25 WF",
       "NHL_w": 0,
       "NHL_l": 0,
       "NHL_p": 0,
@@ -4843,10 +4843,48 @@
     }
   ],
   "nbaParlays": {
-    "strategy": "NBA +300 4-Leg 100%-Season Lock",
-    "resetDate": "2026-11-24",
-    "targetOdds": "+300",
-    "parlays": {
+    "strategy": "NBA +200 2-Leg Starter Alignment",
+    "resetDate": "2026-12-01",
+    "targetOdds": "+200",
+    "legsPerCard": 2,
+    "parlays": {},
+    "summary": {
+      "parlay_200": {
+        "wins": 0,
+        "losses": 0,
+        "winRate": 0.0,
+        "units": 0.0
+      },
+      "parlay_300": {
+        "wins": 0,
+        "losses": 0,
+        "winRate": 0.0,
+        "units": 0.0
+      },
+      "parlay_core3": {
+        "wins": 0,
+        "losses": 0,
+        "winRate": 0.0,
+        "units": 0.0
+      },
+      "legs": {
+        "wins": 0,
+        "losses": 0,
+        "winRate": 0.0
+      },
+      "markets": {},
+      "by_alt": {
+        "alt": {
+          "wins": 0,
+          "losses": 0
+        },
+        "exact": {
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "archived_4leg_300": {
       "20261127": {
         "date": "20261127",
         "tier": "SEASON_90_PLUS",
@@ -5322,49 +5360,6 @@
         "units_300": -1.0,
         "won_core3": false,
         "units_core3": -1.0
-      }
-    },
-    "summary": {
-      "parlay_300": {
-        "wins": 0,
-        "losses": 4,
-        "winRate": 0.0,
-        "units": -4.0
-      },
-      "parlay_core3": {
-        "wins": 0,
-        "losses": 4,
-        "winRate": 0.0,
-        "units": -4.0
-      },
-      "legs": {
-        "wins": 11,
-        "losses": 5,
-        "winRate": 68.8
-      },
-      "markets": {
-        "POINTS": {
-          "wins": 8,
-          "losses": 3
-        },
-        "REBOUNDS": {
-          "wins": 2,
-          "losses": 1
-        },
-        "ASSISTS": {
-          "wins": 1,
-          "losses": 1
-        }
-      },
-      "by_alt": {
-        "alt": {
-          "wins": 7,
-          "losses": 3
-        },
-        "exact": {
-          "wins": 4,
-          "losses": 2
-        }
       }
     }
   },
