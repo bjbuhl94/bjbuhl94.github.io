@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-01T14:58:57.078106+00:00",
+  "updatedAt": "2026-12-01T15:00:27.981832+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -5214,8 +5214,8 @@
         "combined_american": "+279",
         "combined_decimal": 3.79,
         "core3_american": "+177",
-        "core3_decimal": 2.77,
-        "status": "PENDING",
+        "core3_decimal": 1.91,
+        "status": "SETTLED",
         "legs": [
           {
             "rank": 1,
@@ -5236,7 +5236,11 @@
             "l10_hits": 9,
             "l10_games": 10,
             "l10_pct": 90.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 16.0,
+            "minutes": "25",
+            "hit": true
           },
           {
             "rank": 2,
@@ -5257,7 +5261,11 @@
             "l10_hits": 10,
             "l10_games": 10,
             "l10_pct": 100.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 10.0,
+            "minutes": "32",
+            "hit": true
           },
           {
             "rank": 3,
@@ -5278,7 +5286,11 @@
             "l10_hits": 9,
             "l10_games": 10,
             "l10_pct": 90.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 26.0,
+            "minutes": "37",
+            "hit": false
           },
           {
             "rank": 4,
@@ -5299,33 +5311,41 @@
             "l10_hits": 9,
             "l10_games": 10,
             "l10_pct": 90.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 20.0,
+            "minutes": "35",
+            "hit": true
           }
-        ]
+        ],
+        "won_300": false,
+        "units_300": -1.0,
+        "won_core3": false,
+        "units_core3": -1.0
       }
     },
     "summary": {
       "parlay_300": {
         "wins": 0,
-        "losses": 3,
+        "losses": 4,
         "winRate": 0.0,
-        "units": -3.0
+        "units": -4.0
       },
       "parlay_core3": {
         "wins": 0,
-        "losses": 3,
+        "losses": 4,
         "winRate": 0.0,
-        "units": -3.0
+        "units": -4.0
       },
       "legs": {
-        "wins": 8,
-        "losses": 4,
-        "winRate": 66.7
+        "wins": 11,
+        "losses": 5,
+        "winRate": 68.8
       },
       "markets": {
         "POINTS": {
-          "wins": 5,
-          "losses": 2
+          "wins": 8,
+          "losses": 3
         },
         "REBOUNDS": {
           "wins": 2,
@@ -5338,11 +5358,11 @@
       },
       "by_alt": {
         "alt": {
-          "wins": 5,
-          "losses": 2
+          "wins": 7,
+          "losses": 3
         },
         "exact": {
-          "wins": 3,
+          "wins": 4,
           "losses": 2
         }
       }
