@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:06:56.835701+00:00",
+  "updatedAt": "2026-12-01T19:10:42.439258+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -170,7 +170,7 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 12.28,
+        "daysLeft": 12.2,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
@@ -224,7 +224,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-01T17:16:32.436236+00:00",
+    "updatedAt": "2026-12-01T19:10:36.178694+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -466,7 +466,7 @@
         ],
         "totalStake": 188342.0,
         "refPrice": 0.855,
-        "daysLeft": 15.280204745983797,
+        "daysLeft": 15.200988481990741,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -484,7 +484,7 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 8.280204745983797,
+        "daysLeft": 8.200988481990741,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -502,7 +502,7 @@
         ],
         "totalStake": 7943.0,
         "refPrice": 0.71,
-        "daysLeft": 6.280204745983796,
+        "daysLeft": 6.20098848199074,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -520,7 +520,7 @@
         ],
         "totalStake": 7927.0,
         "refPrice": 0.765,
-        "daysLeft": 12.280204745983797,
+        "daysLeft": 12.200988481990741,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
@@ -538,9 +538,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5427.0,
-        "refPrice": 0.305,
-        "daysLeft": 15.280204745983797,
+        "totalStake": 4626.0,
+        "refPrice": 0.26,
+        "daysLeft": 15.200988481990741,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -556,9 +556,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3750.0,
-        "refPrice": 0.255,
-        "daysLeft": 19.2802047459838,
+        "totalStake": 3897.0,
+        "refPrice": 0.265,
+        "daysLeft": 19.20098848199074,
         "category": "Culture & Media",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -574,9 +574,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3512.0,
-        "refPrice": 0.855,
-        "daysLeft": 15.280204745983797,
+        "totalStake": 3594.0,
+        "refPrice": 0.875,
+        "daysLeft": 15.200988481990741,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -592,9 +592,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3160.0,
+        "totalStake": 3193.0,
         "refPrice": 0.215,
-        "daysLeft": 16.2802047459838,
+        "daysLeft": 16.20098848199074,
         "category": "Macro & Fed",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -742,6 +742,6 @@
       }
     ],
     "byCategory": [],
-    "updatedAt": "2026-12-01T17:16:29.235995+00:00"
+    "updatedAt": "2026-12-01T19:10:33.515302+00:00"
   }
 }
