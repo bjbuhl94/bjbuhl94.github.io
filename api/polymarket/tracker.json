@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-01T21:19:43.186796+00:00",
+  "updatedAt": "2026-12-01T21:49:09.844102+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -5003,7 +5003,65 @@
     "resetDate": "2026-12-01",
     "targetOdds": "+200",
     "legsPerCard": 2,
-    "parlays": {},
+    "parlays": {
+      "20261201": {
+        "date": "20261201",
+        "tier": "SLATE_GUARANTEE",
+        "recommended_units": 1.0,
+        "recommended_dollars": 10.0,
+        "season100_legs": 0,
+        "avg_season_pct": 92.5,
+        "combined_american": "+172",
+        "combined_decimal": 2.72,
+        "core3_american": "+172",
+        "core3_decimal": 2.72,
+        "status": "PENDING",
+        "legs": [
+          {
+            "rank": 1,
+            "player_name": "Tyrese Haliburton",
+            "team": "IND",
+            "outcome": "OVER",
+            "line": 11.5,
+            "raw_market": "POINTS",
+            "market": "Points",
+            "odds_american": "-163",
+            "odds_decimal": 1.613,
+            "is_alt": true,
+            "cushion": 1.0,
+            "recent_avg": 21.8,
+            "season_hits": 4,
+            "season_games": 4,
+            "season_pct": 100.0,
+            "l10_hits": 4,
+            "l10_games": 4,
+            "l10_pct": 100.0,
+            "is_season_100": false
+          },
+          {
+            "rank": 2,
+            "player_name": "Landry Shamet",
+            "team": "NYK",
+            "outcome": "UNDER",
+            "line": 2.5,
+            "raw_market": "REBOUNDS",
+            "market": "Rebounds",
+            "odds_american": "-146",
+            "odds_decimal": 1.685,
+            "is_alt": false,
+            "cushion": 0.0,
+            "recent_avg": 1.9,
+            "season_hits": 17,
+            "season_games": 20,
+            "season_pct": 85.0,
+            "l10_hits": 8,
+            "l10_games": 10,
+            "l10_pct": 80.0,
+            "is_season_100": false
+          }
+        ]
+      }
+    },
     "summary": {
       "parlay_200": {
         "wins": 0,
