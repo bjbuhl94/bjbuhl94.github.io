@@ -1,9 +1,9 @@
 {
   "weekLabel": "Current NFL slate",
   "qualifiedCount": 5,
-  "averageConfidence": 57.8,
-  "bestEdge": 12.7,
-  "lastRefresh": "2026-12-02T09:42:19.282Z",
+  "averageConfidence": 57.5,
+  "bestEdge": 11.5,
+  "lastRefresh": "2026-12-02T11:57:11.315Z",
   "feedStatus": "live",
   "sportsbooks": [
     "DraftKings",
