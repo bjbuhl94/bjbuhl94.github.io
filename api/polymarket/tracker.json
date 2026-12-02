@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-02T21:29:28.335789+00:00",
+  "updatedAt": "2026-12-02T21:49:21.693199+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -5249,6 +5249,63 @@
         "units_300": -1.0,
         "won_core3": false,
         "units_core3": -1.0
+      },
+      "20261202": {
+        "date": "20261202",
+        "tier": "SEASON_80_L10",
+        "recommended_units": 1.0,
+        "recommended_dollars": 10.0,
+        "season100_legs": 0,
+        "avg_season_pct": 80.5,
+        "combined_american": "+194",
+        "combined_decimal": 2.94,
+        "core3_american": "+194",
+        "core3_decimal": 2.94,
+        "status": "PENDING",
+        "legs": [
+          {
+            "rank": 1,
+            "player_name": "Daniss Jenkins",
+            "team": "DET",
+            "outcome": "UNDER",
+            "line": 6.5,
+            "raw_market": "ASSISTS",
+            "market": "Assists",
+            "odds_american": "-166",
+            "odds_decimal": 1.602,
+            "is_alt": true,
+            "cushion": 1.0,
+            "recent_avg": 4.5,
+            "season_hits": 16,
+            "season_games": 20,
+            "season_pct": 80.0,
+            "l10_hits": 8,
+            "l10_games": 10,
+            "l10_pct": 80.0,
+            "is_season_100": false
+          },
+          {
+            "rank": 2,
+            "player_name": "VJ Edgecombe",
+            "team": "PHI",
+            "outcome": "UNDER",
+            "line": 17.5,
+            "raw_market": "POINTS",
+            "market": "Points",
+            "odds_american": "-120",
+            "odds_decimal": 1.833,
+            "is_alt": true,
+            "cushion": -2.0,
+            "recent_avg": 13.5,
+            "season_hits": 17,
+            "season_games": 21,
+            "season_pct": 81.0,
+            "l10_hits": 8,
+            "l10_games": 10,
+            "l10_pct": 80.0,
+            "is_season_100": false
+          }
+        ]
       }
     },
     "summary": {
