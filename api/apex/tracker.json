@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:45:13.969671+00:00",
+  "updatedAt": "2026-12-02T19:22:45.863731+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -170,7 +170,7 @@
           }
         ],
         "totalSharpStake": 34396.0,
-        "daysLeft": 29.28,
+        "daysLeft": 29.19,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-02T00:46:16.643044+00:00",
         "settledAt": ""
@@ -211,7 +211,7 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 11.28,
+        "daysLeft": 11.19,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
@@ -275,7 +275,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-02T17:21:52.298657+00:00",
+    "updatedAt": "2026-12-02T19:22:39.354303+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -514,9 +514,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 183649.0,
+        "totalStake": 221494.0,
         "refPrice": 0.785,
-        "daysLeft": 29.27650240153935,
+        "daysLeft": 29.19262548771991,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -534,7 +534,7 @@
         ],
         "totalStake": 78079.0,
         "refPrice": 0.747,
-        "daysLeft": 29.27650240153935,
+        "daysLeft": 29.19262548771991,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -552,7 +552,7 @@
         ],
         "totalStake": 35663.0,
         "refPrice": 0.845,
-        "daysLeft": 29.27650240153935,
+        "daysLeft": 29.19262548771991,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "tpoyc-2026-zohmam",
@@ -572,7 +572,25 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 7.276502401539351,
+        "daysLeft": 7.192625487719907,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
+        "cid": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+        "title": "Next Israeli government formed by December 15, 2026?",
+        "slug": "next-israeli-government-formed-by",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 9252.0,
+        "refPrice": 0.52,
+        "daysLeft": 14.192625487719909,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -590,7 +608,7 @@
         ],
         "totalStake": 8964.0,
         "refPrice": 0.865,
-        "daysLeft": 11.276502401539352,
+        "daysLeft": 11.192625487719907,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
@@ -610,26 +628,8 @@
         ],
         "totalStake": 8352.0,
         "refPrice": 0.355,
-        "daysLeft": 29.27650240153935,
+        "daysLeft": 29.19262548771991,
         "category": "Tech & AI",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
-        "cid": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-        "title": "Next Israeli government formed by December 15, 2026?",
-        "slug": "next-israeli-government-formed-by",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 8006.0,
-        "refPrice": 0.45,
-        "daysLeft": 14.276502401539352,
-        "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -644,9 +644,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 7918.0,
-        "refPrice": 0.87,
-        "daysLeft": 14.276502401539352,
+        "totalStake": 8009.0,
+        "refPrice": 0.88,
+        "daysLeft": 14.192625487719909,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -664,8 +664,26 @@
         ],
         "totalStake": 6743.0,
         "refPrice": 0.145,
-        "daysLeft": 29.27650240153935,
+        "daysLeft": 29.19262548771991,
         "category": "Tech & AI",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23::YES",
+        "cid": "0xeed5013a4667c690e17cfd2101b8c42c55cd2fe2fcfa9f8bb27590293deb4a23",
+        "title": "US x Iran effective ceasefire continues through December 15, 2026?",
+        "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+        "outcome": "Yes",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 3534.0,
+        "refPrice": 0.53,
+        "daysLeft": 13.192625487719909,
+        "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -682,8 +700,26 @@
         ],
         "totalStake": 3510.0,
         "refPrice": 0.215,
-        "daysLeft": 15.276502401539352,
+        "daysLeft": 15.192625487719909,
         "category": "Macro & Fed",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7::YES",
+        "cid": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
+        "title": "US x Iran effective ceasefire continues through December 7, 2026?",
+        "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+        "outcome": "Yes",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 3023.0,
+        "refPrice": 0.765,
+        "daysLeft": 5.192625487719908,
+        "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -698,9 +734,9 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3262.0,
-        "refPrice": 0.205,
-        "daysLeft": 18.276502401539354,
+        "totalStake": 2944.0,
+        "refPrice": 0.185,
+        "daysLeft": 18.19262548771991,
         "category": "Culture & Media",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -716,9 +752,9 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 2747.0,
-        "refPrice": 0.615,
-        "daysLeft": 29.27650240153935,
+        "totalStake": 2881.0,
+        "refPrice": 0.645,
+        "daysLeft": 29.19262548771991,
         "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -866,6 +902,6 @@
       }
     ],
     "byCategory": [],
-    "updatedAt": "2026-12-02T17:21:49.114643+00:00"
+    "updatedAt": "2026-12-02T19:22:36.091753+00:00"
   }
 }
