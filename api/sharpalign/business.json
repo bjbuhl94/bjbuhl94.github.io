@@ -1,7 +1,7 @@
 {
   "brand": "SharpAlign",
   "legalEntity": "SharpAlign Analytics LLC (Maryland)",
-  "updatedAt": "2026-12-03T20:55:21.998929+00:00",
+  "updatedAt": "2026-12-03T20:56:39.582965+00:00",
   "launchTargetDate": "2026-12-04",
   "monthlyPriceDollars": 25.0,
   "subscribers": {
@@ -348,9 +348,9 @@
     "whopApiConnected": false
   },
   "broadcastStats": {
-    "paidSignalsTotal": 14,
+    "paidSignalsTotal": 15,
     "paidExitWarningsTotal": 0,
-    "freeLocksTotal": 14,
+    "freeLocksTotal": 15,
     "freeMidGameUnblursTotal": 4,
     "lastDailyRecapDate": "2026-12-03"
   },
