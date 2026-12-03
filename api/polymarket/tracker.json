@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-03T21:42:09.723418+00:00",
+  "updatedAt": "2026-12-03T21:44:30.398785+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -5867,6 +5867,63 @@
         "units_300": -1.0,
         "won_core3": false,
         "units_core3": -1.0
+      },
+      "20261203": {
+        "date": "20261203",
+        "tier": "SEASON_80_L10",
+        "recommended_units": 1.0,
+        "recommended_dollars": 10.0,
+        "season100_legs": 0,
+        "avg_season_pct": 80.9,
+        "combined_american": "+165",
+        "combined_decimal": 2.65,
+        "core3_american": "+165",
+        "core3_decimal": 2.65,
+        "status": "PENDING",
+        "legs": [
+          {
+            "rank": 1,
+            "player_name": "Davion Mitchell",
+            "team": "MIA",
+            "outcome": "OVER",
+            "line": 13.5,
+            "raw_market": "POINTS",
+            "market": "Points",
+            "odds_american": "-137",
+            "odds_decimal": 1.73,
+            "is_alt": true,
+            "cushion": 1.0,
+            "recent_avg": 16.7,
+            "season_hits": 16,
+            "season_games": 20,
+            "season_pct": 80.0,
+            "l10_hits": 9,
+            "l10_games": 10,
+            "l10_pct": 90.0,
+            "is_season_100": false
+          },
+          {
+            "rank": 2,
+            "player_name": "Ace Bailey",
+            "team": "UTA",
+            "outcome": "OVER",
+            "line": 4.5,
+            "raw_market": "REBOUNDS",
+            "market": "Rebounds",
+            "odds_american": "-189",
+            "odds_decimal": 1.529,
+            "is_alt": false,
+            "cushion": 0.0,
+            "recent_avg": 6.0,
+            "season_hits": 18,
+            "season_games": 22,
+            "season_pct": 81.8,
+            "l10_hits": 7,
+            "l10_games": 10,
+            "l10_pct": 70.0,
+            "is_season_100": false
+          }
+        ]
       }
     },
     "summary": {
