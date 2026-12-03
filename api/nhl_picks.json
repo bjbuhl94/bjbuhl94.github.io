@@ -9,20 +9,20 @@
     "team": "Detroit Red Wings",
     "game": "Colorado Avalanche at Detroit Red Wings",
     "kickoff": "2026-12-04T00:00:00+00:00",
-    "confidence": 62.0,
-    "odds": 122,
-    "impliedProbability": 45.0,
-    "edge": 16.9,
-    "expectedRoi": 37.6,
+    "confidence": 62.5,
+    "odds": 120,
+    "impliedProbability": 45.5,
+    "edge": 17.1,
+    "expectedRoi": 37.5,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
     "goalieSummary": "Daniil Tarasov (0.920 reg SV%) vs Scott Wedgewood (0.891 reg SV%)",
-    "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel +122 (beats DraftKings +120)",
-    "rationale": "Best available price at FanDuel (+122 vs DraftKings +120). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Daniil Tarasov (0.920 reg SV%) vs Scott Wedgewood (0.891 reg SV%). Skater availability: Martin Necas Out. Offered odds imply 45.0% vs 62.0% conservative downside estimate (+16.9% edge).",
-    "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-03T18:47:26.924713+00:00",
+    "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +120 (beats FanDuel +116)",
+    "rationale": "Best available price at DraftKings (+120 vs FanDuel +116). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Daniil Tarasov (0.920 reg SV%) vs Scott Wedgewood (0.891 reg SV%). Skater availability: Martin Necas Out. Offered odds imply 45.5% vs 62.5% conservative downside estimate (+17.1% edge).",
+    "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
+    "updatedAt": "2026-12-03T20:55:15.896127+00:00",
     "status": "qualified",
-    "playableUpTo": "Playable to -144"
+    "playableUpTo": "Playable to -147"
   },
   {
     "id": "nhl-hybrid-2026.1-8f1a45901639-ml-edmonton-oilers",
@@ -45,7 +45,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -118 (beats FanDuel -122)",
     "rationale": "Best available price at DraftKings (-118 vs FanDuel -122). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Devon Levi (0.905 reg SV%) vs Logan Thompson (0.885 reg SV%). Skater availability: Jakob Chychrun Out. Offered odds imply 54.1% vs 58.6% conservative downside estimate (+4.5% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-03T18:47:26.924713+00:00",
+    "updatedAt": "2026-12-03T20:55:15.896127+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -126"
   },
@@ -70,7 +70,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -142 (beats FanDuel -146)",
     "rationale": "Best available price at DraftKings (-142 vs FanDuel -146). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Linus Ullmark (0.925 reg SV%) vs Connor Hellebuyck (0.905 reg SV%). Offered odds imply 58.7% vs 61.7% conservative downside estimate (+3.1% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-03T18:47:26.924713+00:00",
+    "updatedAt": "2026-12-03T20:55:15.896127+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -142"
   },
@@ -95,7 +95,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -108 (beats FanDuel -114)",
     "rationale": "Best available price at DraftKings (-108 vs FanDuel -114). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Ilya Sorokin (0.904 reg SV%) vs Joseph Woll (0.885 reg SV%). Offered odds imply 51.9% vs 54.7% conservative downside estimate (+2.8% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-03T18:47:26.924713+00:00",
+    "updatedAt": "2026-12-03T20:55:15.896127+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -109"
   }
