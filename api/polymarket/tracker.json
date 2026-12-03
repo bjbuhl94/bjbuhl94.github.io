@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-03T21:44:30.398785+00:00",
+  "updatedAt": "2026-12-03T22:31:12.426702+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -260,7 +260,7 @@
         "pending": 1,
         "units": 1.24,
         "dollarPnl": 12.4,
-        "staked": 85353.27,
+        "staked": 87941.57,
         "winRate": 100.0,
         "picks": [
           "Senators (-1.5) (OPEN)",
@@ -825,9 +825,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 10386.02,
+      "totalStake": 12974.32,
       "avgEntry": 0.3423,
-      "curPrice": 0.3804,
+      "curPrice": 0.4172,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -854,8 +854,8 @@
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Playable to -1.5 (+144 / 40\u00a2)",
-      "lineMoved": false
+      "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
+      "lineMoved": true
     }
   ],
   "activeExitWarnings": [],
@@ -1066,9 +1066,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 10386.02,
+      "totalStake": 12974.32,
       "avgEntry": 0.3423,
-      "curPrice": 0.3804,
+      "curPrice": 0.4172,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -1095,8 +1095,8 @@
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Playable to -1.5 (+144 / 40\u00a2)",
-      "lineMoved": false
+      "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
+      "lineMoved": true
     },
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
