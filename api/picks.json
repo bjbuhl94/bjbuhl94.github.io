@@ -16,7 +16,8 @@
     "status": "qualified",
     "line": "Denver Broncos -16.5",
     "recommendedUnits": 2.0,
-    "recommendedDollars": 20.0
+    "recommendedDollars": 20.0,
+    "playableUpTo": "Playable to -16.5 (-119)"
   },
   {
     "id": "nfl-hybrid-2026.7-d7d00ef121b58f99af76403bea24eef5-spreads-Tampa Bay Buccaneers--6.5",
@@ -35,7 +36,8 @@
     "status": "qualified",
     "line": "Tampa Bay Buccaneers -6.5",
     "recommendedUnits": 2.0,
-    "recommendedDollars": 20.0
+    "recommendedDollars": 20.0,
+    "playableUpTo": "Playable to -6.5 (-116)"
   },
   {
     "id": "nfl-hybrid-2026.7-69a772eaecf0d7115bc605c91a68d0d6-spreads-Buffalo Bills--9.5",
@@ -54,7 +56,8 @@
     "status": "qualified",
     "line": "Buffalo Bills -9.5",
     "recommendedUnits": 2.0,
-    "recommendedDollars": 20.0
+    "recommendedDollars": 20.0,
+    "playableUpTo": "Playable to -9.5 (-113)"
   },
   {
     "id": "nfl-hybrid-2026.7-4d73b74d04f85db822e8bc9d235403c3-totals-Under-45.5",
@@ -70,10 +73,11 @@
     "edge": 12.6,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Previously qualified on Telegram at Under +45.5 (-110), but current lines/inputs moved against the model gate. Tracked here for reference only \u2014 only picks still qualified at kickoff count toward the official record.",
+    "rationale": "Official ticket locked at Under +45.5 (-110) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-03T12:28:27.861Z",
-    "status": "moved"
+    "status": "moved",
+    "playableUpTo": "Playable to Under 45.5 (-125)"
   },
   {
     "id": "nfl-hybrid-2026.7-5552109786f0478ee17f4fa40f6d6e5a-spreads-Green Bay Packers--6.5",
@@ -89,9 +93,10 @@
     "edge": 2.6,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Previously qualified on Telegram at Green Bay Packers -6.5 (-110), but current lines/inputs moved against the model gate. Tracked here for reference only \u2014 only picks still qualified at kickoff count toward the official record.",
+    "rationale": "Official ticket locked at Green Bay Packers -6.5 (-110) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-03T12:28:27.861Z",
-    "status": "moved"
+    "status": "moved",
+    "playableUpTo": "Playable to -6.5 (-113)"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-03T13:15:20.724579+00:00",
+  "updatedAt": "2026-12-03T13:26:37.342423+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -729,6 +729,117 @@
   },
   "activePicks": [],
   "activeExitWarnings": [],
+  "exitedPreGameCount": 9,
+  "exitedPreGameLog": [
+    {
+      "signalKey": "nba-mia-nyk-2026-11-27::TEAM::Knicks",
+      "sport": "NBA",
+      "eventSlug": "nba-mia-nyk-2026-11-27",
+      "eventTitle": "Heat vs. Knicks",
+      "pickLabel": "Knicks ML",
+      "startEt": "7:00 PM ET",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-27T16:37:50.089349+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-orl-uta-2026-11-11::TEAM::Magic",
+      "sport": "NBA",
+      "eventSlug": "nba-orl-uta-2026-11-11",
+      "eventTitle": "Magic vs. Jazz",
+      "pickLabel": "Magic (-4.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-11T21:50:57.246153+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Buccaneers",
+      "sport": "NFL",
+      "eventSlug": "nfl-tb-chi-2026-11-09",
+      "eventTitle": "Buccaneers vs. Bears",
+      "pickLabel": "Buccaneers (+14.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-08T15:51:18.588422+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-was-orl-2026-11-02::TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-orl-2026-11-02",
+      "eventTitle": "Wizards vs. Magic",
+      "pickLabel": "Wizards ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T13:40:07.898248+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-phx-gsw-2026-11-02::TEAM::Suns",
+      "sport": "NBA",
+      "eventSlug": "nba-phx-gsw-2026-11-02",
+      "eventTitle": "Suns vs. Warriors",
+      "pickLabel": "Suns ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T13:20:43.298449+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Warriors",
+      "sport": "NBA",
+      "eventSlug": "nba-lac-gsw-2026-11-01",
+      "eventTitle": "Clippers vs. Warriors",
+      "pickLabel": "Warriors ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T00:50:06.650283+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Clippers",
+      "sport": "NBA",
+      "eventSlug": "nba-lac-gsw-2026-11-01",
+      "eventTitle": "Clippers vs. Warriors",
+      "pickLabel": "Clippers (+2.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T00:39:56.434796+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nba-tor-lal-2026-11-01::TEAM::Raptors",
+      "sport": "NBA",
+      "eventSlug": "nba-tor-lal-2026-11-01",
+      "eventTitle": "Raptors vs. Lakers",
+      "pickLabel": "Raptors (+2.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-01T21:45:50.896596+00:00",
+      "status": "SETTLED"
+    },
+    {
+      "signalKey": "nfl-phi-was-2026-11-02::TEAM::Eagles",
+      "sport": "NFL",
+      "eventSlug": "nfl-phi-was-2026-11-02",
+      "eventTitle": "Eagles vs. Commanders",
+      "pickLabel": "Eagles (+5.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-01T20:31:47.110228+00:00",
+      "status": "SETTLED"
+    }
+  ],
   "picks": [
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
@@ -770,7 +881,10 @@
       "won": false,
       "unitsPnl": -2.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -20.0
+      "dollarPnl": -20.0,
+      "maxBuyProb": 0.5658,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "epl-mac-lee-2026-12-02::DOUBLE_CHANCE::Not Manchester City FC",
@@ -815,7 +929,10 @@
       "won": false,
       "unitsPnl": -3.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -30.0
+      "dollarPnl": -30.0,
+      "maxBuyProb": 0.4264,
+      "playableUpTo": "Playable to +127 (43\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-nop-sac-2026-11-30::TEAM::Kings",
@@ -878,7 +995,10 @@
       "polyUnitsPnl": -1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.515,
+      "playableUpTo": "Playable to -114 (52\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-ott-nsh-2026-11-30::TEAM::Senators",
@@ -921,7 +1041,10 @@
       "won": true,
       "unitsPnl": 1.24,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 12.4
+      "dollarPnl": 12.4,
+      "maxBuyProb": 0.6249,
+      "playableUpTo": "Playable to -183 (62\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
@@ -975,7 +1098,10 @@
       "polyUnitsPnl": -1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.54,
+      "playableUpTo": "Playable to Over 225.5 (-127 / 54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
@@ -1058,7 +1184,10 @@
       "polyUnitsPnl": -1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.64,
+      "playableUpTo": "Playable to -3.5 (-196 / 64\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-lal-mem-2026-11-29::TEAM::Grizzlies",
@@ -1133,7 +1262,10 @@
       "polyUnitsPnl": -3.0,
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -30.0
+      "dollarPnl": -30.0,
+      "maxBuyProb": 0.4194,
+      "playableUpTo": "Playable to +130 (42\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
@@ -1175,7 +1307,10 @@
       "won": true,
       "unitsPnl": 0.87,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 8.7
+      "dollarPnl": 8.7,
+      "maxBuyProb": 0.4417,
+      "playableUpTo": "Playable to +4.5 (-104 / 49\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
@@ -1218,7 +1353,10 @@
       "won": true,
       "unitsPnl": 1.66,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 16.6
+      "dollarPnl": 16.6,
+      "maxBuyProb": 0.5448,
+      "playableUpTo": "Playable to -129 (54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
@@ -1261,7 +1399,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5401,
+      "playableUpTo": "Playable to +13.5 (-127 / 54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
@@ -1305,7 +1446,10 @@
       "won": true,
       "unitsPnl": 0.43,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 4.3
+      "dollarPnl": 4.3,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
@@ -1366,7 +1510,10 @@
       "polyUnitsPnl": 1.28,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 10.4
+      "dollarPnl": 10.4,
+      "maxBuyProb": 0.6538,
+      "playableUpTo": "Playable to -221 (66\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-wvir-utah-2026-11-27::TEAM::West Virginia",
@@ -1409,7 +1556,10 @@
       "won": true,
       "unitsPnl": 0.88,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 8.8
+      "dollarPnl": 8.8,
+      "maxBuyProb": 0.535,
+      "playableUpTo": "Playable to +25.5 (-124 / 54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-gsw-por-2026-11-27::TEAM::Trail Blazers",
@@ -1463,7 +1613,10 @@
       "polyUnitsPnl": 0.73,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.3
+      "dollarPnl": 9.3,
+      "maxBuyProb": 0.6242,
+      "playableUpTo": "Playable to -9.5 (-183 / 62\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-mia-nyk-2026-11-27::TEAM::Knicks",
@@ -1524,7 +1677,10 @@
       "polyUnitsPnl": 0.0,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5795,
+      "playableUpTo": "Playable to -150 (58\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "epl-not-che-2026-11-27::DOUBLE_CHANCE::Not Chelsea FC",
@@ -1568,7 +1724,10 @@
       "won": true,
       "unitsPnl": 0.39,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 3.9
+      "dollarPnl": 3.9,
+      "maxBuyProb": 0.695,
+      "playableUpTo": "Playable to -250 (70\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "epl-not-che-2026-11-27::TEAM::Nottingham Forest FC",
@@ -1609,7 +1768,10 @@
       "won": true,
       "unitsPnl": 1.36,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 13.6
+      "dollarPnl": 13.6,
+      "maxBuyProb": 0.4059,
+      "playableUpTo": "Playable to +136 (41\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "mex-mon1-ame-2026-11-25::DOUBLE_CHANCE::Not CF Monterrey",
@@ -1651,7 +1813,10 @@
       "won": true,
       "unitsPnl": 0.75,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 7.5
+      "dollarPnl": 7.5,
+      "maxBuyProb": 0.5777,
+      "playableUpTo": "Playable to -149 (58\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-car-tb-2026-11-25::TEAM::Hurricanes",
@@ -1693,7 +1858,10 @@
       "won": true,
       "unitsPnl": 0.83,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 8.3
+      "dollarPnl": 8.3,
+      "maxBuyProb": 0.5649,
+      "playableUpTo": "Playable to -141 (56\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-mia-phi-2026-11-25::TEAM::76ers",
@@ -1749,7 +1917,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 10.2
+      "dollarPnl": 10.2,
+      "maxBuyProb": 0.5172,
+      "playableUpTo": "Playable to -115 (52\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-gb-la-2026-11-26::TEAM::Rams",
@@ -1819,7 +1990,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 7.2
+      "dollarPnl": 7.2,
+      "maxBuyProb": 0.5955,
+      "playableUpTo": "Playable to -161 (60\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-det-orl-2026-11-24::TEAM::Magic",
@@ -1875,7 +2049,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.6384,
+      "playableUpTo": "Playable to +1.5 (-195 / 64\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-las-edm-2026-11-24::TOTAL::Under",
@@ -1919,7 +2096,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5539,
+      "playableUpTo": "Playable to Under 6.5 (-134 / 55\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-miaoh-wmich-2026-11-24::TEAM::Miami (OH)",
@@ -1962,7 +2142,10 @@
       "won": true,
       "unitsPnl": 2.18,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 21.8
+      "dollarPnl": 21.8,
+      "maxBuyProb": 0.3448,
+      "playableUpTo": "Playable to +180 (34\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-cin-was-2026-11-24::TOTAL::Under",
@@ -2025,7 +2208,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5473,
+      "playableUpTo": "Playable to Under 54.5 (-131 / 55\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-dal-uta-2026-11-22::TEAM::Jazz",
@@ -2074,7 +2260,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.4989,
+      "playableUpTo": "Playable to -107 (50\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-min-sf-2026-11-23::TEAM::49ers",
@@ -2137,7 +2326,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5844,
+      "playableUpTo": "Playable to -3.5 (-202 / 65\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-car-nyr-2026-11-22::TEAM::Hurricanes",
@@ -2179,7 +2371,10 @@
       "won": true,
       "unitsPnl": 1.16,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 11.6
+      "dollarPnl": 11.6,
+      "maxBuyProb": 0.4868,
+      "playableUpTo": "Playable to -1.5 (-102 / 49\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-bal-car-2026-11-22::TEAM::Ravens",
@@ -2231,7 +2426,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.4644,
+      "playableUpTo": "Playable to +108 (46\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-cbj-tor-2026-11-21::TEAM::Maple Leafs",
@@ -2273,7 +2471,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5665,
+      "playableUpTo": "Playable to -142 (57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-arkst-loutch-2026-11-21::TEAM::Arkansas State",
@@ -2316,7 +2517,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5774,
+      "playableUpTo": "Playable to +17.5 (-149 / 58\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-lsu-tenn-2026-11-21::TEAM::LSU",
@@ -2360,7 +2564,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5484,
+      "playableUpTo": "Playable to -131 (55\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-del-nmxst-2026-11-21::TEAM::New Mexico State",
@@ -2403,7 +2610,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.521,
+      "playableUpTo": "Playable to +2.5 (-117 / 52\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-old-uconn-2026-11-21::TOTAL::Over",
@@ -2445,7 +2655,10 @@
       "won": true,
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5731,
+      "playableUpTo": "Playable to Over 47.5 (-146 / 57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-txtech-bayl-2026-11-21::TEAM::Baylor",
@@ -2488,7 +2701,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5103,
+      "playableUpTo": "Playable to +4.5 (-112 / 51\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-wake-gtech-2026-11-21::TEAM::Wake Forest",
@@ -2531,7 +2747,10 @@
       "won": true,
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5712,
+      "playableUpTo": "Playable to -19.5 (-145 / 57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-ohiost-nebr-2026-11-21::TEAM::Nebraska",
@@ -2574,7 +2793,10 @@
       "won": true,
       "unitsPnl": 1.51,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 15.1
+      "dollarPnl": 15.1,
+      "maxBuyProb": 0.4258,
+      "playableUpTo": "Playable to +127 (43\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-nyi-det-2026-11-21::TEAM::Red Wings",
@@ -2616,7 +2838,10 @@
       "won": true,
       "unitsPnl": 0.44,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 4.4
+      "dollarPnl": 4.4,
+      "maxBuyProb": 0.7075,
+      "playableUpTo": "Playable to +1.5 (-250 / 71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-sdst-boise-2026-11-21::TEAM::Boise State",
@@ -2658,7 +2883,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5628,
+      "playableUpTo": "Playable to -18.5 (-140 / 56\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-utep-airf-2026-11-20::TEAM::Air Force",
@@ -2701,7 +2929,10 @@
       "won": true,
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5527,
+      "playableUpTo": "Playable to -21.5 (-134 / 55\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-ana-col-2026-11-19::TEAM::Avalanche",
@@ -2744,7 +2975,10 @@
       "won": true,
       "unitsPnl": 0.94,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.4
+      "dollarPnl": 9.4,
+      "maxBuyProb": 0.5372,
+      "playableUpTo": "Playable to -125 (54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nhl-van-sea-2026-11-19::TEAM::Kraken",
@@ -2785,7 +3019,10 @@
       "won": true,
       "unitsPnl": 0.59,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 5.9
+      "dollarPnl": 5.9,
+      "maxBuyProb": 0.645,
+      "playableUpTo": "Playable to -201 (64\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "cfb-cmich-buf-2026-11-18::TEAM::Central Michigan",
@@ -2827,7 +3064,10 @@
       "won": false,
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5391,
+      "playableUpTo": "Playable to +2.5 (-126 / 54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-mil-mia-2026-11-18::TOTAL::Under",
@@ -2872,7 +3112,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5254,
+      "playableUpTo": "Playable to Under 234.5 (-119 / 53\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-det-sas-2026-11-17::TEAM::Spurs",
@@ -2917,7 +3160,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.68,
+      "playableUpTo": "Playable to -9.5 (-238 / 68\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-hou-mia-2026-11-16::TEAM::Heat",
@@ -2983,7 +3229,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 10.7
+      "dollarPnl": 10.7,
+      "maxBuyProb": 0.5062,
+      "playableUpTo": "Playable to -110 (51\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-pit-cin-2026-11-16::TEAM::Bengals",
@@ -3035,7 +3284,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 6.7
+      "dollarPnl": 6.7,
+      "maxBuyProb": 0.6157,
+      "playableUpTo": "Playable to -3.5 (-176 / 62\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-mia-ind-2026-11-15::TEAM::Colts",
@@ -3101,7 +3353,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 6.1
+      "dollarPnl": 6.1,
+      "maxBuyProb": 0.6363,
+      "playableUpTo": "Playable to -193 (64\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-kc-atl-2026-11-15::TEAM::Chiefs",
@@ -3167,7 +3422,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 5.3
+      "dollarPnl": 5.3,
+      "maxBuyProb": 0.6708,
+      "playableUpTo": "Playable to -227 (67\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-den-mem-2026-11-11::TEAM::Grizzlies",
@@ -3212,7 +3470,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.4458,
+      "playableUpTo": "Playable to +117 (45\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-was-ind-2026-11-11::TEAM::Pacers",
@@ -3264,7 +3525,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 6.2
+      "dollarPnl": 6.2,
+      "maxBuyProb": 0.6344,
+      "playableUpTo": "Playable to -191 (63\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-bos-tor-2026-11-11::TEAM::Raptors",
@@ -3316,7 +3580,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.4381,
+      "playableUpTo": "Playable to +121 (44\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-orl-uta-2026-11-11::TEAM::Magic",
@@ -3368,7 +3635,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5249,
+      "playableUpTo": "Playable to -4.5 (-119 / 52\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-mem-tor-2026-11-09::TEAM::Grizzlies",
@@ -3434,7 +3704,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 8.3
+      "dollarPnl": 8.3,
+      "maxBuyProb": 0.5658,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Bears",
@@ -3500,7 +3773,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 3.4
+      "dollarPnl": 3.4,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-uta-min-2026-11-08::TOTAL::Under",
@@ -3545,7 +3821,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.5595,
+      "playableUpTo": "Playable to Under 222.5 (-138 / 56\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Buccaneers",
@@ -3590,7 +3869,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to +14.5 (-250 / 71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-gb-ne-2026-11-08::TOTAL::Under",
@@ -3635,7 +3917,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5345,
+      "playableUpTo": "Playable to Under 44.5 (-124 / 53\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-cle-no-2026-11-08::TEAM::Browns",
@@ -3680,7 +3965,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 7.1
+      "dollarPnl": 7.1,
+      "maxBuyProb": 0.6031,
+      "playableUpTo": "Playable to +3.5 (-166 / 60\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-orl-gsw-2026-11-07::TEAM::Warriors",
@@ -3739,7 +4027,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 3.1
+      "dollarPnl": 3.1,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-mil-min-2026-11-02::TEAM::Bucks",
@@ -3784,7 +4075,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0
+      "dollarPnl": -10.0,
+      "maxBuyProb": 0.5449,
+      "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-atl-ind-2026-11-02::TEAM::Hawks",
@@ -3836,7 +4130,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 4.9
+      "dollarPnl": 4.9,
+      "maxBuyProb": 0.6874,
+      "playableUpTo": "Playable to -247 (69\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-chi-sea-2026-11-03::TEAM::Bears",
@@ -3881,7 +4178,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 12.7
+      "dollarPnl": 12.7,
+      "maxBuyProb": 0.465,
+      "playableUpTo": "Playable to +2.5 (+108 / 46\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-was-orl-2026-11-02::TEAM::Wizards",
@@ -3926,7 +4226,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.485,
+      "playableUpTo": "Playable to -101 (48\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-phx-gsw-2026-11-02::TEAM::Suns",
@@ -3958,7 +4261,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.565,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-chi-sea-2026-11-03::TOTAL::Over",
@@ -4003,7 +4309,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.1
+      "dollarPnl": 9.1,
+      "maxBuyProb": 0.565,
+      "playableUpTo": "Playable to Over 46.5 (-141 / 57\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-phi-was-2026-11-02::TEAM::Commanders",
@@ -4034,7 +4343,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 3.6
+      "dollarPnl": 3.6,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Warriors",
@@ -4066,7 +4378,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.615,
+      "playableUpTo": "Playable to -175 (62\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Clippers",
@@ -4098,7 +4413,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.555,
+      "playableUpTo": "Playable to +2.5 (-135 / 56\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nba-tor-lal-2026-11-01::TEAM::Raptors",
@@ -4132,7 +4450,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.525,
+      "playableUpTo": "Playable to +2.5 (-119 / 52\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-phi-was-2026-11-02::TEAM::Eagles",
@@ -4168,7 +4489,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.625,
+      "playableUpTo": "Playable to +5.5 (-183 / 62\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-ne-mia-2026-11-01::TEAM::Patriots",
@@ -4200,7 +4524,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 2.6
+      "dollarPnl": 2.6,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-kc-den-2026-11-01::TEAM::Broncos",
@@ -4232,7 +4559,10 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 9.5
+      "dollarPnl": 9.5,
+      "maxBuyProb": 0.535,
+      "playableUpTo": "Playable to -124 (54\u00a2)",
+      "lineMoved": false
     }
   ],
   "sharps": [
@@ -4240,17 +4570,17 @@
       "name": "NFL Pick Model",
       "isModel": true,
       "badge": "\ud83e\udd16",
-      "wins": 51,
+      "wins": 53,
       "losses": 23,
       "pushes": 1,
-      "units": 16.98,
+      "units": 19.67,
       "staked": 0.0,
       "dollarPnl": 0.0,
-      "unitDollarPnl": 169.8,
-      "NFL_w": 51,
+      "unitDollarPnl": 196.7,
+      "NFL_w": 53,
       "NFL_l": 23,
       "NFL_p": 1,
-      "NFL_u": 16.98,
+      "NFL_u": 19.67,
       "NBA_w": 0,
       "NBA_l": 0,
       "NBA_u": 0.0,
