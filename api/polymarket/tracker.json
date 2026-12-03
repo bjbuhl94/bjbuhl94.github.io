@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-03T17:43:01.135712+00:00",
+  "updatedAt": "2026-12-03T17:56:38.825848+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": 1.24,
         "dollarPnl": 12.4,
-        "staked": 85329.13,
+        "staked": 85334.41,
         "winRate": 100.0,
         "picks": [
           "Senators (-1.5) (OPEN)",
@@ -743,9 +743,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 10361.88,
+      "totalStake": 10367.16,
       "avgEntry": 0.3423,
-      "curPrice": 0.355,
+      "curPrice": 0.3821,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -772,7 +772,7 @@
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Playable to -1.5 (+149 / 39\u00a2)",
+      "playableUpTo": "Playable to -1.5 (+143 / 40\u00a2)",
       "lineMoved": false
     }
   ],
@@ -903,9 +903,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "nAligned": 3,
-      "totalStake": 10361.88,
+      "totalStake": 10367.16,
       "avgEntry": 0.3423,
-      "curPrice": 0.355,
+      "curPrice": 0.3821,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -932,7 +932,7 @@
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Playable to -1.5 (+149 / 39\u00a2)",
+      "playableUpTo": "Playable to -1.5 (+143 / 40\u00a2)",
       "lineMoved": false
     },
     {
