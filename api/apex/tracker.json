@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:52:24.506137+00:00",
+  "updatedAt": "2026-12-03T16:53:45.588580+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -12,15 +12,15 @@
     "netPnl": -46.24,
     "settledReturnPct": 0.0,
     "mtmReturnPct": -4.62,
-    "lockedCapital": 406.84,
-    "freeCash": 593.16,
-    "openCount": 14,
+    "lockedCapital": 481.66,
+    "freeCash": 518.34,
+    "openCount": 16,
     "settledCount": 0,
     "wins": 0,
     "losses": 0,
     "winRatePct": null,
-    "openToWinProfit": 458.16,
-    "openMaxPayout": 865.0
+    "openToWinProfit": 550.34,
+    "openMaxPayout": 1032.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -1321,19 +1321,19 @@
     "netPnl": -7.77,
     "settledReturnPct": 0.0,
     "mtmReturnPct": -1.55,
-    "lockedCapital": 249.72,
-    "freeCash": 250.28,
-    "utilizationPct": 49.9,
+    "lockedCapital": 324.54,
+    "freeCash": 175.46,
+    "utilizationPct": 64.9,
     "reserve3uDollars": 0.0,
-    "deployable1uCash": 250.28,
-    "openCount": 5,
+    "deployable1uCash": 175.46,
+    "openCount": 7,
     "settledCount": 0,
     "wins": 0,
     "losses": 0,
     "winRatePct": null,
     "roiOnRiskedPct": null,
-    "openToWinProfit": 234.28,
-    "openMaxPayout": 484.0,
+    "openToWinProfit": 326.46,
+    "openMaxPayout": 651.0,
     "sizing": {
       "currentTierLabel": "Sports Tier 1 ($500\u2013$749)",
       "unitTiers": {
@@ -1345,8 +1345,8 @@
       "sizeUpTargetEquity": 750.0,
       "dollarsToSizeUp": 250.0,
       "mtmDollarsToSizeUp": 257.77,
-      "ifAllOpenWinEquity": 734.28,
-      "dollarsToSizeUpIfAllOpenWin": 15.72,
+      "ifAllOpenWinEquity": 826.46,
+      "dollarsToSizeUpIfAllOpenWin": 0.0,
       "nextUpLabel": "Sports Tier 2 ($750+)",
       "nextUpTiers": {
         "1u": 50.0,
@@ -1413,6 +1413,49 @@
       ]
     },
     "openPositions": [
+      {
+        "signalKey": "nfl-model::Kansas City Chiefs at Los Angeles Rams::Under +43.5",
+        "engine": "AutoSports",
+        "marketSlug": "tsc-nfl-kc-lar-2026-12-03-total-43pt5",
+        "orderId": "E3PMZDFG55P7",
+        "title": "KC Chiefs vs. LA Rams",
+        "category": "NFL",
+        "outcome": "Under +43.5",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 2,
+        "contracts": 98,
+        "entryPrice": 0.51,
+        "currentPrice": 0.51,
+        "priceDeltaCents": 0.0,
+        "costDollars": 49.98,
+        "currentValueDollars": 49.98,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 98.0,
+        "toWinProfitDollars": 48.02,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "NFL Pick Model",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-04T01:15:00.000Z",
+        "createdAt": "2026-12-03T16:53:40.178047+00:00",
+        "settledAt": ""
+      },
       {
         "signalKey": "nfl-model::Green Bay Packers at New Orleans Saints::Green Bay Packers -6.5",
         "engine": "AutoSports",
@@ -1627,6 +1670,63 @@
         "endDate": "2026-12-06T21:05:00.000Z",
         "createdAt": "2026-12-03T12:28:33.562796+00:00",
         "settledAt": ""
+      },
+      {
+        "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
+        "engine": "AutoSports",
+        "marketSlug": "asc-nhl-nj-ott-2026-12-03-pos-1pt5",
+        "orderId": "E3PMZM5G15P9",
+        "title": "NJD Devils vs. OTT Senators",
+        "category": "NHL",
+        "outcome": "Senators (-1.5)",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 69,
+        "entryPrice": 0.36,
+        "currentPrice": 0.36,
+        "priceDeltaCents": 0.0,
+        "costDollars": 24.84,
+        "currentValueDollars": 24.84,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 69.0,
+        "toWinProfitDollars": 44.16,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "chubbytoro",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          },
+          {
+            "name": "nigiri99",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          },
+          {
+            "name": "NHL Pick Model",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-04T00:00:00Z",
+        "createdAt": "2026-12-03T16:53:41.033989+00:00",
+        "settledAt": ""
       }
     ],
     "settledPositions": [],
@@ -1645,8 +1745,8 @@
       {
         "units": 2,
         "label": "2u Tier",
-        "openCount": 5,
-        "lockedDollars": 249.72,
+        "openCount": 6,
+        "lockedDollars": 299.7,
         "unrealizedPnl": -7.77,
         "settledCount": 0,
         "wins": 0,
@@ -1656,8 +1756,8 @@
       {
         "units": 1,
         "label": "1u Tier",
-        "openCount": 0,
-        "lockedDollars": 0.0,
+        "openCount": 1,
+        "lockedDollars": 24.84,
         "unrealizedPnl": 0.0,
         "settledCount": 0,
         "wins": 0,
@@ -1668,15 +1768,25 @@
     "byCategory": [
       {
         "category": "NFL",
-        "openCount": 5,
-        "lockedDollars": 249.72,
+        "openCount": 6,
+        "lockedDollars": 299.7,
         "unrealizedPnl": -7.77,
+        "settledCount": 0,
+        "wins": 0,
+        "losses": 0,
+        "realizedPnl": 0.0
+      },
+      {
+        "category": "NHL",
+        "openCount": 1,
+        "lockedDollars": 24.84,
+        "unrealizedPnl": 0.0,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-03T15:51:16.860957+00:00"
+    "updatedAt": "2026-12-03T16:53:41.667436+00:00"
   }
 }
