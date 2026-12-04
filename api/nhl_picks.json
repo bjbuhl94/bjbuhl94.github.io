@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +130",
     "rationale": "Offered at DraftKings (+130). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Devin Cooley (0.911 reg SV%) vs Logan Thompson (Exp) (0.886 reg SV%). Skater availability: Jakob Chychrun Out. Offered odds imply 43.5% vs 52.2% conservative downside estimate (+8.7% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-04T18:51:24.110758+00:00",
+    "updatedAt": "2026-12-04T19:59:21.333643+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to +101"
   }
