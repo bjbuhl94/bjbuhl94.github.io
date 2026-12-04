@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-04T11:30:54.050026+00:00",
+  "updatedAt": "2026-12-04T11:37:07.949755+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,32 +19,32 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 41,
-    "losses": 28,
+    "wins": 40,
+    "losses": 25,
     "pending": 0,
-    "total": 69,
-    "units": -0.05,
+    "total": 65,
+    "units": 4.33,
     "unitSizeDollars": 10.0,
-    "dollarPnl": -0.5
+    "dollarPnl": 43.3
   },
   "summary": {
     "NFL": {
       "wins": 13,
-      "losses": 4,
+      "losses": 3,
       "pending": 0,
-      "total": 17,
-      "units": 4.15,
+      "total": 16,
+      "units": 6.15,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 41.5
+      "dollarPnl": 61.5
     },
     "NBA": {
-      "wins": 10,
-      "losses": 12,
+      "wins": 9,
+      "losses": 10,
       "pending": 0,
-      "total": 22,
-      "units": -7.16,
+      "total": 19,
+      "units": -4.78,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -71.6
+      "dollarPnl": -47.8
     },
     "NHL": {
       "wins": 8,
@@ -188,7 +188,7 @@
       "status": "SETTLED",
       "won": true,
       "unitsPnl": 0.62,
-      "countsTowardRecord": true,
+      "countsTowardRecord": false,
       "polyUnitsPnl": 0.76,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
@@ -245,7 +245,7 @@
       "status": "SETTLED",
       "won": false,
       "unitsPnl": -1.0,
-      "countsTowardRecord": true,
+      "countsTowardRecord": false,
       "polyUnitsPnl": -1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -309,7 +309,7 @@
       "status": "SETTLED",
       "won": false,
       "unitsPnl": -2.0,
-      "countsTowardRecord": true,
+      "countsTowardRecord": false,
       "polyUnitsPnl": -2.0,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
@@ -366,7 +366,7 @@
       "status": "SETTLED",
       "won": false,
       "unitsPnl": -2.0,
-      "countsTowardRecord": true,
+      "countsTowardRecord": false,
       "polyUnitsPnl": -2.0,
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
@@ -388,24 +388,137 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
-    "NBA": {
-      "NBA Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 4,
+    "NHL": {
+      "Senators": {
+        "wins": 1,
+        "losses": 1,
         "pending": 0,
-        "units": -3.47,
-        "dollarPnl": -34.7,
-        "staked": 197941.79,
-        "winRate": 33.3,
+        "units": 0.24,
+        "dollarPnl": 2.4,
+        "staked": 87941.57,
+        "winRate": 50.0,
         "picks": [
-          "Trail Blazers ML (W)",
-          "Under 216.5 (L)",
-          "Wizards ML (L)",
-          "Over 225.5 (L)",
-          "Under 234.5 (L)",
-          "Under 222.5 (W)"
+          "Senators (-1.5) (L)",
+          "Senators ML (W)"
         ]
       },
+      "Predators": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.66,
+        "dollarPnl": 16.6,
+        "staked": 66591.67,
+        "winRate": 100.0,
+        "picks": [
+          "Predators ML (W)"
+        ]
+      },
+      "Avalanche": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.37,
+        "dollarPnl": 13.7,
+        "staked": 72199.42,
+        "winRate": 100.0,
+        "picks": [
+          "Avalanche ML (W)",
+          "Avalanche ML (W)"
+        ]
+      },
+      "Hurricanes": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.99,
+        "dollarPnl": 19.9,
+        "staked": 169173.02,
+        "winRate": 100.0,
+        "picks": [
+          "Hurricanes ML (W)",
+          "Hurricanes (-1.5) (W)"
+        ]
+      },
+      "NHL Totals (Over/Under)": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 36288.5,
+        "winRate": 0.0,
+        "picks": [
+          "Under 6.5 (L)"
+        ]
+      },
+      "Maple Leafs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 50801.08,
+        "winRate": 0.0,
+        "picks": [
+          "Maple Leafs ML (L)"
+        ]
+      },
+      "Red Wings": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.44,
+        "dollarPnl": 4.4,
+        "staked": 22397.6,
+        "winRate": 100.0,
+        "picks": [
+          "Red Wings (+1.5) (W)"
+        ]
+      },
+      "Kraken": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.59,
+        "dollarPnl": 5.9,
+        "staked": 44922.6,
+        "winRate": 100.0,
+        "picks": [
+          "Kraken ML (W)"
+        ]
+      }
+    },
+    "SOCCER": {
+      "Nottingham Forest FC": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.64,
+        "dollarPnl": -6.4,
+        "staked": 227349.73,
+        "winRate": 50.0,
+        "picks": [
+          "Nottingham Forest FC 3-Way ML (L)",
+          "Nottingham Forest FC 3-Way ML (W)"
+        ]
+      },
+      "SOCCER Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.86,
+        "dollarPnl": -18.6,
+        "staked": 387744.72,
+        "winRate": 66.7,
+        "picks": [
+          "Double Chance: Leeds United FC or Tie (L)",
+          "Double Chance: Nottingham Forest FC or Tie (W)",
+          "Double Chance: CF Am\u00e9rica or Tie (W)"
+        ]
+      }
+    },
+    "NBA": {
       "Kings": {
         "wins": 0,
         "losses": 1,
@@ -416,6 +529,20 @@
         "winRate": 0.0,
         "picks": [
           "Kings ML (L)"
+        ]
+      },
+      "NBA Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 2,
+        "pending": 0,
+        "units": -1.09,
+        "dollarPnl": -10.9,
+        "staked": 73814.71,
+        "winRate": 33.3,
+        "picks": [
+          "Over 225.5 (L)",
+          "Under 234.5 (L)",
+          "Under 222.5 (W)"
         ]
       },
       "Grizzlies": {
@@ -567,21 +694,6 @@
       }
     },
     "NFL": {
-      "NFL Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 2,
-        "pending": 0,
-        "units": -1.18,
-        "dollarPnl": -11.8,
-        "staked": 182387.45,
-        "winRate": 50.0,
-        "picks": [
-          "Rams ML (L)",
-          "Under 54.5 (W)",
-          "Under 44.5 (L)",
-          "Over 46.5 (W)"
-        ]
-      },
       "Browns": {
         "wins": 1,
         "losses": 1,
@@ -605,6 +717,20 @@
         "winRate": 100.0,
         "picks": [
           "Rams ML (W)"
+        ]
+      },
+      "NFL Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.82,
+        "dollarPnl": 8.2,
+        "staked": 140603.06,
+        "winRate": 66.7,
+        "picks": [
+          "Under 54.5 (W)",
+          "Under 44.5 (L)",
+          "Over 46.5 (W)"
         ]
       },
       "49ers": {
@@ -714,136 +840,6 @@
         "winRate": 100.0,
         "picks": [
           "Broncos ML (W)"
-        ]
-      }
-    },
-    "NHL": {
-      "Senators": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.24,
-        "dollarPnl": 2.4,
-        "staked": 87941.57,
-        "winRate": 50.0,
-        "picks": [
-          "Senators (-1.5) (L)",
-          "Senators ML (W)"
-        ]
-      },
-      "Predators": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.66,
-        "dollarPnl": 16.6,
-        "staked": 66591.67,
-        "winRate": 100.0,
-        "picks": [
-          "Predators ML (W)"
-        ]
-      },
-      "Avalanche": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.37,
-        "dollarPnl": 13.7,
-        "staked": 72199.42,
-        "winRate": 100.0,
-        "picks": [
-          "Avalanche ML (W)",
-          "Avalanche ML (W)"
-        ]
-      },
-      "Hurricanes": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.99,
-        "dollarPnl": 19.9,
-        "staked": 169173.02,
-        "winRate": 100.0,
-        "picks": [
-          "Hurricanes ML (W)",
-          "Hurricanes (-1.5) (W)"
-        ]
-      },
-      "NHL Totals (Over/Under)": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 36288.5,
-        "winRate": 0.0,
-        "picks": [
-          "Under 6.5 (L)"
-        ]
-      },
-      "Maple Leafs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 50801.08,
-        "winRate": 0.0,
-        "picks": [
-          "Maple Leafs ML (L)"
-        ]
-      },
-      "Red Wings": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.44,
-        "dollarPnl": 4.4,
-        "staked": 22397.6,
-        "winRate": 100.0,
-        "picks": [
-          "Red Wings (+1.5) (W)"
-        ]
-      },
-      "Kraken": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.59,
-        "dollarPnl": 5.9,
-        "staked": 44922.6,
-        "winRate": 100.0,
-        "picks": [
-          "Kraken ML (W)"
-        ]
-      }
-    },
-    "SOCCER": {
-      "Nottingham Forest FC": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.64,
-        "dollarPnl": -6.4,
-        "staked": 227349.73,
-        "winRate": 50.0,
-        "picks": [
-          "Nottingham Forest FC 3-Way ML (L)",
-          "Nottingham Forest FC 3-Way ML (W)"
-        ]
-      },
-      "SOCCER Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.86,
-        "dollarPnl": -18.6,
-        "staked": 387744.72,
-        "winRate": 66.7,
-        "picks": [
-          "Double Chance: Leeds United FC or Tie (L)",
-          "Double Chance: Nottingham Forest FC or Tie (W)",
-          "Double Chance: CF Am\u00e9rica or Tie (W)"
         ]
       }
     },
@@ -1144,248 +1140,6 @@
     }
   ],
   "picks": [
-    {
-      "signalKey": "nba-uta-por-2026-12-03::LIVE_TEAM::Trail Blazers",
-      "sport": "NBA",
-      "eventSlug": "nba-uta-por-2026-12-03",
-      "eventTitle": "Jazz vs. Trail Blazers",
-      "family": "LIVE_TEAM",
-      "side": "Trail Blazers",
-      "pickLabel": "Trail Blazers ML",
-      "primaryTitle": "Jazz vs. Trail Blazers",
-      "tier": 0,
-      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
-      "nAligned": 2,
-      "totalStake": 47383.39,
-      "avgEntry": 0.7268,
-      "curPrice": 0.673,
-      "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 46.9 - 3rd (POR 81, UTAH 74)",
-      "gameStartUtc": "2026-12-04T03:00:00Z",
-      "gameDateEt": "2026-12-03",
-      "alignedNames": [
-        "CUTJALENHURTS",
-        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465"
-      ],
-      "whaleDetails": [
-        {
-          "name": "CUTJALENHURTS",
-          "netCost": 35395.73762,
-          "avgPrice": 0.726753539224591,
-          "pickLabel": "Trail Blazers ML"
-        },
-        {
-          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 11987.6567,
-          "avgPrice": 0.26689549295318077,
-          "pickLabel": "Trail Blazers (-12.5)"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "46.9 - 3rd",
-      "liveScore": "POR 81, UTAH 74",
-      "isIntermission": false,
-      "minsAfterStart": 107.9,
-      "alertedAt": "2026-12-04T04:47:54.896268+00:00",
-      "fanduelOdds": "-319",
-      "fanduelOddsInt": -319,
-      "bestBook": "Live Line",
-      "bestBookOdds": "-319",
-      "polyOdds": "-206",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 2.0,
-      "status": "SETTLED",
-      "won": true,
-      "unitsPnl": 0.62,
-      "countsTowardRecord": true,
-      "polyUnitsPnl": 0.76,
-      "recommendedDollars": 20.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 6.2,
-      "maxBuyProb": 0.7143,
-      "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
-    },
-    {
-      "signalKey": "nba-uta-por-2026-12-03::LIVE_TOTAL::Under",
-      "sport": "NBA",
-      "eventSlug": "nba-uta-por-2026-12-03",
-      "eventTitle": "Jazz vs. Trail Blazers",
-      "family": "LIVE_TOTAL",
-      "side": "Under",
-      "pickLabel": "Under 216.5",
-      "primaryTitle": "Jazz vs. Trail Blazers: O/U 216.5",
-      "tier": 1,
-      "tierLabel": "\u26a1 Live In-Play Sniper (0x2c335066FE58)",
-      "nAligned": 1,
-      "totalStake": 48486.57,
-      "avgEntry": 0.48,
-      "curPrice": 0.485,
-      "convictionPct": 85.0,
-      "startEt": "LIVE \u00b7 46.9 - 3rd (POR 81, UTAH 74)",
-      "gameStartUtc": "2026-12-04T03:00:00Z",
-      "gameDateEt": "2026-12-03",
-      "alignedNames": [
-        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465"
-      ],
-      "whaleDetails": [
-        {
-          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 48486.57174,
-          "avgPrice": 0.48,
-          "pickLabel": "Under 216.5"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "46.9 - 3rd",
-      "liveScore": "POR 81, UTAH 74",
-      "isIntermission": false,
-      "minsAfterStart": 107.9,
-      "alertedAt": "2026-12-04T04:47:54.896268+00:00",
-      "fanduelOdds": "-110",
-      "fanduelOddsInt": -110,
-      "bestBook": "Live Line",
-      "bestBookOdds": "-110",
-      "polyOdds": "+106",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 1.0,
-      "status": "SETTLED",
-      "won": false,
-      "unitsPnl": -1.0,
-      "countsTowardRecord": true,
-      "polyUnitsPnl": -1.0,
-      "recommendedDollars": 10.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": -10.0,
-      "maxBuyProb": 0.525,
-      "playableUpTo": "Playable to Under 216.5 (-119 / 52\u00a2)",
-      "lineMoved": false
-    },
-    {
-      "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
-      "sport": "NBA",
-      "eventSlug": "nba-was-mia-2026-12-03",
-      "eventTitle": "Wizards vs. Heat",
-      "family": "LIVE_TEAM",
-      "side": "Wizards",
-      "pickLabel": "Wizards ML",
-      "primaryTitle": "Wizards vs. Heat",
-      "tier": 0,
-      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
-      "nAligned": 2,
-      "totalStake": 28257.12,
-      "avgEntry": 0.5635,
-      "curPrice": 0.5071,
-      "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
-      "gameStartUtc": "2026-12-04T00:30:00Z",
-      "gameDateEt": "2026-12-03",
-      "alignedNames": [
-        "CUTJALENHURTS",
-        "THEHIGHLIFE"
-      ],
-      "whaleDetails": [
-        {
-          "name": "CUTJALENHURTS",
-          "netCost": 17572.49579,
-          "avgPrice": 0.5884833826954071,
-          "pickLabel": "Wizards ML"
-        },
-        {
-          "name": "THEHIGHLIFE",
-          "netCost": 10684.624408000001,
-          "avgPrice": 0.5225293534379413,
-          "pickLabel": "Wizards ML"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "8:46 - 4th",
-      "liveScore": "MIA 89, WSH 90",
-      "isIntermission": false,
-      "minsAfterStart": 124.2,
-      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
-      "fanduelOdds": "-144",
-      "fanduelOddsInt": -144,
-      "bestBook": "Live Line",
-      "bestBookOdds": "-144",
-      "polyOdds": "-103",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 2.0,
-      "status": "SETTLED",
-      "won": false,
-      "unitsPnl": -2.0,
-      "countsTowardRecord": true,
-      "polyUnitsPnl": -2.0,
-      "recommendedDollars": 20.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": -20.0,
-      "maxBuyProb": 0.6085,
-      "playableUpTo": "Playable to -170 (61\u00a2)",
-      "lineMoved": false
-    },
-    {
-      "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
-      "sport": "NFL",
-      "eventSlug": "nfl-kc-la-2026-12-04",
-      "eventTitle": "Chiefs vs. Rams",
-      "family": "LIVE_TEAM",
-      "side": "Rams",
-      "pickLabel": "Rams ML",
-      "primaryTitle": "Chiefs vs. Rams",
-      "tier": 0,
-      "tierLabel": "\u26a1 Live In-Play Sniper (CUTJALENHURTS)",
-      "nAligned": 2,
-      "totalStake": 41784.39,
-      "avgEntry": 0.5586,
-      "curPrice": 0.5178,
-      "convictionPct": 85.0,
-      "startEt": "LIVE \u00b7 0:31 - 3rd (LAR 10, KC 9)",
-      "gameStartUtc": "2026-12-04T01:15:00Z",
-      "gameDateEt": "2026-12-03",
-      "alignedNames": [
-        "CUTJALENHURTS"
-      ],
-      "whaleDetails": [
-        {
-          "name": "CUTJALENHURTS",
-          "netCost": 41784.39073,
-          "avgPrice": 0.5958802965559001,
-          "pickLabel": "Rams ML"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "0:31 - 3rd",
-      "liveScore": "LAR 10, KC 9",
-      "isIntermission": false,
-      "minsAfterStart": 133.1,
-      "alertedAt": "2026-12-04T02:29:40.592793+00:00",
-      "fanduelOdds": "-141",
-      "fanduelOddsInt": -141,
-      "bestBook": "Polymarket Live",
-      "bestBookOdds": "-107",
-      "polyOdds": "-107",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 2.0,
-      "status": "SETTLED",
-      "won": false,
-      "unitsPnl": -2.0,
-      "countsTowardRecord": true,
-      "polyUnitsPnl": -2.0,
-      "recommendedDollars": 20.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": -20.0,
-      "maxBuyProb": 0.6036,
-      "playableUpTo": "Playable to -166 (60\u00a2)",
-      "lineMoved": false
-    },
     {
       "signalKey": "nfl-kc-la-2026-12-04::TEAM::Rams",
       "sport": "NFL",
@@ -3007,8 +2761,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": 0.85,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -3108,8 +2862,8 @@
       "fanduelOdds": "+128",
       "fanduelOddsInt": 128,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -3795,8 +3549,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -3844,8 +3598,8 @@
       "fanduelOdds": "-199",
       "fanduelOddsInt": -199,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -3914,8 +3668,8 @@
       "fanduelOdds": "+107",
       "fanduelOddsInt": 107,
       "polyUnitsPnl": 1.17,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -3970,8 +3724,8 @@
       "fanduelOdds": "-149",
       "fanduelOddsInt": -149,
       "polyUnitsPnl": 0.75,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4040,8 +3794,8 @@
       "fanduelOdds": "-163",
       "fanduelOddsInt": -163,
       "polyUnitsPnl": 0.69,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4110,8 +3864,8 @@
       "fanduelOdds": "-190",
       "fanduelOddsInt": -190,
       "polyUnitsPnl": 0.6,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4159,8 +3913,8 @@
       "fanduelOdds": "+138",
       "fanduelOddsInt": 138,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4215,8 +3969,8 @@
       "fanduelOdds": "-161",
       "fanduelOddsInt": -161,
       "polyUnitsPnl": 0.7,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4271,8 +4025,8 @@
       "fanduelOdds": "+143",
       "fanduelOddsInt": 143,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4397,8 +4151,8 @@
       "fanduelOdds": "-120",
       "fanduelOddsInt": -120,
       "polyUnitsPnl": 0.92,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4467,8 +4221,8 @@
       "fanduelOdds": "-290",
       "fanduelOddsInt": -290,
       "polyUnitsPnl": 0.41,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4516,8 +4270,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": 0.94,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4614,8 +4368,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4663,8 +4417,8 @@
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "polyUnitsPnl": 0.79,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4726,8 +4480,8 @@
       "fanduelOdds": "-324",
       "fanduelOddsInt": -324,
       "polyUnitsPnl": 0.37,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4775,8 +4529,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": -1.0,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4831,8 +4585,8 @@
       "fanduelOdds": "-206",
       "fanduelOddsInt": -206,
       "polyUnitsPnl": 0.56,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -4880,8 +4634,8 @@
       "fanduelOdds": "+127",
       "fanduelOddsInt": 127,
       "polyUnitsPnl": 1.38,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -5014,8 +4768,8 @@
       "fanduelOdds": "-110",
       "fanduelOddsInt": -110,
       "polyUnitsPnl": 0.92,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -5049,8 +4803,8 @@
       "fanduelOdds": "-275",
       "fanduelOddsInt": -275,
       "polyUnitsPnl": 0.43,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -5235,8 +4989,8 @@
       "fanduelOdds": "-391",
       "fanduelOddsInt": -391,
       "polyUnitsPnl": 0.32,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -5271,8 +5025,8 @@
       "fanduelOdds": "-105",
       "fanduelOddsInt": -105,
       "polyUnitsPnl": 1.04,
-      "exitWarned": false,
       "countsTowardRecord": true,
+      "exitWarned": false,
       "recommendedUnits": 1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -5323,28 +5077,28 @@
     },
     {
       "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "wins": 15,
-      "losses": 5,
+      "wins": 14,
+      "losses": 4,
       "NFL_w": 5,
       "NFL_l": 1,
-      "NBA_w": 5,
-      "NBA_l": 3,
+      "NBA_w": 4,
+      "NBA_l": 2,
       "NHL_w": 1,
       "NHL_l": 0,
       "CFB_w": 1,
       "CFB_l": 1,
       "NCAAB_w": 0,
       "NCAAB_l": 0,
-      "staked": 800197.94,
-      "dollarPnl": 2727.12,
-      "units": 6.64,
+      "staked": 739723.71,
+      "dollarPnl": 18286.18,
+      "units": 7.02,
       "UFC_w": 0,
       "UFC_l": 0,
       "SOCCER_w": 3,
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 66.4
+      "unitDollarPnl": 70.2
     },
     {
       "name": "primm",
@@ -5772,6 +5526,31 @@
       "unitDollarPnl": 4.9
     },
     {
+      "name": "CUTJALENHURTS",
+      "wins": 2,
+      "losses": 1,
+      "units": 0.22,
+      "staked": 0.0,
+      "dollarPnl": 0.0,
+      "NFL_w": 0,
+      "NFL_l": 0,
+      "NBA_w": 0,
+      "NBA_l": 0,
+      "NHL_w": 1,
+      "NHL_l": 1,
+      "CFB_w": 0,
+      "CFB_l": 0,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 1,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 2.2
+    },
+    {
       "name": "HomeRunHazard",
       "wins": 11,
       "losses": 10,
@@ -5997,31 +5776,6 @@
       "unitDollarPnl": -25.7
     },
     {
-      "name": "CUTJALENHURTS",
-      "wins": 3,
-      "losses": 3,
-      "NFL_w": 0,
-      "NFL_l": 1,
-      "NBA_w": 1,
-      "NBA_l": 1,
-      "NHL_w": 1,
-      "NHL_l": 1,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "staked": 94752.63,
-      "dollarPnl": -46048.72,
-      "units": -3.16,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 1,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": -31.6
-    },
-    {
       "name": "chubbytoro",
       "wins": 0,
       "losses": 1,
@@ -6155,31 +5909,6 @@
       "UFC_l": 0,
       "SOCCER_w": 0,
       "SOCCER_l": 1,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": -20.0
-    },
-    {
-      "name": "THEHIGHLIFE",
-      "wins": 0,
-      "losses": 1,
-      "NFL_w": 0,
-      "NFL_l": 0,
-      "NBA_w": 0,
-      "NBA_l": 1,
-      "NHL_w": 0,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 0,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "staked": 10684.62,
-      "dollarPnl": -10684.62,
-      "units": -2.0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": -20.0

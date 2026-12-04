@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:30:54.056028+00:00",
+  "updatedAt": "2026-12-04T11:37:07.955751+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -57,24 +57,6 @@
       "scaleTargetTrades": 10,
       "scaleTargetRoiPct": 2.0,
       "tradesToScaleUp": 10
-    },
-    {
-      "id": "LIVE_SPORTS_SNIPER",
-      "label": "\u26a1 Live In-Play Sports Snipers",
-      "openCount": 0,
-      "lockedDollars": 0.0,
-      "settledCount": 3,
-      "wins": 0,
-      "losses": 3,
-      "winRatePct": 0.0,
-      "realizedPnl": -119.52,
-      "unrealizedPnl": 0.0,
-      "netPnl": -119.52,
-      "roiPct": -100.0,
-      "scaleUpGraduated": false,
-      "scaleTargetTrades": 12,
-      "scaleTargetRoiPct": 15.0,
-      "tradesToScaleUp": 9
     },
     {
       "id": "APEX5_SHARP",
