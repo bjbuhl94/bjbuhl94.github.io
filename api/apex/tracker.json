@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:51:40.342823+00:00",
+  "updatedAt": "2026-12-04T18:54:45.733222+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -25,15 +25,15 @@
     {
       "id": "NOAA_METAR_SNIPER",
       "label": "\ud83c\udf21\ufe0f NOAA / METAR Weather Sniper (#5)",
-      "openCount": 2,
-      "lockedDollars": 23.76,
+      "openCount": 4,
+      "lockedDollars": 47.34,
       "settledCount": 0,
       "wins": 0,
       "losses": 0,
       "winRatePct": null,
       "realizedPnl": 0.0,
-      "unrealizedPnl": 0.0,
-      "netPnl": 0.0,
+      "unrealizedPnl": 0.7,
+      "netPnl": 0.7,
       "roiPct": 0.0,
       "scaleUpGraduated": false,
       "scaleTargetTrades": 12,
@@ -80,21 +80,21 @@
   "combinedAccount": {
     "startingBankroll": 1000.0,
     "settledEquity": 846.14,
-    "mtmEquity": 816.84,
+    "mtmEquity": 817.54,
     "realizedPnl": -153.86,
-    "unrealizedPnl": -29.3,
-    "netPnl": -183.16,
+    "unrealizedPnl": -28.6,
+    "netPnl": -182.46,
     "settledReturnPct": -15.39,
-    "mtmReturnPct": -18.32,
-    "lockedCapital": 480.03,
-    "freeCash": 366.11,
-    "openCount": 18,
+    "mtmReturnPct": -18.25,
+    "lockedCapital": 503.61,
+    "freeCash": 342.53,
+    "openCount": 20,
     "settledCount": 12,
     "wins": 2,
     "losses": 7,
     "winRatePct": 22.2,
-    "openToWinProfit": 453.97,
-    "openMaxPayout": 934.0
+    "openToWinProfit": 475.39,
+    "openMaxPayout": 979.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -102,25 +102,25 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 491.88,
-    "mtmEquity": 463.61,
+    "mtmEquity": 464.31,
     "realizedPnl": -8.12,
-    "unrealizedPnl": -28.27,
-    "netPnl": -36.39,
+    "unrealizedPnl": -27.57,
+    "netPnl": -35.69,
     "settledReturnPct": -1.62,
-    "mtmReturnPct": -7.28,
-    "lockedCapital": 230.31,
-    "freeCash": 261.57,
-    "utilizationPct": 46.8,
+    "mtmReturnPct": -7.14,
+    "lockedCapital": 253.89,
+    "freeCash": 237.99,
+    "utilizationPct": 51.6,
     "reserve3uDollars": 75.0,
-    "deployable1uCash": 186.57,
-    "openCount": 13,
+    "deployable1uCash": 162.99,
+    "openCount": 15,
     "settledCount": 3,
     "wins": 0,
     "losses": 1,
     "winRatePct": 0.0,
     "roiOnRiskedPct": -23.2,
-    "openToWinProfit": 219.69,
-    "openMaxPayout": 450.0,
+    "openToWinProfit": 241.11,
+    "openMaxPayout": 495.0,
     "sizing": {
       "currentTierId": "seed_500",
       "currentTierLabel": "Tier 2 \u00b7 Seed Growth ($400\u2013$749)",
@@ -133,9 +133,9 @@
       "bandFloorEquity": 400.0,
       "sizeUpTargetEquity": 750.0,
       "dollarsToSizeUp": 258.12,
-      "mtmDollarsToSizeUp": 286.39,
-      "ifAllOpenWinEquity": 711.57,
-      "dollarsToSizeUpIfAllOpenWin": 38.43,
+      "mtmDollarsToSizeUp": 285.69,
+      "ifAllOpenWinEquity": 732.99,
+      "dollarsToSizeUpIfAllOpenWin": 17.01,
       "nextUpLabel": "Tier 3 \u00b7 Mid-Scale Bridge ($750\u2013$999)",
       "nextUpTiers": {
         "1u": 18.0,
@@ -146,14 +146,14 @@
       "canSizeDown": true,
       "sizeDownTriggerEquity": 399.99,
       "dollarsAboveSizeDown": 91.89,
-      "mtmDollarsAboveSizeDown": 63.62,
+      "mtmDollarsAboveSizeDown": 64.32,
       "sizeDownTiers": {
         "1u": 8.0,
         "2u": 16.0,
         "3u": 24.0
       },
       "bandProgressPct": 26.3,
-      "mtmBandProgressPct": 18.2,
+      "mtmBandProgressPct": 18.4,
       "ladder": [
         {
           "id": "drawdown_shield",
@@ -289,7 +289,7 @@
           }
         ],
         "totalSharpStake": 24056.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T01:26:27.940162+00:00",
         "settledAt": ""
@@ -332,7 +332,7 @@
           }
         ],
         "totalSharpStake": 31636.0,
-        "daysLeft": 27.24,
+        "daysLeft": 27.21,
         "endDate": "2027-04-15T03:00:00Z",
         "createdAt": "2026-12-02T21:29:20.208442+00:00",
         "settledAt": ""
@@ -375,7 +375,7 @@
           }
         ],
         "totalSharpStake": 34396.0,
-        "daysLeft": 27.24,
+        "daysLeft": 27.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-02T00:46:16.643044+00:00",
         "settledAt": ""
@@ -418,7 +418,7 @@
           }
         ],
         "totalSharpStake": 16114.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T06:26:27.174846+00:00",
         "settledAt": ""
@@ -504,7 +504,7 @@
           }
         ],
         "totalSharpStake": 3405.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-04T01:07:19.414912+00:00",
         "settledAt": ""
@@ -547,9 +547,52 @@
           }
         ],
         "totalSharpStake": 5813.0,
-        "daysLeft": 27.24,
+        "daysLeft": 27.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T15:51:36.030180+00:00",
+        "settledAt": ""
+      },
+      {
+        "signalKey": "weather::tc-temp-laxhigh-2026-12-04-gte66lt67f::NO",
+        "engine": "Apex5",
+        "marketSlug": "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+        "orderId": "E4CZH59015P6",
+        "title": "Highest Temp in Los Angeles (2026-12-04) \u2014 66 to 67\u00b0F (KLAX Obs 61.0\u00b0F \u00b7 HRRR 64.7\u00b0F)",
+        "category": "NOAA Weather Sniper",
+        "outcome": "No",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 27,
+        "entryPrice": 0.44,
+        "currentPrice": 0.44,
+        "priceDeltaCents": 0.0,
+        "costDollars": 11.88,
+        "currentValueDollars": 11.88,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 27.0,
+        "toWinProfitDollars": 15.12,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "NOAA KLAX + HRRR",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": 0.4,
+        "endDate": "2026-12-05T04:59:00Z",
+        "createdAt": "2026-12-04T18:54:38.102348+00:00",
         "settledAt": ""
       },
       {
@@ -565,12 +608,12 @@
         "units": 1,
         "contracts": 14,
         "entryPrice": 0.84,
-        "currentPrice": 0.84,
-        "priceDeltaCents": 0.0,
+        "currentPrice": 0.89,
+        "priceDeltaCents": 5.0,
         "costDollars": 11.76,
-        "currentValueDollars": 11.76,
-        "unrealizedPnlDollars": 0.0,
-        "unrealizedRoiPct": 0.0,
+        "currentValueDollars": 12.46,
+        "unrealizedPnlDollars": 0.7,
+        "unrealizedRoiPct": 6.0,
         "maxPayoutDollars": 14.0,
         "toWinProfitDollars": 2.24,
         "settled": false,
@@ -593,6 +636,49 @@
         "daysLeft": 0.4,
         "endDate": "2026-12-05T04:59:00Z",
         "createdAt": "2026-12-04T18:19:00.869136+00:00",
+        "settledAt": ""
+      },
+      {
+        "signalKey": "weather::tc-temp-mdwhigh-2026-12-04-gte59lt60f::NO",
+        "engine": "Apex5",
+        "marketSlug": "tc-temp-mdwhigh-2026-12-04-gte59lt60f",
+        "orderId": "E4CZHAM015P4",
+        "title": "Highest Temp in Chicago (2026-12-04) \u2014 59 to 60\u00b0F (KMDW Obs 55.0\u00b0F \u00b7 HRRR 55.7\u00b0F)",
+        "category": "NOAA Weather Sniper",
+        "outcome": "No",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 18,
+        "entryPrice": 0.65,
+        "currentPrice": 0.65,
+        "priceDeltaCents": 0.0,
+        "costDollars": 11.7,
+        "currentValueDollars": 11.7,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 18.0,
+        "toWinProfitDollars": 6.3,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "NOAA KMDW + HRRR",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": 0.4,
+        "endDate": "2026-12-05T04:59:00Z",
+        "createdAt": "2026-12-04T18:54:38.822454+00:00",
         "settledAt": ""
       },
       {
@@ -633,7 +719,7 @@
           }
         ],
         "totalSharpStake": 2726.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T19:49:45.379708+00:00",
         "settledAt": ""
@@ -676,7 +762,7 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 9.24,
+        "daysLeft": 9.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
@@ -821,7 +907,7 @@
           }
         ],
         "totalSharpStake": 8273.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T01:26:29.942280+00:00",
         "settledAt": "2026-12-04T13:12:01.185878+00:00"
@@ -864,7 +950,7 @@
           }
         ],
         "totalSharpStake": 7902.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "",
         "createdAt": "2026-12-03T01:26:30.698016+00:00",
         "settledAt": "2026-12-04T13:12:01.185878+00:00"
@@ -907,7 +993,7 @@
           }
         ],
         "totalSharpStake": 12053.0,
-        "daysLeft": 28.24,
+        "daysLeft": 28.21,
         "endDate": "",
         "createdAt": "2026-12-03T15:51:48.493938+00:00",
         "settledAt": "2026-12-04T13:12:01.185878+00:00"
@@ -939,9 +1025,9 @@
       {
         "units": 1,
         "label": "1u Tier",
-        "openCount": 8,
-        "lockedDollars": 93.76,
-        "unrealizedPnl": -2.28,
+        "openCount": 10,
+        "lockedDollars": 117.34,
+        "unrealizedPnl": -1.58,
         "settledCount": 3,
         "wins": 0,
         "losses": 1,
@@ -970,20 +1056,20 @@
         "realizedPnl": 0.0
       },
       {
-        "category": "Endgame Bonds",
-        "openCount": 2,
-        "lockedDollars": 22.8,
-        "unrealizedPnl": 0.96,
+        "category": "NOAA Weather Sniper",
+        "openCount": 4,
+        "lockedDollars": 47.34,
+        "unrealizedPnl": 0.7,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
         "realizedPnl": 0.0
       },
       {
-        "category": "NOAA Weather Sniper",
+        "category": "Endgame Bonds",
         "openCount": 2,
-        "lockedDollars": 23.76,
-        "unrealizedPnl": 0.0,
+        "lockedDollars": 22.8,
+        "unrealizedPnl": 0.96,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
@@ -1000,7 +1086,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-04T18:19:01.337881+00:00",
+    "updatedAt": "2026-12-04T18:54:39.509249+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -1241,8 +1327,8 @@
         ],
         "totalStake": 10729.0,
         "refPrice": 0.52,
-        "daysLeft": 5.237271546689815,
-        "velocityScore": 21.727,
+        "daysLeft": 5.212612938819444,
+        "velocityScore": 21.744,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1260,8 +1346,8 @@
         ],
         "totalStake": 16116.0,
         "refPrice": 0.125,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 19.492,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 19.494,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "apdc-petehegseth-2026-12-31",
@@ -1279,10 +1365,10 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 15725.0,
-        "refPrice": 0.645,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 17.417,
+        "totalStake": 15603.0,
+        "refPrice": 0.64,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 17.437,
         "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1298,10 +1384,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 91184.0,
-        "refPrice": 0.757,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 16.991,
+        "totalStake": 90462.0,
+        "refPrice": 0.751,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 17.016,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1317,10 +1403,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 28383.0,
-        "refPrice": 0.807,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 16.786,
+        "totalStake": 28418.0,
+        "refPrice": 0.808,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 16.783,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "dipcc-usiran-nucl-2026-12-31",
@@ -1340,7 +1426,7 @@
         ],
         "totalStake": 248719.0,
         "refPrice": 0.815,
-        "daysLeft": 27.237271546689815,
+        "daysLeft": 27.212612938819447,
         "velocityScore": 16.756,
         "category": "Politics & Gov",
         "usMatched": false,
@@ -1359,8 +1445,8 @@
         ],
         "totalStake": 42134.0,
         "refPrice": 0.825,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 16.698,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 16.699,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1378,8 +1464,8 @@
         ],
         "totalStake": 44304.0,
         "refPrice": 0.845,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 16.633,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 16.634,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "tpoyc-2026-zohmam",
@@ -1399,7 +1485,7 @@
         ],
         "totalStake": 21253.0,
         "refPrice": 0.845,
-        "daysLeft": 28.237271546689815,
+        "daysLeft": 28.212612938819447,
         "velocityScore": 16.619,
         "category": "Special Events",
         "usMatched": false,
@@ -1418,9 +1504,28 @@
         ],
         "totalStake": 55734.0,
         "refPrice": 0.855,
-        "daysLeft": 28.237271546689815,
+        "daysLeft": 28.212612938819447,
         "velocityScore": 16.579,
         "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52::NO",
+        "cid": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
+        "title": "NATO x Russia military clash by December 31, 2026?",
+        "slug": "nato-x-russia-military-clash-in-2025",
+        "outcome": "No",
+        "units": 2,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 85444.0,
+        "refPrice": 0.88,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 16.57,
+        "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -1437,7 +1542,7 @@
         ],
         "totalStake": 23927.0,
         "refPrice": 0.86,
-        "daysLeft": 28.237271546689815,
+        "daysLeft": 28.212612938819447,
         "velocityScore": 16.57,
         "category": "Politics & Gov",
         "usMatched": false,
@@ -1456,8 +1561,8 @@
         ],
         "totalStake": 3671.0,
         "refPrice": 0.225,
-        "daysLeft": 13.237271546689817,
-        "velocityScore": 13.061,
+        "daysLeft": 13.212612938819444,
+        "velocityScore": 13.067,
         "category": "Macro & Fed",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1473,11 +1578,30 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3015.0,
-        "refPrice": 0.69,
-        "daysLeft": 3.2372715466898145,
-        "velocityScore": 13.056,
+        "totalStake": 3058.0,
+        "refPrice": 0.7,
+        "daysLeft": 3.2126129388194444,
+        "velocityScore": 12.917,
         "category": "Politics & Gov",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
+        "cid": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+        "title": "Next Israeli government formed by December 15, 2026?",
+        "slug": "next-israeli-government-formed-by",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 8293.0,
+        "refPrice": 0.325,
+        "daysLeft": 12.212612938819444,
+        "velocityScore": 12.645,
+        "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -1494,28 +1618,9 @@
         ],
         "totalStake": 3963.0,
         "refPrice": 0.195,
-        "daysLeft": 16.237271546689815,
-        "velocityScore": 12.603,
+        "daysLeft": 16.212612938819444,
+        "velocityScore": 12.607,
         "category": "Culture & Media",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd::NO",
-        "cid": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
-        "title": "Next Israeli government formed by December 15, 2026?",
-        "slug": "next-israeli-government-formed-by",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 8548.0,
-        "refPrice": 0.335,
-        "daysLeft": 12.237271546689817,
-        "velocityScore": 12.57,
-        "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -1530,10 +1635,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 4527.0,
-        "refPrice": 0.49,
-        "daysLeft": 11.237271546689815,
-        "velocityScore": 11.704,
+        "totalStake": 4434.0,
+        "refPrice": 0.48,
+        "daysLeft": 11.212612938819444,
+        "velocityScore": 11.782,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1549,10 +1654,10 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 6045.0,
-        "refPrice": 0.13,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 11.554,
+        "totalStake": 5813.0,
+        "refPrice": 0.125,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 11.577,
         "category": "Tech & AI",
         "usMatched": true,
         "usSlug": "gsrc-gsearch-1person-2026-jenhua",
@@ -1572,8 +1677,8 @@
         ],
         "totalStake": 7459.0,
         "refPrice": 0.185,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 11.252,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 11.254,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1591,8 +1696,8 @@
         ],
         "totalStake": 5801.0,
         "refPrice": 0.195,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 11.212,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 11.214,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1610,8 +1715,8 @@
         ],
         "totalStake": 7764.0,
         "refPrice": 0.33,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 10.737,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 10.739,
         "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1627,10 +1732,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 8797.0,
-        "refPrice": 0.34,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 10.634,
+        "totalStake": 8150.0,
+        "refPrice": 0.315,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 10.735,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "pnwpc-jenhua-2026-12-31-above-90b",
@@ -1648,10 +1753,10 @@
         "sharps": [
           "dromedaryy"
         ],
-        "totalStake": 7881.0,
-        "refPrice": 0.371,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 10.51,
+        "totalStake": 8136.0,
+        "refPrice": 0.383,
+        "daysLeft": 28.212612938819447,
+        "velocityScore": 10.464,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "tklc-mag7-stablecoin-2026-12-31-alphab",
@@ -1669,10 +1774,10 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 2635.0,
-        "refPrice": 0.59,
-        "daysLeft": 27.237271546689815,
-        "velocityScore": 9.675,
+        "totalStake": 2591.0,
+        "refPrice": 0.58,
+        "daysLeft": 27.212612938819447,
+        "velocityScore": 9.717,
         "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1690,32 +1795,13 @@
         ],
         "totalStake": 13775.0,
         "refPrice": 0.805,
-        "daysLeft": 9.237271546689815,
-        "velocityScore": 9.609,
+        "daysLeft": 9.212612938819444,
+        "velocityScore": 9.612,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
         "usQuote": 0.81,
         "radarStatus": "OPEN_POSITION"
-      },
-      {
-        "signalKey": "apex5::0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b::NO",
-        "cid": "0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b",
-        "title": "US-Canada diplomatic agreement to lower tariffs by December 31?",
-        "slug": "us-canada-diplomatic-agreement-to-lower-tariffs-by-august-31",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 3410.0,
-        "refPrice": 0.615,
-        "daysLeft": 28.237271546689815,
-        "velocityScore": 9.536,
-        "category": "Special Events",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
       }
     ]
   },
@@ -2547,6 +2633,6 @@
         "realizedPnl": -24.84
       }
     ],
-    "updatedAt": "2026-12-04T18:18:18.505602+00:00"
+    "updatedAt": "2026-12-04T18:53:48.918536+00:00"
   }
 }
