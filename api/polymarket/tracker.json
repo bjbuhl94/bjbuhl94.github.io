@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-04T02:33:58.313930+00:00",
+  "updatedAt": "2026-12-04T02:35:35.308187+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 1,
-    "total": 66,
+    "pending": 2,
+    "total": 67,
     "units": 4.33,
     "unitSizeDollars": 10.0,
     "dollarPnl": 43.3
@@ -40,8 +40,8 @@
     "NBA": {
       "wins": 9,
       "losses": 10,
-      "pending": 0,
-      "total": 19,
+      "pending": 1,
+      "total": 20,
       "units": -4.78,
       "unitSizeDollars": 10.0,
       "dollarPnl": -47.8
@@ -104,14 +104,23 @@
   "liveOverall": {
     "wins": 0,
     "losses": 0,
-    "pending": 1,
-    "total": 1,
+    "pending": 2,
+    "total": 2,
     "winRatePct": 0.0,
     "units": 0.0,
     "unitSizeDollars": 10.0,
     "dollarPnl": 0.0
   },
   "liveBySport": {
+    "NBA": {
+      "wins": 0,
+      "losses": 0,
+      "pending": 1,
+      "total": 1,
+      "units": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    },
     "NFL": {
       "wins": 0,
       "losses": 0,
@@ -137,9 +146,9 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [
@@ -162,16 +171,16 @@
       ],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "LAR 7, KC 6",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -185,15 +194,153 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Playable to -166 (60\u00a2)",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "+1.6\u00a2 CLV (56\u00a2 \u2192 57\u00a2)",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
+    {
+      "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-mia-2026-12-03",
+      "eventTitle": "Wizards vs. Heat",
+      "family": "LIVE_TEAM",
+      "side": "Wizards",
+      "pickLabel": "Wizards ML",
+      "primaryTitle": "Wizards vs. Heat",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "THEHIGHLIFE"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 17572.49579,
+          "avgPrice": 0.5884833826954071,
+          "pickLabel": "Wizards ML"
+        },
+        {
+          "name": "THEHIGHLIFE",
+          "netCost": 10684.624408000001,
+          "avgPrice": 0.5225293534379413,
+          "pickLabel": "Wizards ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "MIA 89, WSH 90",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Playable to -170 (61\u00a2)",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
       "ticketGuidance": ""
     }
   ],
   "livePicks": [
+    {
+      "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-mia-2026-12-03",
+      "eventTitle": "Wizards vs. Heat",
+      "family": "LIVE_TEAM",
+      "side": "Wizards",
+      "pickLabel": "Wizards ML",
+      "primaryTitle": "Wizards vs. Heat",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "THEHIGHLIFE"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 17572.49579,
+          "avgPrice": 0.5884833826954071,
+          "pickLabel": "Wizards ML"
+        },
+        {
+          "name": "THEHIGHLIFE",
+          "netCost": 10684.624408000001,
+          "avgPrice": 0.5225293534379413,
+          "pickLabel": "Wizards ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "MIA 89, WSH 90",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Playable to -170 (61\u00a2)",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
     {
       "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
       "sport": "NFL",
@@ -208,9 +355,9 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [
@@ -233,16 +380,16 @@
       ],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "LAR 7, KC 6",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -256,11 +403,11 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Playable to -166 (60\u00a2)",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "+1.6\u00a2 CLV (56\u00a2 \u2192 57\u00a2)",
+      "clvBadge": "",
       "ticketGuidance": ""
     }
   ],
@@ -276,6 +423,182 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
+    "NBA": {
+      "NBA Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 2,
+        "pending": 1,
+        "units": -1.09,
+        "dollarPnl": -10.9,
+        "staked": 102071.83,
+        "winRate": 33.3,
+        "picks": [
+          "Wizards ML (OPEN)",
+          "Over 225.5 (L)",
+          "Under 234.5 (L)",
+          "Under 222.5 (W)"
+        ]
+      },
+      "Kings": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 24911.0,
+        "winRate": 0.0,
+        "picks": [
+          "Kings ML (L)"
+        ]
+      },
+      "Grizzlies": {
+        "wins": 1,
+        "losses": 2,
+        "pending": 0,
+        "units": -3.17,
+        "dollarPnl": -31.7,
+        "staked": 841168.66,
+        "winRate": 33.3,
+        "picks": [
+          "Grizzlies ML (L)",
+          "Grizzlies ML (L)",
+          "Grizzlies ML (W)"
+        ]
+      },
+      "Magic": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.04,
+        "dollarPnl": 0.4,
+        "staked": 178098.63,
+        "winRate": 50.0,
+        "picks": [
+          "Magic ML (W)",
+          "Magic (+1.5) (L)"
+        ]
+      },
+      "Trail Blazers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.93,
+        "dollarPnl": 9.3,
+        "staked": 65827.53,
+        "winRate": 100.0,
+        "picks": [
+          "Trail Blazers (-9.5) (W)"
+        ]
+      },
+      "76ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.02,
+        "dollarPnl": 10.2,
+        "staked": 75682.1,
+        "winRate": 100.0,
+        "picks": [
+          "76ers ML (W)"
+        ]
+      },
+      "Jazz": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 203847.46,
+        "winRate": 0.0,
+        "picks": [
+          "Jazz ML (L)"
+        ]
+      },
+      "Spurs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 119187.22,
+        "winRate": 0.0,
+        "picks": [
+          "Spurs (-9.5) (L)"
+        ]
+      },
+      "Heat": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.07,
+        "dollarPnl": 10.7,
+        "staked": 617475.02,
+        "winRate": 100.0,
+        "picks": [
+          "Heat ML (W)"
+        ]
+      },
+      "Pacers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.62,
+        "dollarPnl": 6.2,
+        "staked": 180440.66,
+        "winRate": 100.0,
+        "picks": [
+          "Pacers ML (W)"
+        ]
+      },
+      "Raptors": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 30519.4,
+        "winRate": 0.0,
+        "picks": [
+          "Raptors ML (L)"
+        ]
+      },
+      "Warriors": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.31,
+        "dollarPnl": 3.1,
+        "staked": 246970.05,
+        "winRate": 100.0,
+        "picks": [
+          "Warriors ML (W)"
+        ]
+      },
+      "Bucks": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 23000.86,
+        "winRate": 0.0,
+        "picks": [
+          "Bucks (+10.5) (L)"
+        ]
+      },
+      "Hawks": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.49,
+        "dollarPnl": 4.9,
+        "staked": 97052.03,
+        "winRate": 100.0,
+        "picks": [
+          "Hawks ML (W)"
+        ]
+      }
+    },
     "NFL": {
       "NFL Totals (Over/Under)": {
         "wins": 2,
@@ -557,181 +880,6 @@
         ]
       }
     },
-    "NBA": {
-      "Kings": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 24911.0,
-        "winRate": 0.0,
-        "picks": [
-          "Kings ML (L)"
-        ]
-      },
-      "NBA Totals (Over/Under)": {
-        "wins": 1,
-        "losses": 2,
-        "pending": 0,
-        "units": -1.09,
-        "dollarPnl": -10.9,
-        "staked": 73814.71,
-        "winRate": 33.3,
-        "picks": [
-          "Over 225.5 (L)",
-          "Under 234.5 (L)",
-          "Under 222.5 (W)"
-        ]
-      },
-      "Grizzlies": {
-        "wins": 1,
-        "losses": 2,
-        "pending": 0,
-        "units": -3.17,
-        "dollarPnl": -31.7,
-        "staked": 841168.66,
-        "winRate": 33.3,
-        "picks": [
-          "Grizzlies ML (L)",
-          "Grizzlies ML (L)",
-          "Grizzlies ML (W)"
-        ]
-      },
-      "Magic": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.04,
-        "dollarPnl": 0.4,
-        "staked": 178098.63,
-        "winRate": 50.0,
-        "picks": [
-          "Magic ML (W)",
-          "Magic (+1.5) (L)"
-        ]
-      },
-      "Trail Blazers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.93,
-        "dollarPnl": 9.3,
-        "staked": 65827.53,
-        "winRate": 100.0,
-        "picks": [
-          "Trail Blazers (-9.5) (W)"
-        ]
-      },
-      "76ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.02,
-        "dollarPnl": 10.2,
-        "staked": 75682.1,
-        "winRate": 100.0,
-        "picks": [
-          "76ers ML (W)"
-        ]
-      },
-      "Jazz": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 203847.46,
-        "winRate": 0.0,
-        "picks": [
-          "Jazz ML (L)"
-        ]
-      },
-      "Spurs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 119187.22,
-        "winRate": 0.0,
-        "picks": [
-          "Spurs (-9.5) (L)"
-        ]
-      },
-      "Heat": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.07,
-        "dollarPnl": 10.7,
-        "staked": 617475.02,
-        "winRate": 100.0,
-        "picks": [
-          "Heat ML (W)"
-        ]
-      },
-      "Pacers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.62,
-        "dollarPnl": 6.2,
-        "staked": 180440.66,
-        "winRate": 100.0,
-        "picks": [
-          "Pacers ML (W)"
-        ]
-      },
-      "Raptors": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 30519.4,
-        "winRate": 0.0,
-        "picks": [
-          "Raptors ML (L)"
-        ]
-      },
-      "Warriors": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.31,
-        "dollarPnl": 3.1,
-        "staked": 246970.05,
-        "winRate": 100.0,
-        "picks": [
-          "Warriors ML (W)"
-        ]
-      },
-      "Bucks": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 23000.86,
-        "winRate": 0.0,
-        "picks": [
-          "Bucks (+10.5) (L)"
-        ]
-      },
-      "Hawks": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.49,
-        "dollarPnl": 4.9,
-        "staked": 97052.03,
-        "winRate": 100.0,
-        "picks": [
-          "Hawks ML (W)"
-        ]
-      }
-    },
     "CFB": {
       "Utah State": {
         "wins": 1,
@@ -918,9 +1066,9 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [
@@ -943,16 +1091,16 @@
       ],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "LAR 7, KC 6",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -966,11 +1114,80 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Playable to -166 (60\u00a2)",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "+1.6\u00a2 CLV (56\u00a2 \u2192 57\u00a2)",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
+    {
+      "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-mia-2026-12-03",
+      "eventTitle": "Wizards vs. Heat",
+      "family": "LIVE_TEAM",
+      "side": "Wizards",
+      "pickLabel": "Wizards ML",
+      "primaryTitle": "Wizards vs. Heat",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "THEHIGHLIFE"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 17572.49579,
+          "avgPrice": 0.5884833826954071,
+          "pickLabel": "Wizards ML"
+        },
+        {
+          "name": "THEHIGHLIFE",
+          "netCost": 10684.624408000001,
+          "avgPrice": 0.5225293534379413,
+          "pickLabel": "Wizards ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "MIA 89, WSH 90",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Playable to -170 (61\u00a2)",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
       "ticketGuidance": ""
     }
   ],
@@ -1189,6 +1406,75 @@
   ],
   "picks": [
     {
+      "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-mia-2026-12-03",
+      "eventTitle": "Wizards vs. Heat",
+      "family": "LIVE_TEAM",
+      "side": "Wizards",
+      "pickLabel": "Wizards ML",
+      "primaryTitle": "Wizards vs. Heat",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "THEHIGHLIFE"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 17572.49579,
+          "avgPrice": 0.5884833826954071,
+          "pickLabel": "Wizards ML"
+        },
+        {
+          "name": "THEHIGHLIFE",
+          "netCost": 10684.624408000001,
+          "avgPrice": 0.5225293534379413,
+          "pickLabel": "Wizards ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "MIA 89, WSH 90",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Playable to -170 (61\u00a2)",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
+    {
       "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
       "sport": "NFL",
       "eventSlug": "nfl-kc-la-2026-12-04",
@@ -1202,9 +1488,9 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [
@@ -1227,16 +1513,16 @@
       ],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "LAR 7, KC 6",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -1250,11 +1536,11 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Playable to -166 (60\u00a2)",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "+1.6\u00a2 CLV (56\u00a2 \u2192 57\u00a2)",
+      "clvBadge": "",
       "ticketGuidance": ""
     },
     {
