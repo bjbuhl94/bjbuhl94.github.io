@@ -101,6 +101,30 @@
       "dollarPnl": 0.0
     }
   },
+  "liveOverall": {
+    "wins": 0,
+    "losses": 0,
+    "pending": 0,
+    "total": 0,
+    "winRatePct": 0.0,
+    "units": 0.0,
+    "unitSizeDollars": 10.0,
+    "dollarPnl": 0.0
+  },
+  "liveBySport": {},
+  "activeLivePicks": [],
+  "livePicks": [],
+  "liveResearchBenchmark": {
+    "sampleGames": 847,
+    "sampleFills": 53976,
+    "wins": 128,
+    "losses": 45,
+    "winRatePct": 74.0,
+    "roiPct": 34.8,
+    "netProfitUsd": 2192949,
+    "minStakeUsd": 10000,
+    "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
+  },
   "teams": {
     "NHL": {
       "Senators": {
@@ -861,6 +885,7 @@
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
       "lineMoved": false,
@@ -1073,6 +1098,7 @@
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
       "lineMoved": false,
@@ -1289,6 +1315,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.515,
       "playableUpTo": "Playable to -114 (52\u00a2)",
       "lineMoved": false
@@ -1392,6 +1419,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.54,
       "playableUpTo": "Playable to Over 225.5 (-127 / 54\u00a2)",
       "lineMoved": false
@@ -1478,6 +1506,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.64,
       "playableUpTo": "Playable to -3.5 (-196 / 64\u00a2)",
       "lineMoved": false
@@ -1556,6 +1585,7 @@
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -30.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.4194,
       "playableUpTo": "Playable to +130 (42\u00a2)",
       "lineMoved": false
@@ -1804,6 +1834,7 @@
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.4,
+      "isLivePlay": false,
       "maxBuyProb": 0.6538,
       "playableUpTo": "Playable to -221 (66\u00a2)",
       "lineMoved": false
@@ -1907,6 +1938,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.3,
+      "isLivePlay": false,
       "maxBuyProb": 0.6242,
       "playableUpTo": "Playable to -9.5 (-183 / 62\u00a2)",
       "lineMoved": false
@@ -1971,6 +2003,7 @@
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5795,
       "playableUpTo": "Playable to -150 (58\u00a2)",
       "lineMoved": false
@@ -2211,6 +2244,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.2,
+      "isLivePlay": false,
       "maxBuyProb": 0.5172,
       "playableUpTo": "Playable to -115 (52\u00a2)",
       "lineMoved": false
@@ -2284,6 +2318,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 7.2,
+      "isLivePlay": false,
       "maxBuyProb": 0.5955,
       "playableUpTo": "Playable to -161 (60\u00a2)",
       "lineMoved": false
@@ -2343,6 +2378,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.6384,
       "playableUpTo": "Playable to +1.5 (-195 / 64\u00a2)",
       "lineMoved": false
@@ -2502,6 +2538,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.5473,
       "playableUpTo": "Playable to Under 54.5 (-131 / 55\u00a2)",
       "lineMoved": false
@@ -2554,6 +2591,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.4989,
       "playableUpTo": "Playable to -107 (50\u00a2)",
       "lineMoved": false
@@ -2620,6 +2658,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.5844,
       "playableUpTo": "Playable to -3.5 (-202 / 65\u00a2)",
       "lineMoved": false
@@ -2720,6 +2759,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.4644,
       "playableUpTo": "Playable to +108 (46\u00a2)",
       "lineMoved": false
@@ -3406,6 +3446,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5254,
       "playableUpTo": "Playable to Under 234.5 (-119 / 53\u00a2)",
       "lineMoved": false
@@ -3454,6 +3495,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.68,
       "playableUpTo": "Playable to -9.5 (-238 / 68\u00a2)",
       "lineMoved": false
@@ -3523,6 +3565,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.7,
+      "isLivePlay": false,
       "maxBuyProb": 0.5062,
       "playableUpTo": "Playable to -110 (51\u00a2)",
       "lineMoved": false
@@ -3578,6 +3621,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.7,
+      "isLivePlay": false,
       "maxBuyProb": 0.6157,
       "playableUpTo": "Playable to -3.5 (-176 / 62\u00a2)",
       "lineMoved": false
@@ -3647,6 +3691,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.6363,
       "playableUpTo": "Playable to -193 (64\u00a2)",
       "lineMoved": false
@@ -3716,6 +3761,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 5.3,
+      "isLivePlay": false,
       "maxBuyProb": 0.6708,
       "playableUpTo": "Playable to -227 (67\u00a2)",
       "lineMoved": false
@@ -3764,6 +3810,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.4458,
       "playableUpTo": "Playable to +117 (45\u00a2)",
       "lineMoved": false
@@ -3819,6 +3866,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.2,
+      "isLivePlay": false,
       "maxBuyProb": 0.6344,
       "playableUpTo": "Playable to -191 (63\u00a2)",
       "lineMoved": false
@@ -3874,6 +3922,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.4381,
       "playableUpTo": "Playable to +121 (44\u00a2)",
       "lineMoved": false
@@ -3929,6 +3978,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5249,
       "playableUpTo": "Playable to -4.5 (-119 / 52\u00a2)",
       "lineMoved": false
@@ -3998,6 +4048,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 8.3,
+      "isLivePlay": false,
       "maxBuyProb": 0.5658,
       "playableUpTo": "Playable to -141 (57\u00a2)",
       "lineMoved": false
@@ -4067,6 +4118,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.4,
+      "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false
@@ -4115,6 +4167,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.5595,
       "playableUpTo": "Playable to Under 222.5 (-138 / 56\u00a2)",
       "lineMoved": false
@@ -4163,6 +4216,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to +14.5 (-250 / 71\u00a2)",
       "lineMoved": false
@@ -4211,6 +4265,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5345,
       "playableUpTo": "Playable to Under 44.5 (-124 / 53\u00a2)",
       "lineMoved": false
@@ -4259,6 +4314,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 7.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.6031,
       "playableUpTo": "Playable to +3.5 (-166 / 60\u00a2)",
       "lineMoved": false
@@ -4321,6 +4377,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false
@@ -4369,6 +4426,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.5449,
       "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
       "lineMoved": false
@@ -4424,6 +4482,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 4.9,
+      "isLivePlay": false,
       "maxBuyProb": 0.6874,
       "playableUpTo": "Playable to -247 (69\u00a2)",
       "lineMoved": false
@@ -4472,6 +4531,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 12.7,
+      "isLivePlay": false,
       "maxBuyProb": 0.465,
       "playableUpTo": "Playable to +2.5 (+108 / 46\u00a2)",
       "lineMoved": false
@@ -4520,6 +4580,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.485,
       "playableUpTo": "Playable to -101 (48\u00a2)",
       "lineMoved": false
@@ -4555,6 +4616,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to -141 (57\u00a2)",
       "lineMoved": false
@@ -4603,6 +4665,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "isLivePlay": false,
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to Over 46.5 (-141 / 57\u00a2)",
       "lineMoved": false
@@ -4637,6 +4700,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.6,
+      "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false
@@ -4672,6 +4736,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.615,
       "playableUpTo": "Playable to -175 (62\u00a2)",
       "lineMoved": false
@@ -4707,6 +4772,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.555,
       "playableUpTo": "Playable to +2.5 (-135 / 56\u00a2)",
       "lineMoved": false
@@ -4744,6 +4810,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.525,
       "playableUpTo": "Playable to +2.5 (-119 / 52\u00a2)",
       "lineMoved": false
@@ -4783,6 +4850,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "isLivePlay": false,
       "maxBuyProb": 0.625,
       "playableUpTo": "Playable to +5.5 (-183 / 62\u00a2)",
       "lineMoved": false
@@ -4818,6 +4886,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 2.6,
+      "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false
@@ -4853,6 +4922,7 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.5,
+      "isLivePlay": false,
       "maxBuyProb": 0.535,
       "playableUpTo": "Playable to -124 (54\u00a2)",
       "lineMoved": false
