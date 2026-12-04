@@ -5,6 +5,24 @@
   "executionMode": "LIVE",
   "strategyBreakdown": [
     {
+      "id": "STALE_LINE_SCALP",
+      "label": "\ud83c\udfaf Stale-Line Scalper (#1 \u00b7 $150 Res)",
+      "openCount": 0,
+      "lockedDollars": 0.0,
+      "settledCount": 0,
+      "wins": 0,
+      "losses": 0,
+      "winRatePct": null,
+      "realizedPnl": 0.0,
+      "unrealizedPnl": 0.0,
+      "netPnl": 0.0,
+      "roiPct": 0.0,
+      "scaleUpGraduated": false,
+      "scaleTargetTrades": 12,
+      "scaleTargetRoiPct": 10.0,
+      "tradesToScaleUp": 12
+    },
+    {
       "id": "NOAA_METAR_SNIPER",
       "label": "\ud83c\udf21\ufe0f NOAA / METAR Weather Sniper (#5)",
       "openCount": 0,
