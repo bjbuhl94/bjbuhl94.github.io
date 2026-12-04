@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-04T02:28:13.736211+00:00",
+  "updatedAt": "2026-12-04T02:30:47.312482+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 40,
     "losses": 24,
-    "pending": 1,
-    "total": 65,
+    "pending": 2,
+    "total": 66,
     "units": 5.33,
     "unitSizeDollars": 10.0,
     "dollarPnl": 53.3
@@ -31,8 +31,8 @@
     "NFL": {
       "wins": 13,
       "losses": 3,
-      "pending": 0,
-      "total": 16,
+      "pending": 1,
+      "total": 17,
       "units": 6.15,
       "unitSizeDollars": 10.0,
       "dollarPnl": 61.5
@@ -104,16 +104,166 @@
   "liveOverall": {
     "wins": 0,
     "losses": 0,
-    "pending": 0,
-    "total": 0,
+    "pending": 1,
+    "total": 1,
     "winRatePct": 0.0,
     "units": 0.0,
     "unitSizeDollars": 10.0,
     "dollarPnl": 0.0
   },
-  "liveBySport": {},
-  "activeLivePicks": [],
-  "livePicks": [],
+  "liveBySport": {
+    "NFL": {
+      "wins": 0,
+      "losses": 0,
+      "pending": 1,
+      "total": 1,
+      "units": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0
+    }
+  },
+  "activeLivePicks": [
+    {
+      "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
+      "sport": "NFL",
+      "eventSlug": "nfl-kc-la-2026-12-04",
+      "eventTitle": "Chiefs vs. Rams",
+      "family": "LIVE_TEAM",
+      "side": "Rams",
+      "pickLabel": "Rams ML",
+      "primaryTitle": "Chiefs vs. Rams",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 31860.07,
+      "avgEntry": 0.5586,
+      "curPrice": 0.545,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "gameStartUtc": "2026-12-04T01:15:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "primm"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 24732.58518,
+          "avgPrice": 0.5791709175142524,
+          "pickLabel": "Rams ML"
+        },
+        {
+          "name": "primm",
+          "netCost": 7127.48654,
+          "avgPrice": 0.48719396621968225,
+          "pickLabel": "Rams ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "2:00 - 2nd",
+      "liveScore": "LAR 7, KC 6",
+      "isIntermission": false,
+      "minsAfterStart": 74.6,
+      "alertedAt": "2026-12-04T02:29:40.592793+00:00",
+      "fanduelOdds": "-141",
+      "fanduelOddsInt": -141,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-141",
+      "polyOdds": "-120",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6036,
+      "playableUpTo": "Playable to -166 (60\u00a2)",
+      "lineMoved": false,
+      "clvCents": -1.4,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    }
+  ],
+  "livePicks": [
+    {
+      "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
+      "sport": "NFL",
+      "eventSlug": "nfl-kc-la-2026-12-04",
+      "eventTitle": "Chiefs vs. Rams",
+      "family": "LIVE_TEAM",
+      "side": "Rams",
+      "pickLabel": "Rams ML",
+      "primaryTitle": "Chiefs vs. Rams",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 31860.07,
+      "avgEntry": 0.5586,
+      "curPrice": 0.545,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "gameStartUtc": "2026-12-04T01:15:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "primm"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 24732.58518,
+          "avgPrice": 0.5791709175142524,
+          "pickLabel": "Rams ML"
+        },
+        {
+          "name": "primm",
+          "netCost": 7127.48654,
+          "avgPrice": 0.48719396621968225,
+          "pickLabel": "Rams ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "2:00 - 2nd",
+      "liveScore": "LAR 7, KC 6",
+      "isIntermission": false,
+      "minsAfterStart": 74.6,
+      "alertedAt": "2026-12-04T02:29:40.592793+00:00",
+      "fanduelOdds": "-141",
+      "fanduelOddsInt": -141,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-141",
+      "polyOdds": "-120",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6036,
+      "playableUpTo": "Playable to -166 (60\u00a2)",
+      "lineMoved": false,
+      "clvCents": -1.4,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    }
+  ],
   "liveResearchBenchmark": {
     "sampleGames": 847,
     "sampleFills": 53976,
@@ -126,6 +276,157 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
+    "NFL": {
+      "NFL Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 1,
+        "units": 0.82,
+        "dollarPnl": 8.2,
+        "staked": 172463.13,
+        "winRate": 66.7,
+        "picks": [
+          "Rams ML (OPEN)",
+          "Under 54.5 (W)",
+          "Under 44.5 (L)",
+          "Over 46.5 (W)"
+        ]
+      },
+      "Browns": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.29,
+        "dollarPnl": -2.9,
+        "staked": 632418.56,
+        "winRate": 50.0,
+        "picks": [
+          "Browns (-3.5) (L)",
+          "Browns (+3.5) (W)"
+        ]
+      },
+      "Rams": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.72,
+        "dollarPnl": 7.2,
+        "staked": 209099.35,
+        "winRate": 100.0,
+        "picks": [
+          "Rams ML (W)"
+        ]
+      },
+      "49ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 125505.59,
+        "winRate": 100.0,
+        "picks": [
+          "49ers (-3.5) (W)"
+        ]
+      },
+      "Ravens": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 39883.07,
+        "winRate": 0.0,
+        "picks": [
+          "Ravens ML (L)"
+        ]
+      },
+      "Bengals": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.67,
+        "dollarPnl": 6.7,
+        "staked": 144397.17,
+        "winRate": 100.0,
+        "picks": [
+          "Bengals (-3.5) (W)"
+        ]
+      },
+      "Colts": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.61,
+        "dollarPnl": 6.1,
+        "staked": 186429.06,
+        "winRate": 100.0,
+        "picks": [
+          "Colts ML (W)"
+        ]
+      },
+      "Chiefs": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.53,
+        "dollarPnl": 5.3,
+        "staked": 272998.72,
+        "winRate": 100.0,
+        "picks": [
+          "Chiefs ML (W)"
+        ]
+      },
+      "Bears": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.61,
+        "dollarPnl": 16.1,
+        "staked": 283929.15,
+        "winRate": 100.0,
+        "picks": [
+          "Bears ML (W)",
+          "Bears (+2.5) (W)"
+        ]
+      },
+      "Commanders": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.36,
+        "dollarPnl": 3.6,
+        "staked": 257214.63,
+        "winRate": 100.0,
+        "picks": [
+          "Commanders ML (W)"
+        ]
+      },
+      "Patriots": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.26,
+        "dollarPnl": 2.6,
+        "staked": 84420.66,
+        "winRate": 100.0,
+        "picks": [
+          "Patriots ML (W)"
+        ]
+      },
+      "Broncos": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
+        "staked": 12717.07,
+        "winRate": 100.0,
+        "picks": [
+          "Broncos ML (W)"
+        ]
+      }
+    },
     "NHL": {
       "Senators": {
         "wins": 1,
@@ -431,156 +732,6 @@
         ]
       }
     },
-    "NFL": {
-      "Browns": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.29,
-        "dollarPnl": -2.9,
-        "staked": 632418.56,
-        "winRate": 50.0,
-        "picks": [
-          "Browns (-3.5) (L)",
-          "Browns (+3.5) (W)"
-        ]
-      },
-      "Rams": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.72,
-        "dollarPnl": 7.2,
-        "staked": 209099.35,
-        "winRate": 100.0,
-        "picks": [
-          "Rams ML (W)"
-        ]
-      },
-      "NFL Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.82,
-        "dollarPnl": 8.2,
-        "staked": 140603.06,
-        "winRate": 66.7,
-        "picks": [
-          "Under 54.5 (W)",
-          "Under 44.5 (L)",
-          "Over 46.5 (W)"
-        ]
-      },
-      "49ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 125505.59,
-        "winRate": 100.0,
-        "picks": [
-          "49ers (-3.5) (W)"
-        ]
-      },
-      "Ravens": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 39883.07,
-        "winRate": 0.0,
-        "picks": [
-          "Ravens ML (L)"
-        ]
-      },
-      "Bengals": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.67,
-        "dollarPnl": 6.7,
-        "staked": 144397.17,
-        "winRate": 100.0,
-        "picks": [
-          "Bengals (-3.5) (W)"
-        ]
-      },
-      "Colts": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.61,
-        "dollarPnl": 6.1,
-        "staked": 186429.06,
-        "winRate": 100.0,
-        "picks": [
-          "Colts ML (W)"
-        ]
-      },
-      "Chiefs": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.53,
-        "dollarPnl": 5.3,
-        "staked": 272998.72,
-        "winRate": 100.0,
-        "picks": [
-          "Chiefs ML (W)"
-        ]
-      },
-      "Bears": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.61,
-        "dollarPnl": 16.1,
-        "staked": 283929.15,
-        "winRate": 100.0,
-        "picks": [
-          "Bears ML (W)",
-          "Bears (+2.5) (W)"
-        ]
-      },
-      "Commanders": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.36,
-        "dollarPnl": 3.6,
-        "staked": 257214.63,
-        "winRate": 100.0,
-        "picks": [
-          "Commanders ML (W)"
-        ]
-      },
-      "Patriots": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.26,
-        "dollarPnl": 2.6,
-        "staked": 84420.66,
-        "winRate": 100.0,
-        "picks": [
-          "Patriots ML (W)"
-        ]
-      },
-      "Broncos": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.95,
-        "dollarPnl": 9.5,
-        "staked": 12717.07,
-        "winRate": 100.0,
-        "picks": [
-          "Broncos ML (W)"
-        ]
-      }
-    },
     "CFB": {
       "Utah State": {
         "wins": 1,
@@ -753,6 +904,75 @@
     }
   },
   "activePicks": [
+    {
+      "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
+      "sport": "NFL",
+      "eventSlug": "nfl-kc-la-2026-12-04",
+      "eventTitle": "Chiefs vs. Rams",
+      "family": "LIVE_TEAM",
+      "side": "Rams",
+      "pickLabel": "Rams ML",
+      "primaryTitle": "Chiefs vs. Rams",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 31860.07,
+      "avgEntry": 0.5586,
+      "curPrice": 0.545,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "gameStartUtc": "2026-12-04T01:15:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "primm"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 24732.58518,
+          "avgPrice": 0.5791709175142524,
+          "pickLabel": "Rams ML"
+        },
+        {
+          "name": "primm",
+          "netCost": 7127.48654,
+          "avgPrice": 0.48719396621968225,
+          "pickLabel": "Rams ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "2:00 - 2nd",
+      "liveScore": "LAR 7, KC 6",
+      "isIntermission": false,
+      "minsAfterStart": 74.6,
+      "alertedAt": "2026-12-04T02:29:40.592793+00:00",
+      "fanduelOdds": "-141",
+      "fanduelOddsInt": -141,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-141",
+      "polyOdds": "-120",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6036,
+      "playableUpTo": "Playable to -166 (60\u00a2)",
+      "lineMoved": false,
+      "clvCents": -1.4,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
     {
       "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
       "sport": "NHL",
@@ -1020,6 +1240,75 @@
     }
   ],
   "picks": [
+    {
+      "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
+      "sport": "NFL",
+      "eventSlug": "nfl-kc-la-2026-12-04",
+      "eventTitle": "Chiefs vs. Rams",
+      "family": "LIVE_TEAM",
+      "side": "Rams",
+      "pickLabel": "Rams ML",
+      "primaryTitle": "Chiefs vs. Rams",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 31860.07,
+      "avgEntry": 0.5586,
+      "curPrice": 0.545,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "gameStartUtc": "2026-12-04T01:15:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "primm"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 24732.58518,
+          "avgPrice": 0.5791709175142524,
+          "pickLabel": "Rams ML"
+        },
+        {
+          "name": "primm",
+          "netCost": 7127.48654,
+          "avgPrice": 0.48719396621968225,
+          "pickLabel": "Rams ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "2:00 - 2nd",
+      "liveScore": "LAR 7, KC 6",
+      "isIntermission": false,
+      "minsAfterStart": 74.6,
+      "alertedAt": "2026-12-04T02:29:40.592793+00:00",
+      "fanduelOdds": "-141",
+      "fanduelOddsInt": -141,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-141",
+      "polyOdds": "-120",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6036,
+      "playableUpTo": "Playable to -166 (60\u00a2)",
+      "lineMoved": false,
+      "clvCents": -1.4,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": ""
+    },
     {
       "signalKey": "nfl-kc-la-2026-12-04::TEAM::Rams",
       "sport": "NFL",
