@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -113 (beats DraftKings -115)",
     "rationale": "Best available price at FanDuel (-113 vs DraftKings -115). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Anton Forsberg (Exp) (0.907 reg SV%) vs Karel Vejmelka (Exp) (0.876 reg SV%). Skater availability: Mikhail Sergachev Out. Offered odds imply 53.1% vs 62.9% conservative downside estimate (+9.9% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-04T22:44:50.240143+00:00",
+    "updatedAt": "2026-12-04T23:45:15.142802+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -149"
   },
@@ -45,7 +45,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +130 (beats FanDuel +126)",
     "rationale": "Best available price at DraftKings (+130 vs FanDuel +126). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Devin Cooley (0.911 reg SV%) vs Logan Thompson (Exp) (0.886 reg SV%). Skater availability: Jakob Chychrun Out. Offered odds imply 43.5% vs 52.5% conservative downside estimate (+9.1% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-04T22:44:50.240143+00:00",
+    "updatedAt": "2026-12-04T23:45:15.142802+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -100"
   }
