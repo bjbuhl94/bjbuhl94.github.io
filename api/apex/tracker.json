@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:54:45.733222+00:00",
+  "updatedAt": "2026-12-04T18:55:19.871841+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -80,21 +80,21 @@
   "combinedAccount": {
     "startingBankroll": 1000.0,
     "settledEquity": 846.14,
-    "mtmEquity": 817.54,
+    "mtmEquity": 817.25,
     "realizedPnl": -153.86,
-    "unrealizedPnl": -28.6,
-    "netPnl": -182.46,
+    "unrealizedPnl": -28.89,
+    "netPnl": -182.75,
     "settledReturnPct": -15.39,
-    "mtmReturnPct": -18.25,
-    "lockedCapital": 503.61,
-    "freeCash": 342.53,
-    "openCount": 20,
+    "mtmReturnPct": -18.27,
+    "lockedCapital": 533.25,
+    "freeCash": 312.89,
+    "openCount": 21,
     "settledCount": 12,
     "wins": 2,
     "losses": 7,
     "winRatePct": 22.2,
-    "openToWinProfit": 475.39,
-    "openMaxPayout": 979.0
+    "openToWinProfit": 502.75,
+    "openMaxPayout": 1036.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -1811,25 +1811,25 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 354.26,
-    "mtmEquity": 353.23,
+    "mtmEquity": 352.94,
     "realizedPnl": -145.74,
-    "unrealizedPnl": -1.03,
-    "netPnl": -146.77,
+    "unrealizedPnl": -1.32,
+    "netPnl": -147.06,
     "settledReturnPct": -29.15,
-    "mtmReturnPct": -29.35,
-    "lockedCapital": 249.72,
-    "freeCash": 104.54,
-    "utilizationPct": 70.5,
+    "mtmReturnPct": -29.41,
+    "lockedCapital": 279.36,
+    "freeCash": 74.9,
+    "utilizationPct": 78.9,
     "reserve3uDollars": 0.0,
-    "deployable1uCash": 104.54,
-    "openCount": 5,
+    "deployable1uCash": 74.9,
+    "openCount": 6,
     "settledCount": 9,
     "wins": 2,
     "losses": 6,
     "winRatePct": 25.0,
     "roiOnRiskedPct": -34.8,
-    "openToWinProfit": 234.28,
-    "openMaxPayout": 484.0,
+    "openToWinProfit": 261.64,
+    "openMaxPayout": 541.0,
     "sizing": {
       "currentTierLabel": "Drawdown Shield (<$400)",
       "unitTiers": {
@@ -1840,8 +1840,8 @@
       "bandFloorEquity": 0.0,
       "sizeUpTargetEquity": 400.0,
       "dollarsToSizeUp": 45.74,
-      "mtmDollarsToSizeUp": 46.77,
-      "ifAllOpenWinEquity": 588.54,
+      "mtmDollarsToSizeUp": 47.06,
+      "ifAllOpenWinEquity": 615.9,
       "dollarsToSizeUpIfAllOpenWin": 0.0,
       "nextUpLabel": "Base $500 Tier ($400\u2013$749)",
       "nextUpTiers": {
@@ -1852,10 +1852,10 @@
       "canSizeDown": false,
       "sizeDownTriggerEquity": null,
       "dollarsAboveSizeDown": 354.26,
-      "mtmDollarsAboveSizeDown": 353.23,
+      "mtmDollarsAboveSizeDown": 352.94,
       "sizeDownTiers": null,
       "bandProgressPct": 88.6,
-      "mtmBandProgressPct": 88.3,
+      "mtmBandProgressPct": 88.2,
       "ladder": [
         {
           "id": "sp_dd",
@@ -2118,6 +2118,49 @@
         "daysLeft": null,
         "endDate": "2026-12-06T21:05:00.000Z",
         "createdAt": "2026-12-03T12:28:33.562796+00:00",
+        "settledAt": ""
+      },
+      {
+        "signalKey": "nfl-model::Detroit Lions at Atlanta Falcons::Detroit Lions -6.5",
+        "engine": "AutoSports",
+        "marketSlug": "asc-nfl-det-atl-2026-12-06-neg-6pt5",
+        "orderId": "E4CZT4KG95P6",
+        "title": "DET Lions vs. ATL Falcons",
+        "category": "NFL",
+        "outcome": "Detroit Lions -6.5",
+        "intent": "ORDER_INTENT_BUY_LONG",
+        "mode": "LIVE",
+        "units": 2,
+        "contracts": 57,
+        "entryPrice": 0.52,
+        "currentPrice": 0.515,
+        "priceDeltaCents": -0.5,
+        "costDollars": 29.64,
+        "currentValueDollars": 29.36,
+        "unrealizedPnlDollars": -0.29,
+        "unrealizedRoiPct": -1.0,
+        "maxPayoutDollars": 57.0,
+        "toWinProfitDollars": 27.36,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "NFL Pick Model",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-06T18:00:00.000Z",
+        "createdAt": "2026-12-04T18:55:15.045041+00:00",
         "settledAt": ""
       }
     ],
@@ -2581,9 +2624,9 @@
       {
         "units": 2,
         "label": "2u Tier",
-        "openCount": 5,
-        "lockedDollars": 249.72,
-        "unrealizedPnl": -1.03,
+        "openCount": 6,
+        "lockedDollars": 279.36,
+        "unrealizedPnl": -1.32,
         "settledCount": 5,
         "wins": 2,
         "losses": 3,
@@ -2604,9 +2647,9 @@
     "byCategory": [
       {
         "category": "NFL",
-        "openCount": 5,
-        "lockedDollars": 249.72,
-        "unrealizedPnl": -1.03,
+        "openCount": 6,
+        "lockedDollars": 279.36,
+        "unrealizedPnl": -1.32,
         "settledCount": 6,
         "wins": 2,
         "losses": 3,
@@ -2633,6 +2676,6 @@
         "realizedPnl": -24.84
       }
     ],
-    "updatedAt": "2026-12-04T18:53:48.918536+00:00"
+    "updatedAt": "2026-12-04T18:55:15.517352+00:00"
   }
 }
