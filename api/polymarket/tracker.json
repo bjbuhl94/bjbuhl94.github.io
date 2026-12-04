@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-04T00:25:32.488897+00:00",
+  "updatedAt": "2026-12-04T00:39:50.850972+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -773,7 +773,13 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
       "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
-      "lineMoved": true
+      "lineMoved": true,
+      "clvCents": 7.5,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\u26a1 +7.5\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +7.5\u00a2 CLV (34\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+7.5\u00a2 CLV): Market steamed heavily in our favor (34\u00a2 \u2192 42\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price."
     }
   ],
   "activeExitWarnings": [
@@ -849,7 +855,7 @@
       "won": null,
       "unitsPnl": 0.0,
       "closingProb": 0.5017,
-      "clvCents": 2.21,
+      "clvCents": 2.2,
       "countsTowardRecord": false,
       "polyUnitsPnl": 0.0,
       "recommendedDollars": 30.0,
@@ -857,7 +863,12 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "clvFavor": true,
+      "ticketAction": "EXIT_NOW",
+      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 +2.2\u00a2 Profit/Free Exit Window",
+      "clvBadge": "\ud83d\udca1 +2.2\u00a2 Above Entry (48\u00a2 \u2192 50\u00a2) \u2014 Exit Into Strength",
+      "ticketGuidance": "Why Exit Even With +2.2\u00a2 CLV? Opposing sharp flow invalidated our edge (now a coin flip) \u2014 use your favorable price (48\u00a2 \u2192 50\u00a2) to sell for a small profit on Polymarket or hedge opposite side near scratch (0u). Do NOT hold into kickoff."
     }
   ],
   "exitedPreGameCount": 10,
@@ -1056,7 +1067,7 @@
       "won": null,
       "unitsPnl": 0.0,
       "closingProb": 0.5017,
-      "clvCents": 2.21,
+      "clvCents": 2.2,
       "countsTowardRecord": false,
       "polyUnitsPnl": 0.0,
       "recommendedDollars": 30.0,
@@ -1064,7 +1075,12 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "clvFavor": true,
+      "ticketAction": "EXIT_NOW",
+      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 +2.2\u00a2 Profit/Free Exit Window",
+      "clvBadge": "\ud83d\udca1 +2.2\u00a2 Above Entry (48\u00a2 \u2192 50\u00a2) \u2014 Exit Into Strength",
+      "ticketGuidance": "Why Exit Even With +2.2\u00a2 CLV? Opposing sharp flow invalidated our edge (now a coin flip) \u2014 use your favorable price (48\u00a2 \u2192 50\u00a2) to sell for a small profit on Polymarket or hedge opposite side near scratch (0u). Do NOT hold into kickoff."
     },
     {
       "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
@@ -1110,7 +1126,13 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
       "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
-      "lineMoved": true
+      "lineMoved": true,
+      "clvCents": 7.5,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\u26a1 +7.5\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +7.5\u00a2 CLV (34\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+7.5\u00a2 CLV): Market steamed heavily in our favor (34\u00a2 \u2192 42\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price."
     },
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",

@@ -17,7 +17,16 @@
     "line": "Under +42.5",
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "playableUpTo": "Playable to Under 42.5 (-125)"
+    "alertedSelection": "Under +45.5",
+    "alertedOdds": -110,
+    "clvSteamProtected": false,
+    "playableUpTo": "Playable to Under 42.5 (-125)",
+    "clvPoints": 3.0,
+    "clvFavor": true,
+    "ticketAction": "STRONG_KEEP_CLV",
+    "ticketVerdictLabel": "\u26a1 +3 pts CLV In Favor \u00b7 STRONG KEEP & STILL PLAYABLE",
+    "clvBadge": "\u26a1 +3 pts CLV (Alerted Under +45.5 \u2192 Now Under +42.5)",
+    "ticketGuidance": "Prime +CLV Spot (+3 pts CLV in your favor): Alerted at Under +45.5 (-110) and steamed to Under +42.5 (-105). Early tickets hold huge closing line value (Strong Keep), and Under +42.5 still clears our model edge gate for new entries."
   },
   {
     "id": "nfl-hybrid-2026.7-b64f2b82fdd04df5ad125d2d02dc5eff-spreads-Cincinnati Bengals--7",
@@ -37,7 +46,16 @@
     "line": "Cincinnati Bengals -7",
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "playableUpTo": "Playable to -7 (-122)"
+    "alertedSelection": "Cincinnati Bengals -7",
+    "alertedOdds": -112,
+    "clvSteamProtected": false,
+    "playableUpTo": "Playable to -7 (-122)",
+    "clvPoints": 0.0,
+    "clvFavor": false,
+    "ticketAction": "ACTIONABLE_NOW",
+    "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+    "clvBadge": "",
+    "ticketGuidance": ""
   },
   {
     "id": "nfl-hybrid-2026.7-f9d2729d90e8eef0269a099b725a6f86-spreads-Denver Broncos--16.5",
@@ -57,7 +75,16 @@
     "line": "Denver Broncos -16.5",
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "playableUpTo": "Playable to -16.5 (-118)"
+    "alertedSelection": "Denver Broncos -16.5",
+    "alertedOdds": -110,
+    "clvSteamProtected": false,
+    "playableUpTo": "Playable to -16.5 (-118)",
+    "clvPoints": 0.0,
+    "clvFavor": false,
+    "ticketAction": "ACTIONABLE_NOW",
+    "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+    "clvBadge": "",
+    "ticketGuidance": ""
   },
   {
     "id": "nfl-hybrid-2026.7-94e3be83734af2c592bf07d3dfff64a8-totals-Under-42.5",
@@ -77,7 +104,16 @@
     "line": "Under +42.5",
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "playableUpTo": "Playable to Under 42.5 (-116)"
+    "alertedSelection": "Under +43.5",
+    "alertedOdds": -112,
+    "clvSteamProtected": false,
+    "playableUpTo": "Playable to Under 42.5 (-116)",
+    "clvPoints": 1.0,
+    "clvFavor": true,
+    "ticketAction": "STRONG_KEEP_CLV",
+    "ticketVerdictLabel": "\u26a1 +1 pt CLV In Favor \u00b7 STRONG KEEP & STILL PLAYABLE",
+    "clvBadge": "\u26a1 +1 pt CLV (Alerted Under +43.5 \u2192 Now Under +42.5)",
+    "ticketGuidance": "Prime +CLV Spot (+1 pt CLV in your favor): Alerted at Under +43.5 (-112) and steamed to Under +42.5 (-102). Early tickets hold huge closing line value (Strong Keep), and Under +42.5 still clears our model edge gate for new entries."
   },
   {
     "id": "nfl-hybrid-2026.7-d7d00ef121b58f99af76403bea24eef5-spreads-Tampa Bay Buccaneers--6.5",
@@ -85,6 +121,11 @@
     "title": "Tampa Bay Buccaneers -6.5",
     "selection": "Tampa Bay Buccaneers -6.5",
     "line": "Tampa Bay Buccaneers -6.5",
+    "alertedSelection": "Tampa Bay Buccaneers -6.5",
+    "alertedOdds": -120,
+    "liveMarketSelection": "Tampa Bay Buccaneers -6",
+    "liveMarketOdds": -110,
+    "clvSteamProtected": false,
     "game": "Los Angeles Chargers at Tampa Bay Buccaneers",
     "kickoff": "2026-12-06T18:00:00.000Z",
     "confidence": 57.0,
@@ -97,7 +138,13 @@
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-04T00:25:20.364Z",
     "status": "moved",
-    "playableUpTo": "Playable to -6.5 (-122)"
+    "playableUpTo": "Playable to -6.5 (-122)",
+    "clvPoints": -0.5,
+    "clvFavor": false,
+    "ticketAction": "KEEP_LOCKED_PASS_NEW",
+    "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
+    "clvBadge": "Locked Tampa Bay Buccaneers -6.5 (-120) \u00b7 Live Market Tampa Bay Buccaneers -6",
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Tampa Bay Buccaneers -6) simply drifted slightly below our strict 55% new-entry gate. Hold your Tampa Bay Buccaneers -6.5 (-120) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
   },
   {
     "id": "nfl-hybrid-2026.7-5552109786f0478ee17f4fa40f6d6e5a-spreads-Green Bay Packers--6.5",
@@ -105,6 +152,11 @@
     "title": "Green Bay Packers -6.5",
     "selection": "Green Bay Packers -6.5",
     "line": "Green Bay Packers -6.5",
+    "alertedSelection": "Green Bay Packers -6.5",
+    "alertedOdds": -110,
+    "liveMarketSelection": "Green Bay Packers -5.5",
+    "liveMarketOdds": -110,
+    "clvSteamProtected": false,
     "game": "Green Bay Packers at New Orleans Saints",
     "kickoff": "2026-12-06T18:00:00.000Z",
     "confidence": 55.0,
@@ -117,7 +169,13 @@
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-04T00:25:20.364Z",
     "status": "moved",
-    "playableUpTo": "Playable to -6.5 (-113)"
+    "playableUpTo": "Playable to -6.5 (-113)",
+    "clvPoints": -1.0,
+    "clvFavor": false,
+    "ticketAction": "KEEP_LOCKED_PASS_NEW",
+    "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
+    "clvBadge": "Locked Green Bay Packers -6.5 (-110) \u00b7 Live Market Green Bay Packers -5.5",
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Green Bay Packers -5.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Green Bay Packers -6.5 (-110) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
   },
   {
     "id": "nfl-hybrid-2026.7-69a772eaecf0d7115bc605c91a68d0d6-spreads-Buffalo Bills--9.5",
@@ -125,6 +183,11 @@
     "title": "Buffalo Bills -9.5",
     "selection": "Buffalo Bills -9.5",
     "line": "Buffalo Bills -9.5",
+    "alertedSelection": "Buffalo Bills -9.5",
+    "alertedOdds": -113,
+    "liveMarketSelection": "Buffalo Bills -8.5",
+    "liveMarketOdds": -113,
+    "clvSteamProtected": false,
     "game": "Buffalo Bills at New England Patriots",
     "kickoff": "2026-12-06T21:25:00.000Z",
     "confidence": 55.0,
@@ -137,6 +200,12 @@
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-04T00:25:20.364Z",
     "status": "moved",
-    "playableUpTo": "Playable to -9.5 (-113)"
+    "playableUpTo": "Playable to -9.5 (-113)",
+    "clvPoints": -1.0,
+    "clvFavor": false,
+    "ticketAction": "KEEP_LOCKED_PASS_NEW",
+    "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
+    "clvBadge": "Locked Buffalo Bills -9.5 (-113) \u00b7 Live Market Buffalo Bills -8.5",
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Buffalo Bills -8.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Buffalo Bills -9.5 (-113) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
   }
 ]
