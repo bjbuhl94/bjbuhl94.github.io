@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:06:59.517107+00:00",
+  "updatedAt": "2026-12-04T04:08:50.313511+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -61,20 +61,20 @@
     {
       "id": "LIVE_SPORTS_SNIPER",
       "label": "\u26a1 Live In-Play Sports Snipers",
-      "openCount": 1,
-      "lockedDollars": 29.64,
-      "settledCount": 1,
+      "openCount": 0,
+      "lockedDollars": 0.0,
+      "settledCount": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "winRatePct": 0.0,
-      "realizedPnl": -74.88,
-      "unrealizedPnl": -2.86,
-      "netPnl": -77.74,
+      "realizedPnl": -104.52,
+      "unrealizedPnl": 0.0,
+      "netPnl": -104.52,
       "roiPct": -100.0,
       "scaleUpGraduated": false,
       "scaleTargetTrades": 12,
       "scaleTargetRoiPct": 15.0,
-      "tradesToScaleUp": 11
+      "tradesToScaleUp": 10
     },
     {
       "id": "APEX5_SHARP",
@@ -97,22 +97,22 @@
   ],
   "combinedAccount": {
     "startingBankroll": 1000.0,
-    "settledEquity": 900.25,
-    "mtmEquity": 858.58,
-    "realizedPnl": -99.75,
-    "unrealizedPnl": -41.67,
-    "netPnl": -141.42,
-    "settledReturnPct": -9.98,
-    "mtmReturnPct": -14.14,
-    "lockedCapital": 597.84,
+    "settledEquity": 870.61,
+    "mtmEquity": 831.8,
+    "realizedPnl": -129.39,
+    "unrealizedPnl": -38.81,
+    "netPnl": -168.2,
+    "settledReturnPct": -12.94,
+    "mtmReturnPct": -16.82,
+    "lockedCapital": 568.2,
     "freeCash": 302.41,
-    "openCount": 20,
-    "settledCount": 5,
+    "openCount": 19,
+    "settledCount": 6,
     "wins": 1,
-    "losses": 3,
-    "winRatePct": 25.0,
-    "openToWinProfit": 604.16,
-    "openMaxPayout": 1202.0
+    "losses": 4,
+    "winRatePct": 20.0,
+    "openToWinProfit": 581.8,
+    "openMaxPayout": 1150.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -1535,56 +1535,52 @@
     "startingBankroll": 500.0,
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
-    "settledEquity": 400.25,
-    "mtmEquity": 394.55,
-    "realizedPnl": -99.75,
-    "unrealizedPnl": -5.7,
-    "netPnl": -105.45,
-    "settledReturnPct": -19.95,
-    "mtmReturnPct": -21.09,
-    "lockedCapital": 379.16,
+    "settledEquity": 370.61,
+    "mtmEquity": 367.77,
+    "realizedPnl": -129.39,
+    "unrealizedPnl": -2.84,
+    "netPnl": -132.23,
+    "settledReturnPct": -25.88,
+    "mtmReturnPct": -26.45,
+    "lockedCapital": 349.52,
     "freeCash": 21.09,
-    "utilizationPct": 94.7,
+    "utilizationPct": 94.3,
     "reserve3uDollars": 0.0,
     "deployable1uCash": 21.09,
-    "openCount": 8,
-    "settledCount": 5,
+    "openCount": 7,
+    "settledCount": 6,
     "wins": 1,
-    "losses": 3,
-    "winRatePct": 25.0,
-    "roiOnRiskedPct": -36.3,
-    "openToWinProfit": 360.84,
-    "openMaxPayout": 740.0,
+    "losses": 4,
+    "winRatePct": 20.0,
+    "roiOnRiskedPct": -42.5,
+    "openToWinProfit": 338.48,
+    "openMaxPayout": 688.0,
     "sizing": {
-      "currentTierLabel": "Sports Base Tier ($400\u2013$749)",
+      "currentTierLabel": "Drawdown Shield (<$400)",
       "unitTiers": {
-        "1u": 25.0,
-        "2u": 50.0,
-        "3u": 75.0
-      },
-      "bandFloorEquity": 400.0,
-      "sizeUpTargetEquity": 750.0,
-      "dollarsToSizeUp": 349.75,
-      "mtmDollarsToSizeUp": 355.45,
-      "ifAllOpenWinEquity": 761.09,
-      "dollarsToSizeUpIfAllOpenWin": 0.0,
-      "nextUpLabel": "Sports Tier 2 ($750+)",
-      "nextUpTiers": {
-        "1u": 50.0,
-        "2u": 75.0,
-        "3u": 100.0
-      },
-      "canSizeDown": true,
-      "sizeDownTriggerEquity": 399.99,
-      "dollarsAboveSizeDown": 0.26,
-      "mtmDollarsAboveSizeDown": 0.0,
-      "sizeDownTiers": {
         "1u": 15.0,
         "2u": 30.0,
         "3u": 45.0
       },
-      "bandProgressPct": 0.1,
-      "mtmBandProgressPct": 0.0,
+      "bandFloorEquity": 0.0,
+      "sizeUpTargetEquity": 400.0,
+      "dollarsToSizeUp": 29.39,
+      "mtmDollarsToSizeUp": 32.23,
+      "ifAllOpenWinEquity": 709.09,
+      "dollarsToSizeUpIfAllOpenWin": 0.0,
+      "nextUpLabel": "Base $500 Tier ($400\u2013$749)",
+      "nextUpTiers": {
+        "1u": 25.0,
+        "2u": 50.0,
+        "3u": 75.0
+      },
+      "canSizeDown": false,
+      "sizeDownTriggerEquity": null,
+      "dollarsAboveSizeDown": 370.61,
+      "mtmDollarsAboveSizeDown": 367.77,
+      "sizeDownTiers": null,
+      "bandProgressPct": 92.7,
+      "mtmBandProgressPct": 91.9,
       "ladder": [
         {
           "id": "sp_dd",
@@ -1593,7 +1589,7 @@
           "u1": 15,
           "u2": 30,
           "u3": 45,
-          "isCurrent": false
+          "isCurrent": true
         },
         {
           "id": "sp_500",
@@ -1602,7 +1598,7 @@
           "u1": 25,
           "u2": 50,
           "u3": 75,
-          "isCurrent": true
+          "isCurrent": false
         },
         {
           "id": "sp_750",
@@ -1934,7 +1930,9 @@
         "endDate": "2026-12-06T18:00:00.000Z",
         "createdAt": "2026-12-03T20:56:44.732420+00:00",
         "settledAt": ""
-      },
+      }
+    ],
+    "settledPositions": [
       {
         "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
         "engine": "AutoSports",
@@ -1948,21 +1946,21 @@
         "units": 2,
         "contracts": 52,
         "entryPrice": 0.57,
-        "currentPrice": 0.515,
-        "priceDeltaCents": -5.5,
+        "currentPrice": 0.0,
+        "priceDeltaCents": -57.0,
         "costDollars": 29.64,
-        "currentValueDollars": 26.78,
-        "unrealizedPnlDollars": -2.86,
-        "unrealizedRoiPct": -9.6,
+        "currentValueDollars": 0.0,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
         "maxPayoutDollars": 52.0,
         "toWinProfitDollars": 22.36,
-        "settled": false,
+        "settled": true,
         "exitedPregame": false,
         "exitedEarly": false,
         "exitReason": "",
-        "won": null,
-        "realizedPnlDollars": 0.0,
-        "realizedRoiPct": 0.0,
+        "won": false,
+        "realizedPnlDollars": -29.64,
+        "realizedRoiPct": -100.0,
         "sharps": [
           {
             "name": "CUTJALENHURTS",
@@ -1983,10 +1981,8 @@
         "daysLeft": null,
         "endDate": "2026-12-04T01:15:00Z",
         "createdAt": "2026-12-04T02:29:54.511474+00:00",
-        "settledAt": ""
-      }
-    ],
-    "settledPositions": [
+        "settledAt": "2026-12-04T04:08:43.785991+00:00"
+      },
       {
         "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
         "engine": "AutoSports",
@@ -2267,13 +2263,13 @@
       {
         "units": 2,
         "label": "2u Tier",
-        "openCount": 8,
-        "lockedDollars": 379.16,
-        "unrealizedPnl": -5.7,
-        "settledCount": 2,
+        "openCount": 7,
+        "lockedDollars": 349.52,
+        "unrealizedPnl": -2.84,
+        "settledCount": 3,
         "wins": 1,
-        "losses": 1,
-        "realizedPnl": -0.03
+        "losses": 2,
+        "realizedPnl": -29.67
       },
       {
         "units": 1,
@@ -2290,13 +2286,13 @@
     "byCategory": [
       {
         "category": "NFL",
-        "openCount": 8,
-        "lockedDollars": 379.16,
-        "unrealizedPnl": -5.7,
-        "settledCount": 3,
+        "openCount": 7,
+        "lockedDollars": 349.52,
+        "unrealizedPnl": -2.84,
+        "settledCount": 4,
         "wins": 1,
-        "losses": 1,
-        "realizedPnl": -0.03
+        "losses": 2,
+        "realizedPnl": -29.67
       },
       {
         "category": "NBA",
@@ -2319,6 +2315,6 @@
         "realizedPnl": -24.84
       }
     ],
-    "updatedAt": "2026-12-04T03:28:19.135057+00:00"
+    "updatedAt": "2026-12-04T04:08:44.675915+00:00"
   }
 }
