@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-05T19:02:15.466405+00:00",
+  "updatedAt": "2026-12-05T19:33:14.221904+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -1079,61 +1079,7 @@
     }
   },
   "activePicks": [],
-  "activeExitWarnings": [
-    {
-      "signalKey": "epl-mun-cov-2026-12-05::DOUBLE_CHANCE::Not Manchester United FC",
-      "sport": "SOCCER",
-      "eventSlug": "epl-mun-cov-2026-12-05",
-      "eventTitle": "Manchester United FC vs. Coventry City FC",
-      "family": "DOUBLE_CHANCE",
-      "side": "Not Manchester United FC",
-      "pickLabel": "Double Chance: Coventry City FC or Tie",
-      "primaryTitle": "Will Manchester United FC win on 2026-12-05?",
-      "tier": 0,
-      "tierLabel": "Multi-Sharp Alignment",
-      "recommendedUnits": 1.0,
-      "recommendedDollars": 10.0,
-      "nAligned": 4,
-      "totalStake": 691839.86,
-      "avgEntry": 0.4129,
-      "curPrice": 0.395,
-      "fanduelOdds": "+136",
-      "bestBook": null,
-      "bestBookOdds": null,
-      "polyOdds": "+147",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 1.9,
-      "polyUnitsPnl": 0.0,
-      "convictionPct": 88.0,
-      "startEt": "11:35 AM ET",
-      "alignedNames": [
-        "BreakTheBank",
-        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "RN1",
-        "AnonymousUsername"
-      ],
-      "exitWarned": true,
-      "countsTowardRecord": false,
-      "gameStartUtc": "2026-12-05T16:35:00Z",
-      "gameDateEt": "2026-12-05",
-      "kickoff": "2026-12-05T16:35:00Z",
-      "alertedAt": "2026-12-05T16:07:12.833095+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
-      "maxBuyProb": 0.4579,
-      "playableUpTo": "Playable to +111 (46\u00a2)",
-      "lineMoved": false,
-      "clvCents": -1.8,
-      "clvFavor": false,
-      "ticketAction": "EXIT_NOW",
-      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 Pre-Game Scratch (0u)",
-      "clvBadge": "\u26a0\ufe0f -1.8\u00a2 vs Entry (41\u00a2 \u2192 40\u00a2)",
-      "ticketGuidance": "Thesis Invalidated: Pre-game sharp flow reversed (41\u00a2 \u2192 40\u00a2). Haven't bet yet? Do NOT enter (0u scratch). Already on sportsbook? Cash out if offered \u226590% of stake or hedge opposite side."
-    }
-  ],
+  "activeExitWarnings": [],
   "exitedPreGameCount": 11,
   "exitedPreGameLog": [
     {
@@ -1146,7 +1092,7 @@
       "kickoff": "2026-12-05T16:35:00Z",
       "gameDateEt": "2026-12-05",
       "alertedAt": "2026-12-05T16:07:12.833095+00:00",
-      "status": "PENDING"
+      "status": "SETTLED"
     },
     {
       "signalKey": "nfl-kc-la-2026-12-04::TEAM::Rams",
@@ -1308,20 +1254,14 @@
       "gameDateEt": "2026-12-05",
       "kickoff": "2026-12-05T16:35:00Z",
       "alertedAt": "2026-12-05T16:07:12.833095+00:00",
-      "status": "PENDING",
-      "won": null,
+      "status": "SETTLED",
+      "won": false,
       "unitsPnl": 0.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.4579,
       "playableUpTo": "Playable to +111 (46\u00a2)",
-      "lineMoved": false,
-      "clvCents": -1.8,
-      "clvFavor": false,
-      "ticketAction": "EXIT_NOW",
-      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 Pre-Game Scratch (0u)",
-      "clvBadge": "\u26a0\ufe0f -1.8\u00a2 vs Entry (41\u00a2 \u2192 40\u00a2)",
-      "ticketGuidance": "Thesis Invalidated: Pre-game sharp flow reversed (41\u00a2 \u2192 40\u00a2). Haven't bet yet? Do NOT enter (0u scratch). Already on sportsbook? Cash out if offered \u226590% of stake or hedge opposite side."
+      "lineMoved": false
     },
     {
       "signalKey": "nfl-kc-la-2026-12-04::TEAM::Rams",
