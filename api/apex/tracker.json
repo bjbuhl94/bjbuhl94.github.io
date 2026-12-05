@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:40:05.128937+00:00",
+  "updatedAt": "2026-12-05T04:53:19.834372+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -68,8 +68,8 @@
       "losses": 1,
       "winRatePct": 0.0,
       "realizedPnl": -8.12,
-      "unrealizedPnl": -28.01,
-      "netPnl": -36.13,
+      "unrealizedPnl": -27.08,
+      "netPnl": -35.2,
       "roiPct": -23.2,
       "scaleUpGraduated": false,
       "scaleTargetTrades": 15,
@@ -80,12 +80,12 @@
   "combinedAccount": {
     "startingBankroll": 1000.0,
     "settledEquity": 846.14,
-    "mtmEquity": 829.61,
+    "mtmEquity": 830.54,
     "realizedPnl": -153.86,
-    "unrealizedPnl": -16.53,
-    "netPnl": -170.39,
+    "unrealizedPnl": -15.6,
+    "netPnl": -169.46,
     "settledReturnPct": -15.39,
-    "mtmReturnPct": -17.04,
+    "mtmReturnPct": -16.95,
     "lockedCapital": 533.25,
     "freeCash": 312.89,
     "openCount": 21,
@@ -102,12 +102,12 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 491.88,
-    "mtmEquity": 475.7,
+    "mtmEquity": 476.63,
     "realizedPnl": -8.12,
-    "unrealizedPnl": -16.18,
-    "netPnl": -24.3,
+    "unrealizedPnl": -15.25,
+    "netPnl": -23.37,
     "settledReturnPct": -1.62,
-    "mtmReturnPct": -4.86,
+    "mtmReturnPct": -4.67,
     "lockedCapital": 253.89,
     "freeCash": 237.99,
     "utilizationPct": 51.6,
@@ -133,7 +133,7 @@
       "bandFloorEquity": 400.0,
       "sizeUpTargetEquity": 750.0,
       "dollarsToSizeUp": 258.12,
-      "mtmDollarsToSizeUp": 274.3,
+      "mtmDollarsToSizeUp": 273.37,
       "ifAllOpenWinEquity": 732.99,
       "dollarsToSizeUpIfAllOpenWin": 17.01,
       "nextUpLabel": "Tier 3 \u00b7 Mid-Scale Bridge ($750\u2013$999)",
@@ -146,14 +146,14 @@
       "canSizeDown": true,
       "sizeDownTriggerEquity": 399.99,
       "dollarsAboveSizeDown": 91.89,
-      "mtmDollarsAboveSizeDown": 75.71,
+      "mtmDollarsAboveSizeDown": 76.64,
       "sizeDownTiers": {
         "1u": 8.0,
         "2u": 16.0,
         "3u": 24.0
       },
       "bandProgressPct": 26.3,
-      "mtmBandProgressPct": 21.6,
+      "mtmBandProgressPct": 21.9,
       "ladder": [
         {
           "id": "drawdown_shield",
@@ -332,7 +332,7 @@
           }
         ],
         "totalSharpStake": 31636.0,
-        "daysLeft": 26.84,
+        "daysLeft": 26.8,
         "endDate": "2027-04-15T03:00:00Z",
         "createdAt": "2026-12-02T21:29:20.208442+00:00",
         "settledAt": ""
@@ -375,7 +375,7 @@
           }
         ],
         "totalSharpStake": 34396.0,
-        "daysLeft": 26.84,
+        "daysLeft": 26.8,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-02T00:46:16.643044+00:00",
         "settledAt": ""
@@ -393,12 +393,12 @@
         "units": 2,
         "contracts": 31,
         "entryPrice": 0.79,
-        "currentPrice": 0.81,
-        "priceDeltaCents": 2.0,
+        "currentPrice": 0.84,
+        "priceDeltaCents": 5.0,
         "costDollars": 24.49,
-        "currentValueDollars": 25.11,
-        "unrealizedPnlDollars": 0.62,
-        "unrealizedRoiPct": 2.5,
+        "currentValueDollars": 26.04,
+        "unrealizedPnlDollars": 1.55,
+        "unrealizedRoiPct": 6.3,
         "maxPayoutDollars": 31.0,
         "toWinProfitDollars": 6.51,
         "settled": false,
@@ -418,7 +418,7 @@
           }
         ],
         "totalSharpStake": 16114.0,
-        "daysLeft": 27.84,
+        "daysLeft": 27.8,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T06:26:27.174846+00:00",
         "settledAt": ""
@@ -504,7 +504,7 @@
           }
         ],
         "totalSharpStake": 3405.0,
-        "daysLeft": 27.84,
+        "daysLeft": 27.8,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-04T01:07:19.414912+00:00",
         "settledAt": ""
@@ -719,7 +719,7 @@
           }
         ],
         "totalSharpStake": 2726.0,
-        "daysLeft": 27.84,
+        "daysLeft": 27.8,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T19:49:45.379708+00:00",
         "settledAt": ""
@@ -762,7 +762,7 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 8.84,
+        "daysLeft": 8.8,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
@@ -1016,7 +1016,7 @@
         "label": "2u Tier",
         "openCount": 4,
         "lockedDollars": 98.59,
-        "unrealizedPnl": -30.44,
+        "unrealizedPnl": -29.51,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
@@ -1039,7 +1039,7 @@
         "category": "Special Events",
         "openCount": 4,
         "lockedDollars": 85.85,
-        "unrealizedPnl": -6.9,
+        "unrealizedPnl": -5.97,
         "settledCount": 2,
         "wins": 0,
         "losses": 1,
@@ -1086,7 +1086,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-05T03:55:52.616533+00:00",
+    "updatedAt": "2026-12-05T04:53:13.747057+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -1096,11 +1096,11 @@
         "auditedRoi": 14.8,
         "openCount": 8,
         "lockedDollars": 171.85,
-        "unrealizedPnl": -25.46,
+        "unrealizedPnl": -24.53,
         "wins": 0,
         "losses": 1,
         "realizedPnl": -8.12,
-        "netPnl": -33.58
+        "netPnl": -32.65
       },
       {
         "name": "Wickier",
@@ -1328,8 +1328,8 @@
         ],
         "totalStake": 211553.0,
         "refPrice": 0.88,
-        "daysLeft": 11.836517789918982,
-        "velocityScore": 25.846,
+        "daysLeft": 11.79665281798611,
+        "velocityScore": 25.85,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1346,10 +1346,10 @@
           "0xEC1Fe5",
           "anoin123"
         ],
-        "totalStake": 45677.0,
-        "refPrice": 0.814,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 25.327,
+        "totalStake": 45509.0,
+        "refPrice": 0.81,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 25.34,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1365,10 +1365,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 26924.0,
-        "refPrice": 0.766,
-        "daysLeft": 26.83651778991898,
-        "velocityScore": 16.965,
+        "totalStake": 26344.0,
+        "refPrice": 0.75,
+        "daysLeft": 26.796652817986114,
+        "velocityScore": 17.034,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "dipcc-usiran-nucl-2026-12-31",
@@ -1388,8 +1388,8 @@
         ],
         "totalStake": 92749.0,
         "refPrice": 0.77,
-        "daysLeft": 26.83651778991898,
-        "velocityScore": 16.947,
+        "daysLeft": 26.796652817986114,
+        "velocityScore": 16.948,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1405,10 +1405,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 236512.0,
-        "refPrice": 0.775,
-        "daysLeft": 26.83651778991898,
-        "velocityScore": 16.928,
+        "totalStake": 238038.0,
+        "refPrice": 0.78,
+        "daysLeft": 26.796652817986114,
+        "velocityScore": 16.908,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1426,8 +1426,8 @@
         ],
         "totalStake": 41623.0,
         "refPrice": 0.815,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.745,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.746,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1443,10 +1443,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 54430.0,
-        "refPrice": 0.835,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.665,
+        "totalStake": 54104.0,
+        "refPrice": 0.83,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.685,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1464,8 +1464,8 @@
         ],
         "totalStake": 44304.0,
         "refPrice": 0.845,
-        "daysLeft": 26.83651778991898,
-        "velocityScore": 16.639,
+        "daysLeft": 26.796652817986114,
+        "velocityScore": 16.64,
         "category": "Special Events",
         "usMatched": true,
         "usSlug": "tpoyc-2026-zohmam",
@@ -1485,8 +1485,8 @@
         ],
         "totalStake": 21253.0,
         "refPrice": 0.845,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.624,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.625,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1504,8 +1504,8 @@
         ],
         "totalStake": 23648.0,
         "refPrice": 0.85,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.604,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.605,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1523,8 +1523,8 @@
         ],
         "totalStake": 85444.0,
         "refPrice": 0.88,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.575,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.576,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1540,10 +1540,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 26938.0,
-        "refPrice": 0.865,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.575,
+        "totalStake": 27250.0,
+        "refPrice": 0.875,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.576,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1561,8 +1561,8 @@
         ],
         "totalStake": 15019.0,
         "refPrice": 0.865,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 16.575,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 16.576,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1580,8 +1580,8 @@
         ],
         "totalStake": 13348.0,
         "refPrice": 0.78,
-        "daysLeft": 8.836517789918982,
-        "velocityScore": 9.868,
+        "daysLeft": 8.79665281798611,
+        "velocityScore": 9.874,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
@@ -1599,11 +1599,30 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 14750.0,
-        "refPrice": 0.605,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 9.591,
+        "totalStake": 14872.0,
+        "refPrice": 0.61,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 9.572,
         "category": "Tech & AI",
+        "usMatched": false,
+        "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b::NO",
+        "cid": "0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b",
+        "title": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+        "slug": "us-canada-diplomatic-agreement-to-lower-tariffs-by-august-31",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 3493.0,
+        "refPrice": 0.63,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 9.492,
+        "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -1618,10 +1637,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 7856.0,
-        "refPrice": 0.635,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 9.468,
+        "totalStake": 7930.0,
+        "refPrice": 0.641,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 9.445,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1639,8 +1658,8 @@
         ],
         "totalStake": 4472.0,
         "refPrice": 0.745,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 9.027,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 9.028,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-31",
@@ -1660,32 +1679,11 @@
         ],
         "totalStake": 6305.0,
         "refPrice": 0.84,
-        "daysLeft": 14.836517789918982,
-        "velocityScore": 8.97,
+        "daysLeft": 14.79665281798611,
+        "velocityScore": 8.972,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541::NO",
-        "cid": "0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541",
-        "title": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-        "slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 13278.0,
-        "refPrice": 0.805,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.785,
-        "category": "Special Events",
-        "usMatched": true,
-        "usSlug": "apdc-kimpow-nvda-vp-2026-12-31",
-        "usQuote": 0.81,
-        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0x03aaf0743fea4b3399b3b1f15734186b427e3ed3dbfb06b68aff49f19c8f2de5::NO",
@@ -1700,7 +1698,7 @@
         ],
         "totalStake": 4369.0,
         "refPrice": 0.83,
-        "daysLeft": 27.83651778991898,
+        "daysLeft": 27.796652817986114,
         "velocityScore": 8.685,
         "category": "Special Events",
         "usMatched": false,
@@ -1719,11 +1717,32 @@
         ],
         "totalStake": 13734.0,
         "refPrice": 0.845,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.624,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 8.625,
         "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
+      },
+      {
+        "signalKey": "apex5::0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541::NO",
+        "cid": "0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541",
+        "title": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+        "slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 14103.0,
+        "refPrice": 0.855,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 8.585,
+        "category": "Special Events",
+        "usMatched": true,
+        "usSlug": "apdc-kimpow-nvda-vp-2026-12-31",
+        "usQuote": 0.84,
+        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0x7feed8b54455649edb84e97b80cc1f3ac65bee7eed317f3ef393463d58b8102a::YES",
@@ -1736,10 +1755,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5633.0,
-        "refPrice": 0.87,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.575,
+        "totalStake": 5665.0,
+        "refPrice": 0.875,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 8.576,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1757,8 +1776,8 @@
         ],
         "totalStake": 5460.0,
         "refPrice": 0.874,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.575,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 8.576,
         "category": "Politics & Gov",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1776,27 +1795,8 @@
         ],
         "totalStake": 4620.0,
         "refPrice": 0.875,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.575,
-        "category": "Special Events",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x2395fcf739d050877cb6fe38878aaac89bc5bf0a13d03e1c358becdbc38a65c3::NO",
-        "cid": "0x2395fcf739d050877cb6fe38878aaac89bc5bf0a13d03e1c358becdbc38a65c3",
-        "title": "Will the Houthis enter Saudi Arabia by December 31?",
-        "slug": "houthis-enter-saudi-arabia-byptptpt",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 3894.0,
-        "refPrice": 0.88,
-        "daysLeft": 27.83651778991898,
-        "velocityScore": 8.575,
+        "daysLeft": 27.796652817986114,
+        "velocityScore": 8.576,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -2674,6 +2674,6 @@
         "realizedPnl": -24.84
       }
     ],
-    "updatedAt": "2026-12-05T04:39:59.259887+00:00"
+    "updatedAt": "2026-12-05T04:52:47.914569+00:00"
   }
 }
