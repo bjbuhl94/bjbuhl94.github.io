@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:35:57.654134+00:00",
+  "updatedAt": "2026-12-05T07:56:48.731345+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -86,15 +86,15 @@
     "netPnl": -169.08,
     "settledReturnPct": -15.04,
     "mtmReturnPct": -16.91,
-    "lockedCapital": 498.69,
-    "freeCash": 350.89,
-    "openCount": 18,
+    "lockedCapital": 528.69,
+    "freeCash": 320.89,
+    "openCount": 19,
     "settledCount": 15,
     "wins": 5,
     "losses": 7,
     "winRatePct": 41.7,
-    "openToWinProfit": 499.31,
-    "openMaxPayout": 998.0
+    "openToWinProfit": 529.31,
+    "openMaxPayout": 1058.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -1815,19 +1815,19 @@
     "netPnl": -146.09,
     "settledReturnPct": -29.15,
     "mtmReturnPct": -29.22,
-    "lockedCapital": 279.36,
-    "freeCash": 74.9,
-    "utilizationPct": 78.9,
+    "lockedCapital": 309.36,
+    "freeCash": 44.9,
+    "utilizationPct": 87.3,
     "reserve3uDollars": 0.0,
-    "deployable1uCash": 74.9,
-    "openCount": 6,
+    "deployable1uCash": 44.9,
+    "openCount": 7,
     "settledCount": 9,
     "wins": 2,
     "losses": 6,
     "winRatePct": 25.0,
     "roiOnRiskedPct": -34.8,
-    "openToWinProfit": 261.64,
-    "openMaxPayout": 541.0,
+    "openToWinProfit": 291.64,
+    "openMaxPayout": 601.0,
     "sizing": {
       "currentTierLabel": "Drawdown Shield (<$400)",
       "unitTiers": {
@@ -1839,7 +1839,7 @@
       "sizeUpTargetEquity": 400.0,
       "dollarsToSizeUp": 45.74,
       "mtmDollarsToSizeUp": 46.09,
-      "ifAllOpenWinEquity": 615.9,
+      "ifAllOpenWinEquity": 645.9,
       "dollarsToSizeUpIfAllOpenWin": 0.0,
       "nextUpLabel": "Base $500 Tier ($400\u2013$749)",
       "nextUpTiers": {
@@ -2116,6 +2116,49 @@
         "daysLeft": null,
         "endDate": "2026-12-06T21:05:00.000Z",
         "createdAt": "2026-12-03T12:28:33.562796+00:00",
+        "settledAt": ""
+      },
+      {
+        "signalKey": "nfl-model::Miami Dolphins at Denver Broncos::Under +36.5",
+        "engine": "AutoSports",
+        "marketSlug": "tsc-nfl-mia-den-2026-12-06-total-36pt5",
+        "orderId": "E4R5HF5015P7",
+        "title": "MIA Dolphins vs. DEN Broncos",
+        "category": "NFL",
+        "outcome": "Under +36.5",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 2,
+        "contracts": 60,
+        "entryPrice": 0.5,
+        "currentPrice": 0.5,
+        "priceDeltaCents": 0.0,
+        "costDollars": 30.0,
+        "currentValueDollars": 30.0,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 60.0,
+        "toWinProfitDollars": 30.0,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "NFL Pick Model",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-06T21:05:00.000Z",
+        "createdAt": "2026-12-05T07:56:43.295025+00:00",
         "settledAt": ""
       },
       {
@@ -2622,8 +2665,8 @@
       {
         "units": 2,
         "label": "2u Tier",
-        "openCount": 6,
-        "lockedDollars": 279.36,
+        "openCount": 7,
+        "lockedDollars": 309.36,
         "unrealizedPnl": -0.35,
         "settledCount": 5,
         "wins": 2,
@@ -2645,8 +2688,8 @@
     "byCategory": [
       {
         "category": "NFL",
-        "openCount": 6,
-        "lockedDollars": 279.36,
+        "openCount": 7,
+        "lockedDollars": 309.36,
         "unrealizedPnl": -0.35,
         "settledCount": 6,
         "wins": 2,
@@ -2674,6 +2717,6 @@
         "realizedPnl": -24.84
       }
     ],
-    "updatedAt": "2026-12-05T06:35:51.673977+00:00"
+    "updatedAt": "2026-12-05T07:56:43.764508+00:00"
   }
 }
