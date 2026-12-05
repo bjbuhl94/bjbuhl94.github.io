@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +120 (beats FanDuel +118)",
     "rationale": "Best available price at DraftKings (+120 vs FanDuel +118). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Nico Daws (Exp) (0.908 reg SV%) vs Lukas Dostal (Exp) (0.860 reg SV%). Offered odds imply 45.5% vs 57.7% conservative downside estimate (+12.2% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-05T19:33:03.919981+00:00",
+    "updatedAt": "2026-12-05T20:25:08.570446+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -122"
   },
@@ -34,20 +34,20 @@
     "team": "Los Angeles Kings",
     "game": "Utah Mammoth at Los Angeles Kings",
     "kickoff": "2026-12-06T03:00:00+00:00",
-    "confidence": 63.1,
-    "odds": -115,
-    "impliedProbability": 53.5,
-    "edge": 9.6,
-    "expectedRoi": 18.0,
+    "confidence": 62.5,
+    "odds": -110,
+    "impliedProbability": 52.4,
+    "edge": 10.2,
+    "expectedRoi": 19.4,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "goalieSummary": "Anton Forsberg (Exp) (0.907 reg SV%) vs Karel Vejmelka (Exp) (0.876 reg SV%)",
-    "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -115",
-    "rationale": "Offered at DraftKings (-115). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Anton Forsberg (Exp) (0.907 reg SV%) vs Karel Vejmelka (Exp) (0.876 reg SV%). Skater availability: Mikhail Sergachev Out. Offered odds imply 53.5% vs 63.1% conservative downside estimate (+9.6% edge).",
-    "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-05T19:33:03.919981+00:00",
+    "goalieSummary": "Anton Forsberg (0.907 reg SV%) vs Karel Vejmelka (0.876 reg SV%)",
+    "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -110 (beats DraftKings -115)",
+    "rationale": "Best available price at FanDuel (-110 vs DraftKings -115). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Anton Forsberg (0.907 reg SV%) vs Karel Vejmelka (0.876 reg SV%). Skater availability: Mikhail Sergachev Out. Offered odds imply 52.4% vs 62.5% conservative downside estimate (+10.2% edge).",
+    "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
+    "updatedAt": "2026-12-05T20:25:08.570446+00:00",
     "status": "qualified",
-    "playableUpTo": "Playable to -151"
+    "playableUpTo": "Playable to -147"
   },
   {
     "id": "nhl-hybrid-2026.1-219ee1bc0fb2-ml-calgary-flames",
@@ -70,7 +70,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +136 (beats FanDuel +132)",
     "rationale": "Best available price at DraftKings (+136 vs FanDuel +132). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Devin Cooley (0.911 reg SV%) vs Logan Thompson (0.886 reg SV%). Skater availability: Jakob Chychrun Out. Offered odds imply 42.4% vs 51.4% conservative downside estimate (+9.0% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-05T19:33:03.919981+00:00",
+    "updatedAt": "2026-12-05T20:25:08.570446+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to +104"
   },
@@ -95,7 +95,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -154 (beats DraftKings -155)",
     "rationale": "Best available price at FanDuel (-154 vs DraftKings -155). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Linus Ullmark (0.920 reg SV%) vs Andrei Vasilevskiy (Exp) (0.903 reg SV%). Skater availability: Nikita Kucherov Out; Anthony Cirelli Out; Brandon Hagel Out. Offered odds imply 60.6% vs 66.5% conservative downside estimate (+5.9% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-05T19:33:03.919981+00:00",
+    "updatedAt": "2026-12-05T20:25:08.570446+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -165"
   },
@@ -120,7 +120,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -155 (beats FanDuel -172)",
     "rationale": "Best available price at DraftKings (-155 vs FanDuel -172). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Joel Hofer (Exp) (0.905 reg SV%) vs Justus Annunen (Exp) (0.886 reg SV%). Offered odds imply 60.8% vs 64.8% conservative downside estimate (+4.1% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-05T19:33:03.919981+00:00",
+    "updatedAt": "2026-12-05T20:25:08.570446+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -161"
   }
