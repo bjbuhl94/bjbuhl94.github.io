@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-05T02:29:58.644825+00:00",
+  "updatedAt": "2026-12-05T02:58:23.246081+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -104,8 +104,8 @@
   "liveOverall": {
     "wins": 1,
     "losses": 3,
-    "pending": 0,
-    "total": 4,
+    "pending": 1,
+    "total": 5,
     "winRatePct": 25.0,
     "units": -4.38,
     "unitSizeDollars": 10.0,
@@ -115,8 +115,8 @@
     "NBA": {
       "wins": 1,
       "losses": 2,
-      "pending": 0,
-      "total": 3,
+      "pending": 1,
+      "total": 4,
       "units": -2.38,
       "unitSizeDollars": 10.0,
       "dollarPnl": -23.8
@@ -131,8 +131,147 @@
       "dollarPnl": -20.0
     }
   },
-  "activeLivePicks": [],
+  "activeLivePicks": [
+    {
+      "signalKey": "nba-sas-dal-2026-12-04::LIVE_TEAM::Spurs",
+      "sport": "NBA",
+      "eventSlug": "nba-sas-dal-2026-12-04",
+      "eventTitle": "Spurs vs. Mavericks",
+      "family": "LIVE_TEAM",
+      "side": "Spurs",
+      "pickLabel": "Spurs ML",
+      "primaryTitle": "Spurs vs. Mavericks",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 30193.51,
+      "avgEntry": 0.7521,
+      "curPrice": 0.735,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 6:21 - 1st (DAL 17, SA 17)",
+      "gameStartUtc": "2026-12-05T02:30:00Z",
+      "gameDateEt": "2026-12-04",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "Multicoloured-Serf"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 21877.700055999998,
+          "avgPrice": 0.7494186776113648,
+          "pickLabel": "Spurs ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 8315.809488,
+          "avgPrice": 0.7591853541030383,
+          "pickLabel": "Spurs ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "6:21 - 1st",
+      "liveScore": "DAL 17, SA 17",
+      "isIntermission": false,
+      "minsAfterStart": 27.7,
+      "alertedAt": "2026-12-05T02:57:41.878019+00:00",
+      "fanduelOdds": "-372",
+      "fanduelOddsInt": -372,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-372",
+      "polyOdds": "-277",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": false,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": true,
+      "clvCents": -1.7,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\u26a1 +-1.7\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +-1.7\u00a2 CLV (75\u00a2 \u2192 74\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+-1.7\u00a2 CLV): Market steamed heavily in our favor (75\u00a2 \u2192 74\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price."
+    }
+  ],
   "livePicks": [
+    {
+      "signalKey": "nba-sas-dal-2026-12-04::LIVE_TEAM::Spurs",
+      "sport": "NBA",
+      "eventSlug": "nba-sas-dal-2026-12-04",
+      "eventTitle": "Spurs vs. Mavericks",
+      "family": "LIVE_TEAM",
+      "side": "Spurs",
+      "pickLabel": "Spurs ML",
+      "primaryTitle": "Spurs vs. Mavericks",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 30193.51,
+      "avgEntry": 0.7521,
+      "curPrice": 0.735,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 6:21 - 1st (DAL 17, SA 17)",
+      "gameStartUtc": "2026-12-05T02:30:00Z",
+      "gameDateEt": "2026-12-04",
+      "alignedNames": [
+        "CUTJALENHURTS",
+        "Multicoloured-Serf"
+      ],
+      "whaleDetails": [
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 21877.700055999998,
+          "avgPrice": 0.7494186776113648,
+          "pickLabel": "Spurs ML"
+        },
+        {
+          "name": "Multicoloured-Serf",
+          "netCost": 8315.809488,
+          "avgPrice": 0.7591853541030383,
+          "pickLabel": "Spurs ML"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "6:21 - 1st",
+      "liveScore": "DAL 17, SA 17",
+      "isIntermission": false,
+      "minsAfterStart": 27.7,
+      "alertedAt": "2026-12-05T02:57:41.878019+00:00",
+      "fanduelOdds": "-372",
+      "fanduelOddsInt": -372,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-372",
+      "polyOdds": "-277",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": false,
+      "recommendedDollars": 20.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": true,
+      "clvCents": -1.7,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\u26a1 +-1.7\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +-1.7\u00a2 CLV (75\u00a2 \u2192 74\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+-1.7\u00a2 CLV): Market steamed heavily in our favor (75\u00a2 \u2192 74\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price."
+    },
     {
       "signalKey": "nba-uta-por-2026-12-03::LIVE_TEAM::Trail Blazers",
       "sport": "NBA",
