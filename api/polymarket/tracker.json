@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-05T21:18:52.197686+00:00",
+  "updatedAt": "2026-12-05T21:22:47.052342+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -102,25 +102,16 @@
     }
   },
   "liveOverall": {
-    "wins": 3,
+    "wins": 2,
     "losses": 3,
     "pending": 0,
-    "total": 6,
-    "winRatePct": 50.0,
-    "units": -1.11,
+    "total": 5,
+    "winRatePct": 40.0,
+    "units": -3.84,
     "unitSizeDollars": 10.0,
-    "dollarPnl": -11.1
+    "dollarPnl": -38.4
   },
   "liveBySport": {
-    "CFB": {
-      "wins": 1,
-      "losses": 0,
-      "pending": 0,
-      "total": 1,
-      "units": 2.73,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 27.3
-    },
     "NBA": {
       "wins": 2,
       "losses": 2,
@@ -142,70 +133,6 @@
   },
   "activeLivePicks": [],
   "livePicks": [
-    {
-      "signalKey": "cfb-wake-mia-2026-12-05::LIVE_TEAM::Wake Forest",
-      "sport": "CFB",
-      "eventSlug": "cfb-wake-mia-2026-12-05",
-      "eventTitle": "Wake Forest vs. Miami (FL)",
-      "family": "LIVE_TEAM",
-      "side": "Wake Forest",
-      "pickLabel": "Wake Forest (+10.5)",
-      "primaryTitle": "Spread: Miami (FL) (-10.5)",
-      "tier": 0,
-      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
-      "nAligned": 2,
-      "totalStake": 78037.57,
-      "avgEntry": 0.4985,
-      "curPrice": 0.4985,
-      "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 Live In-Play",
-      "gameStartUtc": "2026-12-05T17:00:00Z",
-      "gameDateEt": "2026-12-05",
-      "alignedNames": [
-        "Multicoloured-Serf",
-        "primm"
-      ],
-      "whaleDetails": [
-        {
-          "name": "Multicoloured-Serf",
-          "netCost": 66895.83078799999,
-          "avgPrice": 0.5180885822604246,
-          "pickLabel": "Wake Forest ML"
-        },
-        {
-          "name": "primm",
-          "netCost": 11141.742699999999,
-          "avgPrice": 0.49850074021185226,
-          "pickLabel": "Wake Forest (+10.5)"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "Live In-Play",
-      "liveScore": "",
-      "isIntermission": false,
-      "minsAfterStart": 214.9,
-      "alertedAt": "2026-12-05T20:34:55.064373+00:00",
-      "fanduelOdds": "-110",
-      "fanduelOddsInt": -110,
-      "bestBook": "Live Line",
-      "bestBookOdds": "-110",
-      "polyOdds": "+101",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 3.0,
-      "status": "SETTLED",
-      "won": true,
-      "unitsPnl": 2.73,
-      "countsTowardRecord": false,
-      "polyUnitsPnl": 3.03,
-      "recommendedDollars": 30.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 27.3,
-      "maxBuyProb": 0.5435,
-      "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
-      "lineMoved": false
-    },
     {
       "signalKey": "nba-sas-dal-2026-12-04::LIVE_TEAM::Spurs",
       "sport": "NBA",
