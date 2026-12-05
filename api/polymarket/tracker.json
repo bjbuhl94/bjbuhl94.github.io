@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-05T13:53:28.834737+00:00",
+  "updatedAt": "2026-12-05T14:00:12.878912+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -6183,7 +6183,7 @@
         "combined_decimal": 2.65,
         "core3_american": "+165",
         "core3_decimal": 2.65,
-        "status": "PENDING",
+        "status": "SETTLED",
         "legs": [
           {
             "rank": 1,
@@ -6204,7 +6204,11 @@
             "l10_hits": 9,
             "l10_games": 10,
             "l10_pct": 90.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 16.0,
+            "minutes": "37",
+            "hit": true
           },
           {
             "rank": 2,
@@ -6225,42 +6229,50 @@
             "l10_hits": 7,
             "l10_games": 10,
             "l10_pct": 70.0,
-            "is_season_100": false
+            "is_season_100": false,
+            "status": "SETTLED",
+            "actual": 8.0,
+            "minutes": "38",
+            "hit": true
           }
-        ]
+        ],
+        "won_300": true,
+        "units_300": 1.65,
+        "won_core3": true,
+        "units_core3": 1.65
       }
     },
     "summary": {
       "parlay_200": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
-        "winRate": 0.0,
-        "units": -2.0
+        "winRate": 33.3,
+        "units": -0.35
       },
       "parlay_300": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
-        "winRate": 0.0,
-        "units": -2.0
+        "winRate": 33.3,
+        "units": -0.35
       },
       "parlay_core3": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
-        "winRate": 0.0,
-        "units": -2.0
+        "winRate": 33.3,
+        "units": -0.35
       },
       "legs": {
-        "wins": 2,
+        "wins": 4,
         "losses": 2,
-        "winRate": 50.0
+        "winRate": 66.7
       },
       "markets": {
         "POINTS": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1
         },
         "REBOUNDS": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1
         },
         "ASSISTS": {
@@ -6270,11 +6282,11 @@
       },
       "by_alt": {
         "alt": {
-          "wins": 2,
+          "wins": 3,
           "losses": 1
         },
         "exact": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1
         }
       }
