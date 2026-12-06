@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -155 (beats FanDuel -156)",
     "rationale": "Best available price at DraftKings (-155 vs FanDuel -156). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Joel Hofer (Exp) (0.905 reg SV%) vs Justus Annunen (Exp) (0.886 reg SV%). Schedule: Nashville Predators on Back-to-Back. Offered odds imply 60.8% vs 71.5% conservative downside estimate (+10.7% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-06T03:31:53.631088+00:00",
+    "updatedAt": "2026-12-06T04:40:27.167756+00:00",
     "status": "qualified",
     "playableUpTo": "Playable to -165"
   }
