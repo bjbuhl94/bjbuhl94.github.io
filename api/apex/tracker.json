@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:44:45.596243+00:00",
+  "updatedAt": "2026-12-06T12:47:17.287034+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -86,15 +86,15 @@
     "netPnl": -173.88,
     "settledReturnPct": -15.96,
     "mtmReturnPct": -17.39,
-    "lockedCapital": 532.8,
-    "freeCash": 307.57,
-    "openCount": 18,
+    "lockedCapital": 560.89,
+    "freeCash": 279.48,
+    "openCount": 19,
     "settledCount": 24,
     "wins": 10,
     "losses": 11,
     "winRatePct": 47.6,
-    "openToWinProfit": 534.2,
-    "openMaxPayout": 1067.0
+    "openToWinProfit": 559.11,
+    "openMaxPayout": 1120.0
   },
   "apex5": {
     "engine": "Apex5",
@@ -2062,19 +2062,19 @@
     "netPnl": -149.42,
     "settledReturnPct": -29.52,
     "mtmReturnPct": -29.88,
-    "lockedCapital": 324.21,
-    "freeCash": 28.18,
-    "utilizationPct": 92.0,
+    "lockedCapital": 352.3,
+    "freeCash": 0.09,
+    "utilizationPct": 100.0,
     "reserve3uDollars": 0.0,
-    "deployable1uCash": 28.18,
-    "openCount": 8,
+    "deployable1uCash": 0.09,
+    "openCount": 9,
     "settledCount": 10,
     "wins": 2,
     "losses": 7,
     "winRatePct": 22.2,
     "roiOnRiskedPct": -32.9,
-    "openToWinProfit": 309.79,
-    "openMaxPayout": 634.0,
+    "openToWinProfit": 334.7,
+    "openMaxPayout": 687.0,
     "sizing": {
       "currentTierLabel": "Drawdown Shield (<$400)",
       "unitTiers": {
@@ -2086,7 +2086,7 @@
       "sizeUpTargetEquity": 400.0,
       "dollarsToSizeUp": 47.61,
       "mtmDollarsToSizeUp": 49.42,
-      "ifAllOpenWinEquity": 662.18,
+      "ifAllOpenWinEquity": 687.09,
       "dollarsToSizeUpIfAllOpenWin": 0.0,
       "nextUpLabel": "Base $500 Tier ($400\u2013$749)",
       "nextUpTiers": {
@@ -2150,6 +2150,56 @@
       ]
     },
     "openPositions": [
+      {
+        "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
+        "engine": "AutoSports",
+        "marketSlug": "atc-lal-osa-elc-2026-12-06-osa",
+        "orderId": "E5GXNQH015P5",
+        "title": "CA Osasuna vs. Elche CF",
+        "category": "SOCCER",
+        "outcome": "CA Osasuna 3-Way ML",
+        "intent": "ORDER_INTENT_BUY_LONG",
+        "mode": "LIVE",
+        "units": 3,
+        "contracts": 53,
+        "entryPrice": 0.53,
+        "currentPrice": 0.53,
+        "priceDeltaCents": 0.0,
+        "costDollars": 28.09,
+        "currentValueDollars": 28.09,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 53.0,
+        "toWinProfitDollars": 24.91,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          },
+          {
+            "name": "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-06T13:00:00Z",
+        "createdAt": "2026-12-06T12:47:09.795961+00:00",
+        "settledAt": ""
+      },
       {
         "signalKey": "nfl-model::Buffalo Bills at New England Patriots::Buffalo Bills -8.5",
         "engine": "AutoSports",
@@ -3008,8 +3058,8 @@
       {
         "units": 3,
         "label": "3u Tier",
-        "openCount": 0,
-        "lockedDollars": 0.0,
+        "openCount": 1,
+        "lockedDollars": 28.09,
         "unrealizedPnl": 0.0,
         "settledCount": 2,
         "wins": 0,
@@ -3061,6 +3111,16 @@
         "realizedPnl": -89.88
       },
       {
+        "category": "SOCCER",
+        "openCount": 1,
+        "lockedDollars": 28.09,
+        "unrealizedPnl": 0.0,
+        "settledCount": 1,
+        "wins": 0,
+        "losses": 1,
+        "realizedPnl": -1.87
+      },
+      {
         "category": "NHL",
         "openCount": 0,
         "lockedDollars": 0.0,
@@ -3069,18 +3129,8 @@
         "wins": 0,
         "losses": 1,
         "realizedPnl": -24.84
-      },
-      {
-        "category": "SOCCER",
-        "openCount": 0,
-        "lockedDollars": 0.0,
-        "unrealizedPnl": 0.0,
-        "settledCount": 1,
-        "wins": 0,
-        "losses": 1,
-        "realizedPnl": -1.87
       }
     ],
-    "updatedAt": "2026-12-06T12:44:30.728057+00:00"
+    "updatedAt": "2026-12-06T12:47:11.403671+00:00"
   }
 }
