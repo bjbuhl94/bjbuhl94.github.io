@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T13:04:41.050494+00:00",
+  "updatedAt": "2026-12-06T13:36:03.908068+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -576,7 +576,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 85969.48,
+        "staked": 86083.23,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -1243,9 +1243,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85969.4813,
+      "totalStake": 86083.2298,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4394831314923846,
+      "curPrice": 0.43947720758033165,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1258,8 +1258,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44191.9328,
-          "avgPrice": 0.42990000000000006,
+          "netCost": 44305.6813,
+          "avgPrice": 0.42989999999999995,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
@@ -1285,10 +1285,10 @@
       "fanduelOdds": "-106",
       "fanduelOddsInt": -106,
       "bestBook": "DraftKings",
-      "bestBookOdds": "-102",
+      "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.5,
+      "polySavesVigPct": 6.3,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
@@ -1511,9 +1511,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85969.4813,
+      "totalStake": 86083.2298,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4394831314923846,
+      "curPrice": 0.43947720758033165,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1526,8 +1526,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44191.9328,
-          "avgPrice": 0.42990000000000006,
+          "netCost": 44305.6813,
+          "avgPrice": 0.42989999999999995,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
@@ -1553,10 +1553,10 @@
       "fanduelOdds": "-106",
       "fanduelOddsInt": -106,
       "bestBook": "DraftKings",
-      "bestBookOdds": "-102",
+      "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.5,
+      "polySavesVigPct": 6.3,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
