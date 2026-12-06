@@ -2,22 +2,22 @@
   {
     "id": "nfl-hybrid-2026.7-4d73b74d04f85db822e8bc9d235403c3-totals-Under-42.5",
     "market": "total",
-    "title": "Under +42.5",
-    "selection": "Under +42.5",
+    "title": "Under 42.5",
+    "selection": "Under 42.5",
     "game": "Washington Commanders at Tennessee Titans",
     "kickoff": "2026-12-06T18:00:00.000Z",
     "confidence": 61.6,
     "odds": -105,
     "impliedProbability": 51.2,
     "edge": 10.4,
-    "rationale": "Originally alerted at Under +45.5 (-110); still qualified at current market line. Best available price at FanDuel (-105 vs DraftKings -109). Conservative model estimate using current-season efficiency, ESPN injury report, roster and both teams' depth charts, observed replacements, rest, home field and de-vigged market consensus. Tennessee Titans QB1: Cam Ward (ESPN depth chart); Washington Commanders QB1: Jayden Daniels (ESPN depth chart); Chimere Dike Injured Reserve; Elic Ayomanor is an observed receiving option (not a confirmed starter); Carnell Tate Questionable; Elic Ayomanor is an observed receiving option (not a confirmed starter); Antonio Williams Out; Stefon Diggs is an observed receiving option (not a confirmed starter). Offered odds imply 51.2%. Injury and depth-chart feeds checked 2026-12-05T23:55:45.805Z. Game-window forecast: 69\u00b0F at kickoff; peak wind 15 mph, gust 38 mph, precipitation 1.4 mm/h, snow 0.0 cm/h (Open-Meteo). Outdoor totals require a kickoff forecast. Practice participation and game-day inactives are not confirmed by these feeds. These adjustments are not historically calibrated guarantees.",
+    "rationale": "61.6% model probability (+10.4% edge vs. 51.2% implied) backed by 15\u201338 mph wind gusts and rain.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T23:55:44.509Z",
     "status": "qualified",
-    "line": "Under +42.5",
+    "line": "Under 42.5",
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "alertedSelection": "Under +45.5",
+    "alertedSelection": "Under 45.5",
     "alertedOdds": -110,
     "clvSteamProtected": false,
     "playableUpTo": "Playable to Under 42.5 (-125)",
@@ -25,8 +25,9 @@
     "clvFavor": true,
     "ticketAction": "STRONG_KEEP_CLV",
     "ticketVerdictLabel": "\u26a1 +3 pts CLV In Favor \u00b7 STRONG KEEP & STILL PLAYABLE",
-    "clvBadge": "\u26a1 +3 pts CLV (Alerted Under +45.5 \u2192 Now Under +42.5)",
-    "ticketGuidance": "Prime +CLV Spot (+3 pts CLV in your favor): Alerted at Under +45.5 (-110) and steamed to Under +42.5 (-105). Early tickets hold huge closing line value (Strong Keep), and Under +42.5 still clears our model edge gate for new entries."
+    "clvBadge": "\u26a1 +3 pts CLV (Alerted Under 45.5 \u2192 Now Under 42.5)",
+    "ticketGuidance": "Prime +CLV Spot (+3 pts CLV in your favor): Alerted at Under 45.5 (-110) and steamed to Under 42.5 (-105). Early tickets hold huge closing line value (Strong Keep), and Under 42.5 still clears our model edge gate for new entries.",
+    "shortReason": "61.6% model probability (+10.4% edge vs. 51.2% implied) backed by 15\u201338 mph wind gusts and rain."
   },
   {
     "id": "nfl-hybrid-2026.7-f9d2729d90e8eef0269a099b725a6f86-spreads-Denver Broncos--16.5",
@@ -39,7 +40,7 @@
     "odds": -120,
     "impliedProbability": 54.5,
     "edge": 3.4,
-    "rationale": "Best available price at FanDuel (-120 vs DraftKings -122). Conservative model estimate using current-season efficiency, ESPN injury report, roster and both teams' depth charts, observed replacements, rest, home field and de-vigged market consensus. Denver Broncos QB1: Bo Nix (ESPN depth chart); Miami Dolphins QB1: Kyle McCord (ESPN depth chart); Malik Washington Injured Reserve; Caleb Douglas is an observed receiving option (not a confirmed starter). Offered odds imply 54.5%. Injury and depth-chart feeds checked 2026-12-05T23:55:45.824Z.  Practice participation and game-day inactives are not confirmed by these feeds. These adjustments are not historically calibrated guarantees.",
+    "rationale": "58.0% model projection (+3.4% edge over 54.5% implied) \u00b7 best line at FanDuel (-120 vs DraftKings -122).",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T23:55:44.509Z",
     "status": "qualified",
@@ -55,7 +56,8 @@
     "ticketAction": "ACTIONABLE_NOW",
     "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
     "clvBadge": "",
-    "ticketGuidance": ""
+    "ticketGuidance": "",
+    "shortReason": "58.0% model projection (+3.4% edge over 54.5% implied) \u00b7 best line at FanDuel (-120 vs DraftKings -122)."
   },
   {
     "id": "nfl-hybrid-2026.7-62c77b894f4af4c56bb3fbe158c08984-spreads-Detroit Lions--6.5",
@@ -68,7 +70,7 @@
     "odds": -112,
     "impliedProbability": 52.8,
     "edge": 3.4,
-    "rationale": "Best available price at DraftKings (-112 vs FanDuel -115). Conservative model estimate using current-season efficiency, ESPN injury report, roster and both teams' depth charts, observed replacements, rest, home field and de-vigged market consensus. Atlanta Falcons QB1: Michael Penix Jr. (ESPN depth chart); Detroit Lions QB1: Jared Goff (ESPN depth chart); Depth-chart starting quarterback has an injury designation; Jahan Dotson Out; Drake London is an observed receiving option (not a confirmed starter); Michael Penix Jr. Questionable; backup baseline applied (backup limited recent sample). Unconfirmed lineup scenario range 56.2\u201356.6%; qualification uses the lower estimate and gives no credit for a possible opponent absence. Offered odds imply 52.8%. Injury and depth-chart feeds checked 2026-12-05T23:55:46.003Z.  Practice participation and game-day inactives are not confirmed by these feeds. These adjustments are not historically calibrated guarantees.",
+    "rationale": "56.2% model projection (+3.4% edge over 52.8% implied) \u00b7 best line at DraftKings (-112 vs FanDuel -115).",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T23:55:44.509Z",
     "status": "qualified",
@@ -84,7 +86,8 @@
     "ticketAction": "ACTIONABLE_NOW",
     "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
     "clvBadge": "",
-    "ticketGuidance": ""
+    "ticketGuidance": "",
+    "shortReason": "56.2% model projection (+3.4% edge over 52.8% implied) \u00b7 best line at DraftKings (-112 vs FanDuel -115)."
   },
   {
     "id": "nfl-hybrid-2026.7-d7d00ef121b58f99af76403bea24eef5-spreads-Tampa Bay Buccaneers--6.5",
@@ -105,7 +108,7 @@
     "edge": 2.5,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Official ticket locked at Tampa Bay Buccaneers -6.5 (-120) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
+    "rationale": "Locked at Tampa Bay Buccaneers -6.5 (-120) before the market moved past our playable cutoff \u2014 pass new entry.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T19:02:04.875Z",
     "status": "moved",
@@ -115,7 +118,8 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
     "clvBadge": "Locked Tampa Bay Buccaneers -6.5 (-120) \u00b7 Live Market Tampa Bay Buccaneers -6",
-    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Tampa Bay Buccaneers -6) simply drifted slightly below our strict 55% new-entry gate. Hold your Tampa Bay Buccaneers -6.5 (-120) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Tampa Bay Buccaneers -6) simply drifted slightly below our strict 55% new-entry gate. Hold your Tampa Bay Buccaneers -6.5 (-120) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries.",
+    "shortReason": "Locked at Tampa Bay Buccaneers -6.5 (-120) before the market moved past our playable cutoff \u2014 pass new entry."
   },
   {
     "id": "nfl-hybrid-2026.7-b64f2b82fdd04df5ad125d2d02dc5eff-spreads-Cincinnati Bengals--7",
@@ -136,7 +140,7 @@
     "edge": 4.2,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Official ticket locked at Cincinnati Bengals -7 (-112) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
+    "rationale": "Locked at Cincinnati Bengals -7 (-112) before the market moved past our playable cutoff \u2014 pass new entry.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T19:02:04.875Z",
     "status": "moved",
@@ -146,17 +150,18 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
     "clvBadge": "Locked Ticket at Cincinnati Bengals -7 (-112)",
-    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (current juice) simply drifted slightly below our strict 55% new-entry gate. Hold your Cincinnati Bengals -7 (-112) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (current juice) simply drifted slightly below our strict 55% new-entry gate. Hold your Cincinnati Bengals -7 (-112) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries.",
+    "shortReason": "Locked at Cincinnati Bengals -7 (-112) before the market moved past our playable cutoff \u2014 pass new entry."
   },
   {
     "id": "nfl-hybrid-2026.7-f9d2729d90e8eef0269a099b725a6f86-totals-Under-36.5",
     "market": "total",
-    "title": "Under +36.5",
-    "selection": "Under +36.5",
-    "line": "Under +36.5",
-    "alertedSelection": "Under +36.5",
+    "title": "Under 36.5",
+    "selection": "Under 36.5",
+    "line": "Under 36.5",
+    "alertedSelection": "Under 36.5",
     "alertedOdds": -113,
-    "liveMarketSelection": "Under +36.5",
+    "liveMarketSelection": "Under 36.5",
     "liveMarketOdds": -113,
     "clvSteamProtected": false,
     "game": "Miami Dolphins at Denver Broncos",
@@ -167,7 +172,7 @@
     "edge": 2.9,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Official ticket locked at Under +36.5 (-113) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
+    "rationale": "Locked at Under 36.5 (-113) before the market moved past our playable cutoff \u2014 pass new entry.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T19:02:04.875Z",
     "status": "moved",
@@ -176,8 +181,9 @@
     "clvFavor": false,
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
-    "clvBadge": "Locked Ticket at Under +36.5 (-113)",
-    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (current juice) simply drifted slightly below our strict 55% new-entry gate. Hold your Under +36.5 (-113) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
+    "clvBadge": "Locked Ticket at Under 36.5 (-113)",
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (current juice) simply drifted slightly below our strict 55% new-entry gate. Hold your Under 36.5 (-113) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries.",
+    "shortReason": "Locked at Under 36.5 (-113) before the market moved past our playable cutoff \u2014 pass new entry."
   },
   {
     "id": "nfl-hybrid-2026.7-5552109786f0478ee17f4fa40f6d6e5a-spreads-Green Bay Packers--6.5",
@@ -198,7 +204,7 @@
     "edge": 2.6,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Official ticket locked at Green Bay Packers -6.5 (-110) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
+    "rationale": "Locked at Green Bay Packers -6.5 (-110) before the market moved past our playable cutoff \u2014 pass new entry.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T19:02:04.875Z",
     "status": "moved",
@@ -208,7 +214,8 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
     "clvBadge": "Locked Green Bay Packers -6.5 (-110) \u00b7 Live Market Green Bay Packers -5.5",
-    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Green Bay Packers -5.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Green Bay Packers -6.5 (-110) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Green Bay Packers -5.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Green Bay Packers -6.5 (-110) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries.",
+    "shortReason": "Locked at Green Bay Packers -6.5 (-110) before the market moved past our playable cutoff \u2014 pass new entry."
   },
   {
     "id": "nfl-hybrid-2026.7-69a772eaecf0d7115bc605c91a68d0d6-spreads-Buffalo Bills--9.5",
@@ -229,7 +236,7 @@
     "edge": 1.9,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "rationale": "Official ticket locked at Buffalo Bills -9.5 (-113) \u2014 counts toward official record. Already in? Hold your ticket. Not yet in? Pass new entry at current market line.",
+    "rationale": "Locked at Buffalo Bills -9.5 (-113) before the market moved past our playable cutoff \u2014 pass new entry.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
     "updatedAt": "2026-12-05T19:02:04.875Z",
     "status": "moved",
@@ -239,6 +246,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "ticketVerdictLabel": "\u2705 KEEP TICKET (If Already In) \u00b7 \u23f8\ufe0f Pass New Entry",
     "clvBadge": "Locked Buffalo Bills -9.5 (-113) \u00b7 Live Market Buffalo Bills -8.5",
-    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Buffalo Bills -8.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Buffalo Bills -9.5 (-113) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries."
+    "ticketGuidance": "Good Spot to Keep Existing Ticket (Do NOT Cash Out): No sharp reversal \u2014 live market (Buffalo Bills -8.5) simply drifted slightly below our strict 55% new-entry gate. Hold your Buffalo Bills -9.5 (-113) ticket (counts toward official record; avoid paying 8\u201310% sportsbook cashout vig) and only pass new entries.",
+    "shortReason": "Locked at Buffalo Bills -9.5 (-113) before the market moved past our playable cutoff \u2014 pass new entry."
   }
 ]

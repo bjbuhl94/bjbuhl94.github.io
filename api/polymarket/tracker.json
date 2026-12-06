@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T00:38:25.961625+00:00",
+  "updatedAt": "2026-12-06T00:42:35.217592+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -26,6 +26,12 @@
     "units": 4.33,
     "unitSizeDollars": 10.0,
     "dollarPnl": 43.3
+  },
+  "clvStats": {
+    "trackedCount": 42,
+    "beatOrHeldCount": 35,
+    "beatOrHeldPct": 83.3,
+    "avgClvCents": 0.87
   },
   "summary": {
     "NFL": {
@@ -199,7 +205,8 @@
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
-      "ticketGuidance": ""
+      "ticketGuidance": "",
+      "shortReason": "2 tracked sharp accounts ($96k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     }
   ],
   "livePicks": [
@@ -270,7 +277,8 @@
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
-      "ticketGuidance": ""
+      "ticketGuidance": "",
+      "shortReason": "2 tracked sharp accounts ($96k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-sas-dal-2026-12-04::LIVE_TEAM::Spurs",
@@ -334,7 +342,8 @@
       "dollarPnl": 5.4,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($30k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-uta-por-2026-12-03::LIVE_TEAM::Trail Blazers",
@@ -398,7 +407,8 @@
       "dollarPnl": 6.2,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($47k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-uta-por-2026-12-03::LIVE_TOTAL::Under",
@@ -455,7 +465,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.525,
       "playableUpTo": "Playable to Under 216.5 (-119 / 52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Verified sport specialist ($48k unopposed \u00b7 85% conviction) aligned with market value."
     },
     {
       "signalKey": "nba-was-mia-2026-12-03::LIVE_TEAM::Wizards",
@@ -519,7 +530,8 @@
       "dollarPnl": -20.0,
       "maxBuyProb": 0.6085,
       "playableUpTo": "Playable to -170 (61\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($28k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-kc-la-2026-12-04::LIVE_TEAM::Rams",
@@ -576,7 +588,8 @@
       "dollarPnl": -20.0,
       "maxBuyProb": 0.6036,
       "playableUpTo": "Playable to -166 (60\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($42k staked \u00b7 85% conviction) aligned pre-game with zero opposing VIP flow."
     }
   ],
   "liveResearchBenchmark": {
@@ -1400,7 +1413,8 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.4579,
       "playableUpTo": "Playable to +111 (46\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nfl-kc-la-2026-12-04::TEAM::Rams",
@@ -1483,7 +1497,8 @@
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
@@ -1529,7 +1544,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.3873,
       "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($13k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
@@ -1574,7 +1590,8 @@
       "dollarPnl": -20.0,
       "maxBuyProb": 0.5658,
       "playableUpTo": "Playable to -141 (57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($172k staked \u00b7 83% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "epl-mac-lee-2026-12-02::DOUBLE_CHANCE::Not Manchester City FC",
@@ -1622,7 +1639,8 @@
       "dollarPnl": -30.0,
       "maxBuyProb": 0.4264,
       "playableUpTo": "Playable to +127 (43\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($211k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-nop-sac-2026-11-30::TEAM::Kings",
@@ -1689,7 +1707,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.515,
       "playableUpTo": "Playable to -114 (52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($25k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-ott-nsh-2026-11-30::TEAM::Senators",
@@ -1735,7 +1754,8 @@
       "dollarPnl": 12.4,
       "maxBuyProb": 0.6249,
       "playableUpTo": "Playable to -183 (62\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($75k staked \u00b7 84% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
@@ -1793,7 +1813,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.54,
       "playableUpTo": "Playable to Over 225.5 (-127 / 54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($21k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-lv-cle-2026-11-29::TEAM::Browns",
@@ -1880,7 +1901,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.64,
       "playableUpTo": "Playable to -3.5 (-196 / 64\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "6 tracked sharp accounts ($585k staked \u00b7 98% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-lal-mem-2026-11-29::TEAM::Grizzlies",
@@ -1959,7 +1981,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.4194,
       "playableUpTo": "Playable to +130 (42\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($197k staked \u00b7 98% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-txst-utahst-2026-11-28::TEAM::Utah State",
@@ -2004,7 +2027,8 @@
       "dollarPnl": 8.7,
       "maxBuyProb": 0.4417,
       "playableUpTo": "Playable to +4.5 (-104 / 49\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($48k staked \u00b7 81% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
@@ -2050,7 +2074,8 @@
       "dollarPnl": 16.6,
       "maxBuyProb": 0.5448,
       "playableUpTo": "Playable to -129 (54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($67k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
@@ -2096,7 +2121,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5401,
       "playableUpTo": "Playable to +13.5 (-127 / 54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($61k staked \u00b7 88% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
@@ -2143,7 +2169,8 @@
       "dollarPnl": 4.3,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($16k staked \u00b7 81% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
@@ -2208,7 +2235,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6538,
       "playableUpTo": "Playable to -221 (66\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($97k staked \u00b7 96% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-wvir-utah-2026-11-27::TEAM::West Virginia",
@@ -2254,7 +2282,8 @@
       "dollarPnl": 8.8,
       "maxBuyProb": 0.535,
       "playableUpTo": "Playable to +25.5 (-124 / 54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($89k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-gsw-por-2026-11-27::TEAM::Trail Blazers",
@@ -2312,7 +2341,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6242,
       "playableUpTo": "Playable to -9.5 (-183 / 62\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($66k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-mia-nyk-2026-11-27::TEAM::Knicks",
@@ -2377,7 +2407,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5795,
       "playableUpTo": "Playable to -150 (58\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "epl-not-che-2026-11-27::DOUBLE_CHANCE::Not Chelsea FC",
@@ -2424,7 +2455,8 @@
       "dollarPnl": 3.9,
       "maxBuyProb": 0.695,
       "playableUpTo": "Playable to -250 (70\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($108k staked \u00b7 88% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "epl-not-che-2026-11-27::TEAM::Nottingham Forest FC",
@@ -2468,7 +2500,8 @@
       "dollarPnl": 13.6,
       "maxBuyProb": 0.4059,
       "playableUpTo": "Playable to +136 (41\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Verified sport specialist ($56k unopposed \u00b7 87% conviction) aligned with market value."
     },
     {
       "signalKey": "mex-mon1-ame-2026-11-25::DOUBLE_CHANCE::Not CF Monterrey",
@@ -2513,7 +2546,8 @@
       "dollarPnl": 7.5,
       "maxBuyProb": 0.5777,
       "playableUpTo": "Playable to -149 (58\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($69k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-car-tb-2026-11-25::TEAM::Hurricanes",
@@ -2558,7 +2592,8 @@
       "dollarPnl": 8.3,
       "maxBuyProb": 0.5649,
       "playableUpTo": "Playable to -141 (56\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($115k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-mia-phi-2026-11-25::TEAM::76ers",
@@ -2618,7 +2653,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5172,
       "playableUpTo": "Playable to -115 (52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($76k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-gb-la-2026-11-26::TEAM::Rams",
@@ -2692,7 +2728,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5955,
       "playableUpTo": "Playable to -161 (60\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($209k staked \u00b7 94% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-det-orl-2026-11-24::TEAM::Magic",
@@ -2752,7 +2789,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6384,
       "playableUpTo": "Playable to +1.5 (-195 / 64\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($82k staked \u00b7 87% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-las-edm-2026-11-24::TOTAL::Under",
@@ -2799,7 +2837,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5539,
       "playableUpTo": "Playable to Under 6.5 (-134 / 55\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($36k staked \u00b7 91% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-miaoh-wmich-2026-11-24::TEAM::Miami (OH)",
@@ -2845,7 +2884,8 @@
       "dollarPnl": 21.8,
       "maxBuyProb": 0.3448,
       "playableUpTo": "Playable to +180 (34\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($21k staked \u00b7 91% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-cin-was-2026-11-24::TOTAL::Under",
@@ -2912,7 +2952,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5473,
       "playableUpTo": "Playable to Under 54.5 (-131 / 55\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($110k staked \u00b7 96% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-dal-uta-2026-11-22::TEAM::Jazz",
@@ -2965,7 +3006,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.4989,
       "playableUpTo": "Playable to -107 (50\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($204k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-min-sf-2026-11-23::TEAM::49ers",
@@ -3032,7 +3074,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5844,
       "playableUpTo": "Playable to -3.5 (-202 / 65\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($126k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-car-nyr-2026-11-22::TEAM::Hurricanes",
@@ -3077,7 +3120,8 @@
       "dollarPnl": 11.6,
       "maxBuyProb": 0.4868,
       "playableUpTo": "Playable to -1.5 (-102 / 49\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($54k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-bal-car-2026-11-22::TEAM::Ravens",
@@ -3133,7 +3177,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.4644,
       "playableUpTo": "Playable to +108 (46\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($40k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-cbj-tor-2026-11-21::TEAM::Maple Leafs",
@@ -3178,7 +3223,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5665,
       "playableUpTo": "Playable to -142 (57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($51k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-arkst-loutch-2026-11-21::TEAM::Arkansas State",
@@ -3224,7 +3270,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5774,
       "playableUpTo": "Playable to +17.5 (-149 / 58\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($17k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-lsu-tenn-2026-11-21::TEAM::LSU",
@@ -3271,7 +3318,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5484,
       "playableUpTo": "Playable to -131 (55\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($19k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-del-nmxst-2026-11-21::TEAM::New Mexico State",
@@ -3317,7 +3365,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.521,
       "playableUpTo": "Playable to +2.5 (-117 / 52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($30k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-old-uconn-2026-11-21::TOTAL::Over",
@@ -3362,7 +3411,8 @@
       "dollarPnl": 9.1,
       "maxBuyProb": 0.5731,
       "playableUpTo": "Playable to Over 47.5 (-146 / 57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($30k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-txtech-bayl-2026-11-21::TEAM::Baylor",
@@ -3408,7 +3458,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5103,
       "playableUpTo": "Playable to +4.5 (-112 / 51\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($118k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-wake-gtech-2026-11-21::TEAM::Wake Forest",
@@ -3454,7 +3505,8 @@
       "dollarPnl": 9.1,
       "maxBuyProb": 0.5712,
       "playableUpTo": "Playable to -19.5 (-145 / 57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($16k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-ohiost-nebr-2026-11-21::TEAM::Nebraska",
@@ -3500,7 +3552,8 @@
       "dollarPnl": 15.1,
       "maxBuyProb": 0.4258,
       "playableUpTo": "Playable to +127 (43\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($45k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-nyi-det-2026-11-21::TEAM::Red Wings",
@@ -3545,7 +3598,8 @@
       "dollarPnl": 4.4,
       "maxBuyProb": 0.7075,
       "playableUpTo": "Playable to +1.5 (-250 / 71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($22k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-sdst-boise-2026-11-21::TEAM::Boise State",
@@ -3590,7 +3644,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5628,
       "playableUpTo": "Playable to -18.5 (-140 / 56\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($25k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "cfb-utep-airf-2026-11-20::TEAM::Air Force",
@@ -3636,7 +3691,8 @@
       "dollarPnl": 9.1,
       "maxBuyProb": 0.5527,
       "playableUpTo": "Playable to -21.5 (-134 / 55\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($15k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-ana-col-2026-11-19::TEAM::Avalanche",
@@ -3682,7 +3738,8 @@
       "dollarPnl": 9.4,
       "maxBuyProb": 0.5372,
       "playableUpTo": "Playable to -125 (54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($56k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nhl-van-sea-2026-11-19::TEAM::Kraken",
@@ -3726,7 +3783,8 @@
       "dollarPnl": 5.9,
       "maxBuyProb": 0.645,
       "playableUpTo": "Playable to -201 (64\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Verified sport specialist ($45k unopposed \u00b7 86% conviction) aligned with market value."
     },
     {
       "signalKey": "cfb-cmich-buf-2026-11-18::TEAM::Central Michigan",
@@ -3771,7 +3829,8 @@
       "dollarPnl": -10.0,
       "maxBuyProb": 0.5391,
       "playableUpTo": "Playable to +2.5 (-126 / 54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($45k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-mil-mia-2026-11-18::TOTAL::Under",
@@ -3820,7 +3879,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5254,
       "playableUpTo": "Playable to Under 234.5 (-119 / 53\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($16k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-det-sas-2026-11-17::TEAM::Spurs",
@@ -3869,7 +3929,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.68,
       "playableUpTo": "Playable to -9.5 (-238 / 68\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($119k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-hou-mia-2026-11-16::TEAM::Heat",
@@ -3939,7 +4000,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5062,
       "playableUpTo": "Playable to -110 (51\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($617k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-pit-cin-2026-11-16::TEAM::Bengals",
@@ -3995,7 +4057,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6157,
       "playableUpTo": "Playable to -3.5 (-176 / 62\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($144k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-mia-ind-2026-11-15::TEAM::Colts",
@@ -4065,7 +4128,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6363,
       "playableUpTo": "Playable to -193 (64\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($186k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-kc-atl-2026-11-15::TEAM::Chiefs",
@@ -4135,7 +4199,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6708,
       "playableUpTo": "Playable to -227 (67\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($273k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-den-mem-2026-11-11::TEAM::Grizzlies",
@@ -4184,7 +4249,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.4458,
       "playableUpTo": "Playable to +117 (45\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($276k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-was-ind-2026-11-11::TEAM::Pacers",
@@ -4240,7 +4306,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6344,
       "playableUpTo": "Playable to -191 (63\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($180k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-bos-tor-2026-11-11::TEAM::Raptors",
@@ -4296,7 +4363,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.4381,
       "playableUpTo": "Playable to +121 (44\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($31k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-orl-uta-2026-11-11::TEAM::Magic",
@@ -4352,7 +4420,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5249,
       "playableUpTo": "Playable to -4.5 (-119 / 52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nba-mem-tor-2026-11-09::TEAM::Grizzlies",
@@ -4422,7 +4491,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5658,
       "playableUpTo": "Playable to -141 (57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($368k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Bears",
@@ -4492,7 +4562,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($168k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-uta-min-2026-11-08::TOTAL::Under",
@@ -4541,7 +4612,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5595,
       "playableUpTo": "Playable to Under 222.5 (-138 / 56\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($37k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Buccaneers",
@@ -4590,7 +4662,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to +14.5 (-250 / 71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nfl-gb-ne-2026-11-08::TOTAL::Under",
@@ -4639,7 +4712,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5345,
       "playableUpTo": "Playable to Under 44.5 (-124 / 53\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($20k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-cle-no-2026-11-08::TEAM::Browns",
@@ -4688,7 +4762,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6031,
       "playableUpTo": "Playable to +3.5 (-166 / 60\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($47k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-orl-gsw-2026-11-07::TEAM::Warriors",
@@ -4751,7 +4826,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($247k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-mil-min-2026-11-02::TEAM::Bucks",
@@ -4800,7 +4876,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.5449,
       "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($23k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-atl-ind-2026-11-02::TEAM::Hawks",
@@ -4856,7 +4933,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.6874,
       "playableUpTo": "Playable to -247 (69\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($97k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-chi-sea-2026-11-03::TEAM::Bears",
@@ -4905,7 +4983,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.465,
       "playableUpTo": "Playable to +2.5 (+108 / 46\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($116k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-was-orl-2026-11-02::TEAM::Wizards",
@@ -4954,7 +5033,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.485,
       "playableUpTo": "Playable to -101 (48\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nba-phx-gsw-2026-11-02::TEAM::Suns",
@@ -4990,7 +5070,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to -141 (57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nfl-chi-sea-2026-11-03::TOTAL::Over",
@@ -5039,7 +5120,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to Over 46.5 (-141 / 57\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($11k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-phi-was-2026-11-02::TEAM::Commanders",
@@ -5074,7 +5156,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Verified sport specialist ($257k unopposed \u00b7 86% conviction) aligned with market value."
     },
     {
       "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Warriors",
@@ -5110,7 +5193,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.615,
       "playableUpTo": "Playable to -175 (62\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Clippers",
@@ -5146,7 +5230,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.555,
       "playableUpTo": "Playable to +2.5 (-135 / 56\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nba-tor-lal-2026-11-01::TEAM::Raptors",
@@ -5184,7 +5269,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.525,
       "playableUpTo": "Playable to +2.5 (-119 / 52\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nfl-phi-was-2026-11-02::TEAM::Eagles",
@@ -5224,7 +5310,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.625,
       "playableUpTo": "Playable to +5.5 (-183 / 62\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "nfl-ne-mia-2026-11-01::TEAM::Patriots",
@@ -5260,7 +5347,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($84k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nfl-kc-den-2026-11-01::TEAM::Broncos",
@@ -5296,7 +5384,8 @@
       "isLivePlay": false,
       "maxBuyProb": 0.535,
       "playableUpTo": "Playable to -124 (54\u00a2)",
-      "lineMoved": false
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($13k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow."
     }
   ],
   "sharps": [
