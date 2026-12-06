@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:59:51.983544+00:00",
+  "updatedAt": "2026-12-06T11:39:37.804583+00:00",
   "liveAuthVerified": true,
   "liveLinkVerifiedAt": "2026-12-01T17:07:26.634858+00:00",
   "executionMode": "LIVE",
@@ -25,20 +25,20 @@
     {
       "id": "NOAA_METAR_SNIPER",
       "label": "\ud83c\udf21\ufe0f NOAA / METAR Weather Sniper (#5)",
-      "openCount": 3,
-      "lockedDollars": 48.59,
-      "settledCount": 6,
+      "openCount": 1,
+      "lockedDollars": 24.84,
+      "settledCount": 8,
       "wins": 5,
-      "losses": 1,
-      "winRatePct": 83.3,
-      "realizedPnl": 18.05,
-      "unrealizedPnl": -2.55,
-      "netPnl": 15.5,
-      "roiPct": 25.5,
+      "losses": 3,
+      "winRatePct": 62.5,
+      "realizedPnl": -5.7,
+      "unrealizedPnl": 20.7,
+      "netPnl": 15.0,
+      "roiPct": -6.0,
       "scaleUpGraduated": false,
       "scaleTargetTrades": 12,
       "scaleTargetRoiPct": 15.0,
-      "tradesToScaleUp": 6
+      "tradesToScaleUp": 4
     },
     {
       "id": "ENDGAME_BOND",
@@ -68,8 +68,8 @@
       "losses": 1,
       "winRatePct": 0.0,
       "realizedPnl": -8.12,
-      "unrealizedPnl": -32.68,
-      "netPnl": -40.8,
+      "unrealizedPnl": -33.14,
+      "netPnl": -41.26,
       "roiPct": -23.2,
       "scaleUpGraduated": false,
       "scaleTargetTrades": 15,
@@ -79,48 +79,48 @@
   ],
   "combinedAccount": {
     "startingBankroll": 1000.0,
-    "settledEquity": 865.99,
-    "mtmEquity": 829.03,
-    "realizedPnl": -134.01,
-    "unrealizedPnl": -36.96,
-    "netPnl": -170.97,
-    "settledReturnPct": -13.4,
-    "mtmReturnPct": -17.1,
-    "lockedCapital": 556.55,
-    "freeCash": 309.44,
-    "openCount": 20,
-    "settledCount": 21,
+    "settledEquity": 842.24,
+    "mtmEquity": 827.59,
+    "realizedPnl": -157.76,
+    "unrealizedPnl": -14.65,
+    "netPnl": -172.41,
+    "settledReturnPct": -15.78,
+    "mtmReturnPct": -17.24,
+    "lockedCapital": 562.72,
+    "freeCash": 279.52,
+    "openCount": 19,
+    "settledCount": 23,
     "wins": 10,
-    "losses": 8,
-    "winRatePct": 55.6,
-    "openToWinProfit": 560.45,
-    "openMaxPayout": 1117.0
+    "losses": 10,
+    "winRatePct": 50.0,
+    "openToWinProfit": 691.28,
+    "openMaxPayout": 1254.0
   },
   "apex5": {
     "engine": "Apex5",
     "startingBankroll": 500.0,
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
-    "settledEquity": 511.73,
-    "mtmEquity": 476.5,
-    "realizedPnl": 11.73,
-    "unrealizedPnl": -35.23,
-    "netPnl": -23.5,
-    "settledReturnPct": 2.35,
-    "mtmReturnPct": -4.7,
-    "lockedCapital": 232.34,
+    "settledEquity": 487.98,
+    "mtmEquity": 475.54,
+    "realizedPnl": -12.02,
+    "unrealizedPnl": -12.44,
+    "netPnl": -24.46,
+    "settledReturnPct": -2.4,
+    "mtmReturnPct": -4.89,
+    "lockedCapital": 208.59,
     "freeCash": 279.39,
-    "utilizationPct": 45.4,
+    "utilizationPct": 42.7,
     "reserve3uDollars": 75.0,
     "deployable1uCash": 204.39,
-    "openCount": 12,
-    "settledCount": 12,
+    "openCount": 10,
+    "settledCount": 14,
     "wins": 8,
-    "losses": 2,
-    "winRatePct": 80.0,
-    "roiOnRiskedPct": 8.4,
-    "openToWinProfit": 250.66,
-    "openMaxPayout": 483.0,
+    "losses": 4,
+    "winRatePct": 66.7,
+    "roiOnRiskedPct": -7.3,
+    "openToWinProfit": 224.41,
+    "openMaxPayout": 433.0,
     "sizing": {
       "currentTierId": "seed_500",
       "currentTierLabel": "Tier 2 \u00b7 Seed Growth ($400\u2013$749)",
@@ -132,28 +132,28 @@
       "reserve3uDollars": 75.0,
       "bandFloorEquity": 400.0,
       "sizeUpTargetEquity": 750.0,
-      "dollarsToSizeUp": 238.27,
-      "mtmDollarsToSizeUp": 273.5,
-      "ifAllOpenWinEquity": 762.39,
-      "dollarsToSizeUpIfAllOpenWin": 0.0,
+      "dollarsToSizeUp": 262.02,
+      "mtmDollarsToSizeUp": 274.46,
+      "ifAllOpenWinEquity": 712.39,
+      "dollarsToSizeUpIfAllOpenWin": 37.61,
       "nextUpLabel": "Tier 3 \u00b7 Mid-Scale Bridge ($750\u2013$999)",
       "nextUpTiers": {
         "1u": 18.0,
         "2u": 36.0,
         "3u": 54.0
       },
-      "dollarsToFull1kGraduation": 488.27,
+      "dollarsToFull1kGraduation": 512.02,
       "canSizeDown": true,
       "sizeDownTriggerEquity": 399.99,
-      "dollarsAboveSizeDown": 111.74,
-      "mtmDollarsAboveSizeDown": 76.51,
+      "dollarsAboveSizeDown": 87.99,
+      "mtmDollarsAboveSizeDown": 75.55,
       "sizeDownTiers": {
         "1u": 8.0,
         "2u": 16.0,
         "3u": 24.0
       },
-      "bandProgressPct": 31.9,
-      "mtmBandProgressPct": 21.9,
+      "bandProgressPct": 25.1,
+      "mtmBandProgressPct": 21.6,
       "ladder": [
         {
           "id": "drawdown_shield",
@@ -221,12 +221,12 @@
         "units": 3,
         "contracts": 52,
         "entryPrice": 0.73,
-        "currentPrice": 0.82,
-        "priceDeltaCents": 9.0,
+        "currentPrice": 0.83,
+        "priceDeltaCents": 10.0,
         "costDollars": 37.96,
-        "currentValueDollars": 42.64,
-        "unrealizedPnlDollars": 4.68,
-        "unrealizedRoiPct": 12.3,
+        "currentValueDollars": 43.16,
+        "unrealizedPnlDollars": 5.2,
+        "unrealizedRoiPct": 13.7,
         "maxPayoutDollars": 52.0,
         "toWinProfitDollars": 14.04,
         "settled": false,
@@ -264,12 +264,12 @@
         "units": 2,
         "contracts": 113,
         "entryPrice": 0.22,
-        "currentPrice": 0.15,
-        "priceDeltaCents": -7.0,
+        "currentPrice": 0.14,
+        "priceDeltaCents": -8.0,
         "costDollars": 24.86,
-        "currentValueDollars": 16.95,
-        "unrealizedPnlDollars": -7.91,
-        "unrealizedRoiPct": -31.8,
+        "currentValueDollars": 15.82,
+        "unrealizedPnlDollars": -9.04,
+        "unrealizedRoiPct": -36.4,
         "maxPayoutDollars": 113.0,
         "toWinProfitDollars": 88.14,
         "settled": false,
@@ -375,7 +375,7 @@
           }
         ],
         "totalSharpStake": 31636.0,
-        "daysLeft": 25.77,
+        "daysLeft": 25.51,
         "endDate": "2027-04-15T03:00:00Z",
         "createdAt": "2026-12-02T21:29:20.208442+00:00",
         "settledAt": ""
@@ -418,7 +418,7 @@
           }
         ],
         "totalSharpStake": 34396.0,
-        "daysLeft": 25.77,
+        "daysLeft": 25.51,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-02T00:46:16.643044+00:00",
         "settledAt": ""
@@ -461,52 +461,9 @@
           }
         ],
         "totalSharpStake": 16114.0,
-        "daysLeft": 26.77,
+        "daysLeft": 26.51,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T06:26:27.174846+00:00",
-        "settledAt": ""
-      },
-      {
-        "signalKey": "weather::tc-temp-laxhigh-2026-12-05-gte65lt66f::NO",
-        "engine": "Apex5",
-        "marketSlug": "tc-temp-laxhigh-2026-12-05-gte65lt66f",
-        "orderId": "E527EAAG15P8",
-        "title": "Highest Temp in Los Angeles (2026-12-05) \u2014 65 to 66\u00b0F (KLAX Obs 62.1\u00b0F \u00b7 HRRR 67.3\u00b0F)",
-        "category": "NOAA Weather Sniper",
-        "outcome": "No",
-        "intent": "ORDER_INTENT_BUY_SHORT",
-        "mode": "LIVE",
-        "units": 1,
-        "contracts": 25,
-        "entryPrice": 0.48,
-        "currentPrice": 0.01,
-        "priceDeltaCents": -47.0,
-        "costDollars": 12.0,
-        "currentValueDollars": 0.25,
-        "unrealizedPnlDollars": -11.75,
-        "unrealizedRoiPct": -97.9,
-        "maxPayoutDollars": 25.0,
-        "toWinProfitDollars": 13.0,
-        "settled": false,
-        "exitedPregame": false,
-        "exitedEarly": false,
-        "exitReason": "",
-        "won": null,
-        "realizedPnlDollars": 0.0,
-        "realizedRoiPct": 0.0,
-        "sharps": [
-          {
-            "name": "NOAA KLAX + HRRR",
-            "wallet": "",
-            "walletShort": "",
-            "auditedWr": null,
-            "auditedRoi": null
-          }
-        ],
-        "totalSharpStake": null,
-        "daysLeft": 0.4,
-        "endDate": "2026-12-06T04:59:00Z",
-        "createdAt": "2026-12-05T19:39:55.392556+00:00",
         "settledAt": ""
       },
       {
@@ -547,7 +504,7 @@
           }
         ],
         "totalSharpStake": 3405.0,
-        "daysLeft": 26.77,
+        "daysLeft": 26.51,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-04T01:07:19.414912+00:00",
         "settledAt": ""
@@ -596,49 +553,6 @@
         "settledAt": ""
       },
       {
-        "signalKey": "weather::tc-temp-sfohigh-2026-12-05-gte60lt61f::NO",
-        "engine": "Apex5",
-        "marketSlug": "tc-temp-sfohigh-2026-12-05-gte60lt61f",
-        "orderId": "E51CP1PG15P7",
-        "title": "Highest Temp in San Francisco (2026-12-05) \u2014 60 to 61\u00b0F (KSFO Obs 52.0\u00b0F \u00b7 HRRR 56.8\u00b0F)",
-        "category": "NOAA Weather Sniper",
-        "outcome": "No",
-        "intent": "ORDER_INTENT_BUY_SHORT",
-        "mode": "LIVE",
-        "units": 1,
-        "contracts": 25,
-        "entryPrice": 0.47,
-        "currentPrice": 0.01,
-        "priceDeltaCents": -46.0,
-        "costDollars": 11.75,
-        "currentValueDollars": 0.25,
-        "unrealizedPnlDollars": -11.5,
-        "unrealizedRoiPct": -97.9,
-        "maxPayoutDollars": 25.0,
-        "toWinProfitDollars": 13.25,
-        "settled": false,
-        "exitedPregame": false,
-        "exitedEarly": false,
-        "exitReason": "",
-        "won": null,
-        "realizedPnlDollars": 0.0,
-        "realizedRoiPct": 0.0,
-        "sharps": [
-          {
-            "name": "NOAA KSFO + HRRR",
-            "wallet": "",
-            "walletShort": "",
-            "auditedWr": null,
-            "auditedRoi": null
-          }
-        ],
-        "totalSharpStake": null,
-        "daysLeft": 0.4,
-        "endDate": "2026-12-06T04:59:00Z",
-        "createdAt": "2026-12-05T18:41:28.155504+00:00",
-        "settledAt": ""
-      },
-      {
         "signalKey": "apex5::0x685ccb1b69d19c23edc048fb463c3edb31b3e93e6547a2994b192056a89dd84f::NO",
         "engine": "Apex5",
         "marketSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-31",
@@ -651,12 +565,12 @@
         "units": 1,
         "contracts": 15,
         "entryPrice": 0.78,
-        "currentPrice": 0.76,
-        "priceDeltaCents": -2.0,
+        "currentPrice": 0.77,
+        "priceDeltaCents": -1.0,
         "costDollars": 11.7,
-        "currentValueDollars": 11.4,
-        "unrealizedPnlDollars": -0.3,
-        "unrealizedRoiPct": -2.6,
+        "currentValueDollars": 11.55,
+        "unrealizedPnlDollars": -0.15,
+        "unrealizedRoiPct": -1.3,
         "maxPayoutDollars": 15.0,
         "toWinProfitDollars": 3.3,
         "settled": false,
@@ -676,7 +590,7 @@
           }
         ],
         "totalSharpStake": 2726.0,
-        "daysLeft": 26.77,
+        "daysLeft": 26.51,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-03T19:49:45.379708+00:00",
         "settledAt": ""
@@ -719,13 +633,99 @@
           }
         ],
         "totalSharpStake": 7927.0,
-        "daysLeft": 7.77,
+        "daysLeft": 7.51,
         "endDate": "2027-01-15T04:00:00Z",
         "createdAt": "2026-12-01T17:07:28.508699+00:00",
         "settledAt": ""
       }
     ],
     "settledPositions": [
+      {
+        "signalKey": "weather::tc-temp-sfohigh-2026-12-05-gte60lt61f::NO",
+        "engine": "Apex5",
+        "marketSlug": "tc-temp-sfohigh-2026-12-05-gte60lt61f",
+        "orderId": "E51CP1PG15P7",
+        "title": "Highest Temp in San Francisco (2026-12-05) \u2014 60 to 61\u00b0F (KSFO Obs 52.0\u00b0F \u00b7 HRRR 56.8\u00b0F)",
+        "category": "NOAA Weather Sniper",
+        "outcome": "No",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 25,
+        "entryPrice": 0.47,
+        "currentPrice": 0.0,
+        "priceDeltaCents": -47.0,
+        "costDollars": 11.75,
+        "currentValueDollars": 0.0,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 25.0,
+        "toWinProfitDollars": 13.25,
+        "settled": true,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": false,
+        "realizedPnlDollars": -11.75,
+        "realizedRoiPct": -100.0,
+        "sharps": [
+          {
+            "name": "NOAA KSFO + HRRR",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": 0.4,
+        "endDate": "2026-12-06T04:59:00Z",
+        "createdAt": "2026-12-05T18:41:28.155504+00:00",
+        "settledAt": "2026-12-06T11:39:24.717743+00:00"
+      },
+      {
+        "signalKey": "weather::tc-temp-laxhigh-2026-12-05-gte65lt66f::NO",
+        "engine": "Apex5",
+        "marketSlug": "tc-temp-laxhigh-2026-12-05-gte65lt66f",
+        "orderId": "E527EAAG15P8",
+        "title": "Highest Temp in Los Angeles (2026-12-05) \u2014 65 to 66\u00b0F (KLAX Obs 62.1\u00b0F \u00b7 HRRR 67.3\u00b0F)",
+        "category": "NOAA Weather Sniper",
+        "outcome": "No",
+        "intent": "ORDER_INTENT_BUY_SHORT",
+        "mode": "LIVE",
+        "units": 1,
+        "contracts": 25,
+        "entryPrice": 0.48,
+        "currentPrice": 0.0,
+        "priceDeltaCents": -48.0,
+        "costDollars": 12.0,
+        "currentValueDollars": 0.0,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 25.0,
+        "toWinProfitDollars": 13.0,
+        "settled": true,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": false,
+        "realizedPnlDollars": -12.0,
+        "realizedRoiPct": -100.0,
+        "sharps": [
+          {
+            "name": "NOAA KLAX + HRRR",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": 0.4,
+        "endDate": "2026-12-06T04:59:00Z",
+        "createdAt": "2026-12-05T19:39:55.392556+00:00",
+        "settledAt": "2026-12-06T11:39:24.717743+00:00"
+      },
       {
         "signalKey": "weather::tc-temp-phlhigh-2026-12-05-gte68lt69f::NO",
         "engine": "Apex5",
@@ -1270,7 +1270,7 @@
         "label": "3u Tier",
         "openCount": 1,
         "lockedDollars": 37.96,
-        "unrealizedPnl": 4.68,
+        "unrealizedPnl": 5.2,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
@@ -1281,7 +1281,7 @@
         "label": "2u Tier",
         "openCount": 5,
         "lockedDollars": 123.43,
-        "unrealizedPnl": -10.27,
+        "unrealizedPnl": -11.4,
         "settledCount": 0,
         "wins": 0,
         "losses": 0,
@@ -1290,31 +1290,31 @@
       {
         "units": 1,
         "label": "1u Tier",
-        "openCount": 6,
-        "lockedDollars": 70.95,
-        "unrealizedPnl": -29.64,
-        "settledCount": 12,
+        "openCount": 4,
+        "lockedDollars": 47.2,
+        "unrealizedPnl": -6.24,
+        "settledCount": 14,
         "wins": 8,
-        "losses": 2,
-        "realizedPnl": 11.73
+        "losses": 4,
+        "realizedPnl": -12.02
       }
     ],
     "byCategory": [
       {
         "category": "NOAA Weather Sniper",
-        "openCount": 3,
-        "lockedDollars": 48.59,
-        "unrealizedPnl": -2.55,
-        "settledCount": 6,
+        "openCount": 1,
+        "lockedDollars": 24.84,
+        "unrealizedPnl": 20.7,
+        "settledCount": 8,
         "wins": 5,
-        "losses": 1,
-        "realizedPnl": 18.05
+        "losses": 3,
+        "realizedPnl": -5.7
       },
       {
         "category": "Special Events",
         "openCount": 4,
         "lockedDollars": 85.85,
-        "unrealizedPnl": -7.43,
+        "unrealizedPnl": -8.56,
         "settledCount": 2,
         "wins": 0,
         "losses": 1,
@@ -1324,7 +1324,7 @@
         "category": "Politics & Gov",
         "openCount": 4,
         "lockedDollars": 86.0,
-        "unrealizedPnl": -19.3,
+        "unrealizedPnl": -18.63,
         "settledCount": 1,
         "wins": 0,
         "losses": 0,
@@ -1351,7 +1351,7 @@
         "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-06T05:37:57.777453+00:00",
+    "updatedAt": "2026-12-06T11:39:32.399582+00:00",
     "eliteRoster": [
       {
         "name": "anoin123",
@@ -1361,11 +1361,11 @@
         "auditedRoi": 14.8,
         "openCount": 8,
         "lockedDollars": 171.85,
-        "unrealizedPnl": -26.73,
+        "unrealizedPnl": -27.19,
         "wins": 0,
         "losses": 1,
         "realizedPnl": -8.12,
-        "netPnl": -34.85
+        "netPnl": -35.31
       },
       {
         "name": "Wickier",
@@ -1591,10 +1591,10 @@
           "0xEC1Fe5",
           "anoin123"
         ],
-        "totalStake": 47109.0,
-        "refPrice": 0.839,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 25.255,
+        "totalStake": 47952.0,
+        "refPrice": 0.854,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 25.201,
         "category": "Special Events",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
@@ -1610,10 +1610,10 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 17067.0,
-        "refPrice": 0.78,
-        "daysLeft": 7.765650530659722,
-        "velocityScore": 18.032,
+        "totalStake": 16739.0,
+        "refPrice": 0.765,
+        "daysLeft": 7.5142920472453705,
+        "velocityScore": 18.217,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-12",
@@ -1631,34 +1631,13 @@
         "sharps": [
           "Wickier"
         ],
-        "totalStake": 15725.0,
-        "refPrice": 0.645,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 17.467,
+        "totalStake": 15603.0,
+        "refPrice": 0.64,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 17.497,
         "category": "Tech & AI",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0xa7ba4563954892f7bdfd3cca6338d99bb4094ced275b459f121d2b40c046f585::YES",
-        "cid": "0xa7ba4563954892f7bdfd3cca6338d99bb4094ced275b459f121d2b40c046f585",
-        "title": "US x Iran Effective Ceasefire by December 31?",
-        "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-        "outcome": "Yes",
-        "units": 2,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 27130.0,
-        "refPrice": 0.75,
-        "daysLeft": 25.76565053065972,
-        "velocityScore": 17.057,
-        "category": "Politics & Gov",
-        "usMatched": true,
-        "usSlug": "dipcc-usiran-nucl-2026-12-31",
-        "usQuote": 0.03,
-        "radarStatus": "OPEN_POSITION"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338::NO",
@@ -1673,11 +1652,32 @@
         ],
         "totalStake": 93848.0,
         "refPrice": 0.76,
-        "daysLeft": 25.76565053065972,
-        "velocityScore": 17.014,
+        "daysLeft": 25.514292047245373,
+        "velocityScore": 17.021,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0xa7ba4563954892f7bdfd3cca6338d99bb4094ced275b459f121d2b40c046f585::YES",
+        "cid": "0xa7ba4563954892f7bdfd3cca6338d99bb4094ced275b459f121d2b40c046f585",
+        "title": "US x Iran Effective Ceasefire by December 31?",
+        "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+        "outcome": "Yes",
+        "units": 2,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 27997.0,
+        "refPrice": 0.774,
+        "daysLeft": 25.514292047245373,
+        "velocityScore": 16.961,
+        "category": "Politics & Gov",
+        "usMatched": true,
+        "usSlug": "dipcc-usiran-nucl-2026-12-31",
+        "usQuote": 0.03,
+        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d::YES",
@@ -1690,51 +1690,13 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 233848.0,
-        "refPrice": 0.765,
-        "daysLeft": 25.76565053065972,
-        "velocityScore": 16.995,
+        "totalStake": 241940.0,
+        "refPrice": 0.785,
+        "daysLeft": 25.514292047245373,
+        "velocityScore": 16.916,
         "category": "Politics & Gov",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5::NO",
-        "cid": "0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5",
-        "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-        "slug": "time-person-of-the-year-2026",
-        "outcome": "No",
-        "units": 2,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 41623.0,
-        "refPrice": 0.815,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.764,
-        "category": "Special Events",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483::NO",
-        "cid": "0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483",
-        "title": "Will Howard Lutnick leave the Trump administration before 2027?",
-        "slug": "who-will-leave-trump-administration-before-2027",
-        "outcome": "No",
-        "units": 2,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 23092.0,
-        "refPrice": 0.83,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.702,
-        "category": "Politics & Gov",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x7978663d03b5c053dcea87b39e06fad5bcdd036b0c7febfa4309502c02f70c2c::NO",
@@ -1747,13 +1709,72 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 54430.0,
-        "refPrice": 0.835,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.682,
+        "totalStake": 53126.0,
+        "refPrice": 0.815,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 16.769,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483::NO",
+        "cid": "0x6eb86679303704bfc4dc014b21914063124bdd26702a77f5bc1d6d1aa6178483",
+        "title": "Will Howard Lutnick leave the Trump administration before 2027?",
+        "slug": "who-will-leave-trump-administration-before-2027",
+        "outcome": "No",
+        "units": 2,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 22814.0,
+        "refPrice": 0.82,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 16.748,
+        "category": "Politics & Gov",
+        "usMatched": false,
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5::NO",
+        "cid": "0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5",
+        "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+        "slug": "time-person-of-the-year-2026",
+        "outcome": "No",
+        "units": 2,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 42134.0,
+        "refPrice": 0.825,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 16.728,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5::NO",
+        "cid": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
+        "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+        "slug": "time-person-of-the-year-2026",
+        "outcome": "No",
+        "units": 2,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 44304.0,
+        "refPrice": 0.845,
+        "daysLeft": 25.514292047245373,
+        "velocityScore": 16.661,
+        "category": "Special Events",
+        "usMatched": true,
+        "usSlug": "tpoyc-2026-zohmam",
+        "usQuote": 0.82,
+        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0xa8b732aed245b5f309189d4b7f2b0bb79ca956cd8c8442d023b3ecad7c3d893e::NO",
@@ -1768,51 +1789,11 @@
         ],
         "totalStake": 21253.0,
         "refPrice": 0.845,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.64,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 16.644,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5::NO",
-        "cid": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
-        "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-        "slug": "time-person-of-the-year-2026",
-        "outcome": "No",
-        "units": 2,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 44828.0,
-        "refPrice": 0.855,
-        "daysLeft": 25.76565053065972,
-        "velocityScore": 16.614,
-        "category": "Special Events",
-        "usMatched": true,
-        "usSlug": "tpoyc-2026-zohmam",
-        "usQuote": 0.82,
-        "radarStatus": "OPEN_POSITION"
-      },
-      {
-        "signalKey": "apex5::0x719da011baed5f543e28d07c9ce08dc8d0ea946b64f9a4609176b1c969bd4a45::NO",
-        "cid": "0x719da011baed5f543e28d07c9ce08dc8d0ea946b64f9a4609176b1c969bd4a45",
-        "title": "Houthis capture Taiz city by December 31?",
-        "slug": "houthis-capture-taiz-byptptpt-castle",
-        "outcome": "No",
-        "units": 2,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 26782.0,
-        "refPrice": 0.86,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.59,
-        "category": "Special Events",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46::NO",
@@ -1827,11 +1808,11 @@
         ],
         "totalStake": 16752.0,
         "refPrice": 0.875,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 16.59,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 16.594,
         "category": "Tech & AI",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7::YES",
@@ -1844,49 +1825,11 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 7042.0,
-        "refPrice": 0.73,
-        "daysLeft": 1.765650530659722,
-        "velocityScore": 14.53,
+        "totalStake": 8007.0,
+        "refPrice": 0.83,
+        "daysLeft": 1.5142920472453705,
+        "velocityScore": 12.543,
         "category": "Politics & Gov",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37::NO",
-        "cid": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-        "title": "Russia military action against an EU country by December 31, 2026?",
-        "slug": "russia-military-action-against-eu-country-byptptpt",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 7176.0,
-        "refPrice": 0.581,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 9.733,
-        "category": "Politics & Gov",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0x8ef32572ad6c5c4b859527ce52ca53784d731e4c1693f16fb4190e9880f25b87::NO",
-        "cid": "0x8ef32572ad6c5c4b859527ce52ca53784d731e4c1693f16fb4190e9880f25b87",
-        "title": "Will Bad Bunny rank in Google\u2019s Top 5 Most Searched People of 2026?",
-        "slug": "top-5-most-searched-people-on-google-2026",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "Wickier"
-        ],
-        "totalStake": 2747.0,
-        "refPrice": 0.615,
-        "daysLeft": 25.76565053065972,
-        "velocityScore": 9.631,
-        "category": "Tech & AI",
         "usMatched": false,
         "radarStatus": "INTL_ONLY"
       },
@@ -1901,13 +1844,13 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 3520.0,
-        "refPrice": 0.635,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 9.508,
+        "totalStake": 3881.0,
+        "refPrice": 0.7,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 9.247,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x685ccb1b69d19c23edc048fb463c3edb31b3e93e6547a2994b192056a89dd84f::NO",
@@ -1920,34 +1863,15 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 5828.0,
-        "refPrice": 0.76,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.992,
+        "totalStake": 5674.0,
+        "refPrice": 0.74,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 9.081,
         "category": "Politics & Gov",
         "usMatched": true,
         "usSlug": "gsc-usfedgvmt-by-2026-12-31-2026-12-31",
-        "usQuote": 0.76,
+        "usQuote": 0.77,
         "radarStatus": "OPEN_POSITION"
-      },
-      {
-        "signalKey": "apex5::0x3528a4c3273f224b7e72bd57a3dd13fecb1d718fa218c9db096ce2a05095f077::YES",
-        "cid": "0x3528a4c3273f224b7e72bd57a3dd13fecb1d718fa218c9db096ce2a05095f077",
-        "title": "Israel x Iran ceasefire continues through December 18?",
-        "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-        "outcome": "Yes",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 6493.0,
-        "refPrice": 0.865,
-        "daysLeft": 13.765650530659723,
-        "velocityScore": 8.909,
-        "category": "Politics & Gov",
-        "usMatched": false,
-        "radarStatus": "INTL_ONLY"
       },
       {
         "signalKey": "apex5::0x03aaf0743fea4b3399b3b1f15734186b427e3ed3dbfb06b68aff49f19c8f2de5::NO",
@@ -1960,13 +1884,13 @@
         "sharps": [
           "anoin123"
         ],
-        "totalStake": 4264.0,
-        "refPrice": 0.81,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.785,
+        "totalStake": 4237.0,
+        "refPrice": 0.805,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.811,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb::YES",
@@ -1981,11 +1905,32 @@
         ],
         "totalStake": 13571.0,
         "refPrice": 0.835,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.682,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.686,
         "category": "Tech & AI",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541::NO",
+        "cid": "0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541",
+        "title": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+        "slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 14020.0,
+        "refPrice": 0.85,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.624,
+        "category": "Special Events",
+        "usMatched": true,
+        "usSlug": "apdc-kimpow-nvda-vp-2026-12-31",
+        "usQuote": 0.81,
+        "radarStatus": "OPEN_POSITION"
       },
       {
         "signalKey": "apex5::0x0655a8cba573f1912fc4fb992c50b6062dc056802f933fa470cbbdfa56ae2de5::NO",
@@ -2000,32 +1945,11 @@
         ],
         "totalStake": 14845.0,
         "refPrice": 0.855,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.599,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.603,
         "category": "Special Events",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
-      },
-      {
-        "signalKey": "apex5::0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541::NO",
-        "cid": "0xf7d8c139d43719d589f9b85946b18c015a85e2e527d758dcd30ce0ff06182541",
-        "title": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-        "slug": "nvidia-vp-kimberly-powell-announced-resignation-or-removal-byptptpt",
-        "outcome": "No",
-        "units": 1,
-        "nAligned": 1,
-        "sharps": [
-          "anoin123"
-        ],
-        "totalStake": 14103.0,
-        "refPrice": 0.855,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.599,
-        "category": "Special Events",
-        "usMatched": true,
-        "usSlug": "apdc-kimpow-nvda-vp-2026-12-31",
-        "usQuote": 0.81,
-        "radarStatus": "OPEN_POSITION"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d::NO",
@@ -2040,11 +1964,11 @@
         ],
         "totalStake": 5460.0,
         "refPrice": 0.874,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.59,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.594,
         "category": "Politics & Gov",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
       },
       {
         "signalKey": "apex5::0x51397c0612e3ccc1d9dfaf24ec9669deeb767f0c3bd2b42c591997fd13e5dd57::NO",
@@ -2059,11 +1983,70 @@
         ],
         "totalStake": 4766.0,
         "refPrice": 0.88,
-        "daysLeft": 26.76565053065972,
-        "velocityScore": 8.59,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.594,
         "category": "Politics & Gov",
         "usMatched": false,
-        "radarStatus": "INTL_ONLY"
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0xaa3daec170ca6c7d11f40c2815e1025f17221d7333f194b3cbc04d36532c82d3::NO",
+        "cid": "0xaa3daec170ca6c7d11f40c2815e1025f17221d7333f194b3cbc04d36532c82d3",
+        "title": "Will Troy Jackson be TIME Person of the Year 2026?",
+        "slug": "time-person-of-the-year-2026",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 4567.0,
+        "refPrice": 0.865,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.594,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "HELD_VELOCITY_CAP"
+      },
+      {
+        "signalKey": "apex5::0x0ef24f15d8fef7681036af108967cd699fec45653e82742a66983ff2ecd6484f::NO",
+        "cid": "0x0ef24f15d8fef7681036af108967cd699fec45653e82742a66983ff2ecd6484f",
+        "title": "Will Annie Andrews be TIME Person of the Year 2026?",
+        "slug": "time-person-of-the-year-2026",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 3838.0,
+        "refPrice": 0.865,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.594,
+        "category": "Special Events",
+        "usMatched": true,
+        "usSlug": "tpoyc-2026-annand",
+        "usQuote": 0.84,
+        "radarStatus": "OPEN_POSITION"
+      },
+      {
+        "signalKey": "apex5::0x2395fcf739d050877cb6fe38878aaac89bc5bf0a13d03e1c358becdbc38a65c3::NO",
+        "cid": "0x2395fcf739d050877cb6fe38878aaac89bc5bf0a13d03e1c358becdbc38a65c3",
+        "title": "Will the Houthis enter Saudi Arabia by December 31?",
+        "slug": "houthis-enter-saudi-arabia-byptptpt",
+        "outcome": "No",
+        "units": 1,
+        "nAligned": 1,
+        "sharps": [
+          "anoin123"
+        ],
+        "totalStake": 3806.0,
+        "refPrice": 0.86,
+        "daysLeft": 26.514292047245373,
+        "velocityScore": 8.594,
+        "category": "Special Events",
+        "usMatched": false,
+        "radarStatus": "HELD_VELOCITY_CAP"
       }
     ]
   },
@@ -2073,25 +2056,25 @@
     "executionMode": "LIVE",
     "displayingPaperPreview": false,
     "settledEquity": 354.26,
-    "mtmEquity": 352.53,
+    "mtmEquity": 352.05,
     "realizedPnl": -145.74,
-    "unrealizedPnl": -1.73,
-    "netPnl": -147.47,
+    "unrealizedPnl": -2.21,
+    "netPnl": -147.95,
     "settledReturnPct": -29.15,
-    "mtmReturnPct": -29.49,
-    "lockedCapital": 324.21,
-    "freeCash": 30.05,
-    "utilizationPct": 91.5,
+    "mtmReturnPct": -29.59,
+    "lockedCapital": 354.13,
+    "freeCash": 0.13,
+    "utilizationPct": 100.0,
     "reserve3uDollars": 0.0,
-    "deployable1uCash": 30.05,
-    "openCount": 8,
+    "deployable1uCash": 0.13,
+    "openCount": 9,
     "settledCount": 9,
     "wins": 2,
     "losses": 6,
     "winRatePct": 25.0,
     "roiOnRiskedPct": -34.8,
-    "openToWinProfit": 309.79,
-    "openMaxPayout": 634.0,
+    "openToWinProfit": 466.87,
+    "openMaxPayout": 821.0,
     "sizing": {
       "currentTierLabel": "Drawdown Shield (<$400)",
       "unitTiers": {
@@ -2102,8 +2085,8 @@
       "bandFloorEquity": 0.0,
       "sizeUpTargetEquity": 400.0,
       "dollarsToSizeUp": 45.74,
-      "mtmDollarsToSizeUp": 47.47,
-      "ifAllOpenWinEquity": 664.05,
+      "mtmDollarsToSizeUp": 47.95,
+      "ifAllOpenWinEquity": 821.13,
       "dollarsToSizeUpIfAllOpenWin": 0.0,
       "nextUpLabel": "Base $500 Tier ($400\u2013$749)",
       "nextUpTiers": {
@@ -2114,10 +2097,10 @@
       "canSizeDown": false,
       "sizeDownTriggerEquity": null,
       "dollarsAboveSizeDown": 354.26,
-      "mtmDollarsAboveSizeDown": 352.53,
+      "mtmDollarsAboveSizeDown": 352.05,
       "sizeDownTiers": null,
       "bandProgressPct": 88.6,
-      "mtmBandProgressPct": 88.1,
+      "mtmBandProgressPct": 88.0,
       "ladder": [
         {
           "id": "sp_dd",
@@ -2266,12 +2249,12 @@
         "units": 2,
         "contracts": 96,
         "entryPrice": 0.52,
-        "currentPrice": 0.595,
-        "priceDeltaCents": 7.5,
+        "currentPrice": 0.59,
+        "priceDeltaCents": 7.0,
         "costDollars": 49.92,
-        "currentValueDollars": 57.12,
-        "unrealizedPnlDollars": 7.2,
-        "unrealizedRoiPct": 14.4,
+        "currentValueDollars": 56.64,
+        "unrealizedPnlDollars": 6.72,
+        "unrealizedRoiPct": 13.5,
         "maxPayoutDollars": 96.0,
         "toWinProfitDollars": 46.08,
         "settled": false,
@@ -2423,6 +2406,56 @@
         "daysLeft": null,
         "endDate": "2026-12-06T21:05:00.000Z",
         "createdAt": "2026-12-05T07:56:43.295025+00:00",
+        "settledAt": ""
+      },
+      {
+        "signalKey": "lal-bil-rea-2026-12-06::TEAM::Real Madrid CF",
+        "engine": "AutoSports",
+        "marketSlug": "atc-lal-ath-rma-2026-12-06-ath",
+        "orderId": "E5FYMXDG15P2",
+        "title": "Athletic Club vs. Real Madrid CF",
+        "category": "SOCCER",
+        "outcome": "Real Madrid CF 3-Way ML",
+        "intent": "ORDER_INTENT_BUY_LONG",
+        "mode": "LIVE",
+        "units": 2,
+        "contracts": 187,
+        "entryPrice": 0.16,
+        "currentPrice": 0.16,
+        "priceDeltaCents": 0.0,
+        "costDollars": 29.92,
+        "currentValueDollars": 29.92,
+        "unrealizedPnlDollars": 0.0,
+        "unrealizedRoiPct": 0.0,
+        "maxPayoutDollars": 187.0,
+        "toWinProfitDollars": 157.08,
+        "settled": false,
+        "exitedPregame": false,
+        "exitedEarly": false,
+        "exitReason": "",
+        "won": null,
+        "realizedPnlDollars": 0.0,
+        "realizedRoiPct": 0.0,
+        "sharps": [
+          {
+            "name": "joseph00677",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          },
+          {
+            "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+            "wallet": "",
+            "walletShort": "",
+            "auditedWr": null,
+            "auditedRoi": null
+          }
+        ],
+        "totalSharpStake": null,
+        "daysLeft": null,
+        "endDate": "2026-12-06T15:15:00Z",
+        "createdAt": "2026-12-06T11:39:23.199428+00:00",
         "settledAt": ""
       },
       {
@@ -2986,9 +3019,9 @@
       {
         "units": 2,
         "label": "2u Tier",
-        "openCount": 7,
-        "lockedDollars": 309.36,
-        "unrealizedPnl": -1.56,
+        "openCount": 8,
+        "lockedDollars": 339.28,
+        "unrealizedPnl": -2.04,
         "settledCount": 5,
         "wins": 2,
         "losses": 3,
@@ -3011,7 +3044,7 @@
         "category": "NFL",
         "openCount": 8,
         "lockedDollars": 324.21,
-        "unrealizedPnl": -1.73,
+        "unrealizedPnl": -2.21,
         "settledCount": 6,
         "wins": 2,
         "losses": 3,
@@ -3036,8 +3069,18 @@
         "wins": 0,
         "losses": 1,
         "realizedPnl": -24.84
+      },
+      {
+        "category": "SOCCER",
+        "openCount": 1,
+        "lockedDollars": 29.92,
+        "unrealizedPnl": 0.0,
+        "settledCount": 0,
+        "wins": 0,
+        "losses": 0,
+        "realizedPnl": 0.0
       }
     ],
-    "updatedAt": "2026-12-06T10:59:45.850260+00:00"
+    "updatedAt": "2026-12-06T11:39:23.953653+00:00"
   }
 }
