@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T14:56:17.501544+00:00",
+  "updatedAt": "2026-12-06T15:12:24.944306+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -576,7 +576,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 88528.79,
+        "staked": 88732.97,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -1243,9 +1243,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 4,
-      "totalStake": 88528.7944,
+      "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43874216390548737,
+      "curPrice": 0.4386244453909271,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1259,8 +1259,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44305.6813,
-          "avgPrice": 0.42989999999999995,
+          "netCost": 44316.2322,
+          "avgPrice": 0.4299,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
@@ -1277,8 +1277,8 @@
         },
         {
           "name": "AnonymousUsername",
-          "netCost": 2445.5645999999997,
-          "avgPrice": 0.40831144374595546,
+          "netCost": 2639.1934,
+          "avgPrice": 0.40621099110053843,
           "pickLabel": "Jaguars (+2.5)"
         }
       ],
@@ -1300,8 +1300,8 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4435,
-      "clvCents": 0.3,
+      "closingProb": 0.4433,
+      "clvCents": 0.2,
       "countsTowardRecord": true,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
@@ -1518,9 +1518,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 4,
-      "totalStake": 88528.7944,
+      "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43874216390548737,
+      "curPrice": 0.4386244453909271,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1534,8 +1534,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44305.6813,
-          "avgPrice": 0.42989999999999995,
+          "netCost": 44316.2322,
+          "avgPrice": 0.4299,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
@@ -1552,8 +1552,8 @@
         },
         {
           "name": "AnonymousUsername",
-          "netCost": 2445.5645999999997,
-          "avgPrice": 0.40831144374595546,
+          "netCost": 2639.1934,
+          "avgPrice": 0.40621099110053843,
           "pickLabel": "Jaguars (+2.5)"
         }
       ],
@@ -1575,8 +1575,8 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4435,
-      "clvCents": 0.3,
+      "closingProb": 0.4433,
+      "clvCents": 0.2,
       "countsTowardRecord": true,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
