@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T03:32:07.352774+00:00",
+  "updatedAt": "2026-12-06T03:33:13.383914+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -108,24 +108,24 @@
     }
   },
   "liveOverall": {
-    "wins": 2,
+    "wins": 3,
     "losses": 3,
-    "pending": 1,
+    "pending": 0,
     "total": 6,
-    "winRatePct": 40.0,
-    "units": -3.84,
+    "winRatePct": 50.0,
+    "units": -2.16,
     "unitSizeDollars": 10.0,
-    "dollarPnl": -38.4
+    "dollarPnl": -21.6
   },
   "liveBySport": {
     "NBA": {
-      "wins": 2,
+      "wins": 3,
       "losses": 2,
-      "pending": 1,
+      "pending": 0,
       "total": 5,
-      "units": -1.84,
+      "units": -0.16,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -18.4
+      "dollarPnl": -1.6
     },
     "NFL": {
       "wins": 0,
@@ -137,78 +137,7 @@
       "dollarPnl": -20.0
     }
   },
-  "activeLivePicks": [
-    {
-      "signalKey": "nba-bos-det-2026-12-05::LIVE_TEAM::Celtics",
-      "sport": "NBA",
-      "eventSlug": "nba-bos-det-2026-12-05",
-      "eventTitle": "Celtics vs. Pistons",
-      "family": "LIVE_TEAM",
-      "side": "Celtics",
-      "pickLabel": "Celtics ML",
-      "primaryTitle": "Celtics vs. Pistons",
-      "tier": 0,
-      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
-      "nAligned": 2,
-      "totalStake": 95512.76,
-      "avgEntry": 0.6126,
-      "curPrice": 0.965,
-      "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 12/5 - 7:30 PM EST (DET 0, BOS 0)",
-      "gameStartUtc": "2026-12-06T00:30:00Z",
-      "gameDateEt": "2026-12-05",
-      "alignedNames": [
-        "CUTJALENHURTS",
-        "Multicoloured-Serf"
-      ],
-      "whaleDetails": [
-        {
-          "name": "CUTJALENHURTS",
-          "netCost": 85207.760304,
-          "avgPrice": 0.6129211623306889,
-          "pickLabel": "Celtics ML"
-        },
-        {
-          "name": "Multicoloured-Serf",
-          "netCost": 10304.9984,
-          "avgPrice": 0.61,
-          "pickLabel": "Celtics ML"
-        }
-      ],
-      "exitWarned": false,
-      "isLivePlay": true,
-      "liveClock": "4:13 - 2nd",
-      "liveScore": "DET 47, BOS 39",
-      "isIntermission": false,
-      "minsAfterStart": 7.4,
-      "alertedAt": "2026-12-06T00:37:25.612964+00:00",
-      "fanduelOdds": "-179",
-      "fanduelOddsInt": -179,
-      "bestBook": "Live Line",
-      "bestBookOdds": "-179",
-      "polyOdds": "-160",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 0.0,
-      "recommendedUnits": 3.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "countsTowardRecord": false,
-      "recommendedDollars": 30.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
-      "maxBuyProb": 0.6576,
-      "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": true,
-      "clvCents": 35.2,
-      "clvFavor": true,
-      "ticketAction": "STRONG_KEEP_CLV",
-      "ticketVerdictLabel": "\u26a1 +35.2\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
-      "clvBadge": "\u26a1 +35.2\u00a2 CLV (61\u00a2 \u2192 96\u00a2)",
-      "ticketGuidance": "Best Spot to Keep Your Ticket (+35.2\u00a2 CLV): Market steamed heavily in our favor (61\u00a2 \u2192 96\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price.",
-      "shortReason": "Locked at alert price ($96k sharp flow) before market steamed past playable cutoff."
-    }
-  ],
+  "activeLivePicks": [],
   "livePicks": [
     {
       "signalKey": "nba-bos-det-2026-12-05::LIVE_TEAM::Celtics",
@@ -249,8 +178,8 @@
       ],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "4:13 - 2nd",
-      "liveScore": "DET 47, BOS 39",
+      "liveClock": "9:09 - 4th",
+      "liveScore": "DET 85, BOS 98",
       "isIntermission": false,
       "minsAfterStart": 7.4,
       "alertedAt": "2026-12-06T00:37:25.612964+00:00",
@@ -262,23 +191,18 @@
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 3.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 1.68,
       "countsTowardRecord": false,
+      "polyUnitsPnl": 1.89,
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
+      "dollarPnl": 16.8,
       "maxBuyProb": 0.6576,
       "playableUpTo": "Playable to -250 (71\u00a2)",
-      "lineMoved": true,
-      "clvCents": 35.2,
-      "clvFavor": true,
-      "ticketAction": "STRONG_KEEP_CLV",
-      "ticketVerdictLabel": "\u26a1 +35.2\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
-      "clvBadge": "\u26a1 +35.2\u00a2 CLV (61\u00a2 \u2192 96\u00a2)",
-      "ticketGuidance": "Best Spot to Keep Your Ticket (+35.2\u00a2 CLV): Market steamed heavily in our favor (61\u00a2 \u2192 96\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price.",
-      "shortReason": "Locked at alert price ($96k sharp flow) before market steamed past playable cutoff."
+      "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($96k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
       "signalKey": "nba-sas-dal-2026-12-04::LIVE_TEAM::Spurs",
