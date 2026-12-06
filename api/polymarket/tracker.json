@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T15:35:35.565730+00:00",
+  "updatedAt": "2026-12-06T15:59:36.416362+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -29,9 +29,9 @@
   },
   "clvStats": {
     "trackedCount": 44,
-    "beatOrHeldCount": 37,
-    "beatOrHeldPct": 84.1,
-    "avgClvCents": 0.84
+    "beatOrHeldCount": 36,
+    "beatOrHeldPct": 81.8,
+    "avgClvCents": 0.83
   },
   "summary": {
     "NFL": {
@@ -528,58 +528,18 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
-    "SOCCER": {
-      "CA Osasuna": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 2.46,
-        "dollarPnl": 24.6,
-        "staked": 221484.27,
-        "winRate": 100.0,
-        "picks": [
-          "CA Osasuna 3-Way ML (W)"
-        ]
-      },
-      "Nottingham Forest FC": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.64,
-        "dollarPnl": -6.4,
-        "staked": 227349.73,
-        "winRate": 50.0,
-        "picks": [
-          "Nottingham Forest FC 3-Way ML (L)",
-          "Nottingham Forest FC 3-Way ML (W)"
-        ]
-      },
-      "SOCCER Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.86,
-        "dollarPnl": -18.6,
-        "staked": 387744.72,
-        "winRate": 66.7,
-        "picks": [
-          "Double Chance: Leeds United FC or Tie (L)",
-          "Double Chance: Nottingham Forest FC or Tie (W)",
-          "Double Chance: CF Am\u00e9rica or Tie (W)"
-        ]
-      }
-    },
     "NFL": {
-      "Jaguars": {
-        "wins": 0,
+      "Broncos": {
+        "wins": 1,
         "losses": 0,
         "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
-        "staked": 88732.97,
-        "winRate": 0.0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
+        "staked": 31100.79,
+        "winRate": 100.0,
         "picks": [
-          "Jaguars (+2.5) (OPEN)"
+          "Broncos (-17.5) (OPEN)",
+          "Broncos ML (W)"
         ]
       },
       "Browns": {
@@ -717,17 +677,46 @@
         "picks": [
           "Patriots ML (W)"
         ]
-      },
-      "Broncos": {
+      }
+    },
+    "SOCCER": {
+      "CA Osasuna": {
         "wins": 1,
         "losses": 0,
         "pending": 0,
-        "units": 0.95,
-        "dollarPnl": 9.5,
-        "staked": 12717.07,
+        "units": 2.46,
+        "dollarPnl": 24.6,
+        "staked": 221484.27,
         "winRate": 100.0,
         "picks": [
-          "Broncos ML (W)"
+          "CA Osasuna 3-Way ML (W)"
+        ]
+      },
+      "Nottingham Forest FC": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.64,
+        "dollarPnl": -6.4,
+        "staked": 227349.73,
+        "winRate": 50.0,
+        "picks": [
+          "Nottingham Forest FC 3-Way ML (L)",
+          "Nottingham Forest FC 3-Way ML (W)"
+        ]
+      },
+      "SOCCER Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.86,
+        "dollarPnl": -18.6,
+        "staked": 387744.72,
+        "winRate": 66.7,
+        "picks": [
+          "Double Chance: Leeds United FC or Tie (L)",
+          "Double Chance: Nottingham Forest FC or Tie (W)",
+          "Double Chance: CF Am\u00e9rica or Tie (W)"
         ]
       }
     },
@@ -1180,6 +1169,85 @@
   },
   "activePicks": [
     {
+      "signalKey": "nfl-mia-den-2026-12-06::TEAM::Broncos",
+      "sport": "NFL",
+      "eventSlug": "nfl-mia-den-2026-12-06",
+      "eventTitle": "Dolphins vs. Broncos",
+      "family": "TEAM",
+      "side": "Broncos",
+      "pickLabel": "Broncos (-17.5)",
+      "primaryTitle": "Spread: Broncos (-17.5)",
+      "tier": 0,
+      "tierLabel": "2 Top NFL Sharps Aligned (90% Conviction)",
+      "nAligned": 3,
+      "totalStake": 18383.7225,
+      "avgEntry": 0.49374154509512425,
+      "curPrice": 0.49033497717886027,
+      "convictionPct": 90.5,
+      "startEt": "4:05 PM ET",
+      "gameStartUtc": "2026-12-06T21:05:00Z",
+      "gameDateEt": "2026-12-06",
+      "alignedNames": [
+        "primm",
+        "keeptheblueflagflyinghigh",
+        "NFL Pick Model"
+      ],
+      "whaleDetails": [
+        {
+          "name": "primm",
+          "netCost": 15638.2384,
+          "avgPrice": 0.4979272200607966,
+          "pickLabel": "Broncos (-17.5)"
+        },
+        {
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 2745.4841,
+          "avgPrice": 0.4699,
+          "pickLabel": "Broncos (-17.5)"
+        },
+        {
+          "name": "NFL Pick Model",
+          "netCost": 0.0,
+          "avgPrice": 0.52,
+          "pickLabel": "Denver Broncos -16.5"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": false,
+      "liveClock": "",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": null,
+      "alertedAt": "2026-12-06T15:59:05.434670+00:00",
+      "fanduelOdds": "-120",
+      "fanduelOddsInt": -120,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+100",
+      "polyOdds": "+104",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 1.0,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5387,
+      "playableUpTo": "Playable to -17.5 (-126 / 54\u00a2)",
+      "lineMoved": false,
+      "clvCents": -0.3,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "3 tracked sharp accounts ($18k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
+    }
+  ],
+  "activeExitWarnings": [
+    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -1193,7 +1261,7 @@
       "nAligned": 4,
       "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4386244453909271,
+      "curPrice": 0.4174,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1230,7 +1298,7 @@
           "pickLabel": "Jaguars (+2.5)"
         }
       ],
-      "exitWarned": false,
+      "exitWarned": true,
       "isLivePlay": false,
       "liveClock": "",
       "liveScore": "",
@@ -1248,9 +1316,10 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4433,
-      "clvCents": 0.2,
-      "countsTowardRecord": true,
+      "closingProb": 0.4174,
+      "clvCents": -1.9,
+      "countsTowardRecord": false,
+      "polyUnitsPnl": 0.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
@@ -1258,16 +1327,27 @@
       "playableUpTo": "Playable to +2.5 (+101 / 48\u00a2)",
       "lineMoved": false,
       "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "shortReason": "4 tracked sharp accounts ($89k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow."
+      "ticketAction": "EXIT_NOW",
+      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 Pre-Game Scratch (0u)",
+      "clvBadge": "\u26a0\ufe0f -1.9\u00a2 vs Entry (44\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Thesis Invalidated: Pre-game sharp flow reversed (44\u00a2 \u2192 42\u00a2). Haven't bet yet? Do NOT enter (0u scratch). Already on sportsbook? Cash out if offered \u226590% of stake or hedge opposite side.",
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     }
   ],
-  "activeExitWarnings": [],
-  "exitedPreGameCount": 11,
+  "exitedPreGameCount": 12,
   "exitedPreGameLog": [
+    {
+      "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
+      "sport": "NFL",
+      "eventSlug": "nfl-jax-chi-2026-12-06",
+      "eventTitle": "Jaguars vs. Bears",
+      "pickLabel": "Jaguars (+2.5)",
+      "startEt": "1:00 PM ET",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "alertedAt": "2026-12-06T05:37:14.848672+00:00",
+      "status": "PENDING"
+    },
     {
       "signalKey": "epl-mun-cov-2026-12-05::DOUBLE_CHANCE::Not Manchester United FC",
       "sport": "SOCCER",
@@ -1403,6 +1483,83 @@
   ],
   "picks": [
     {
+      "signalKey": "nfl-mia-den-2026-12-06::TEAM::Broncos",
+      "sport": "NFL",
+      "eventSlug": "nfl-mia-den-2026-12-06",
+      "eventTitle": "Dolphins vs. Broncos",
+      "family": "TEAM",
+      "side": "Broncos",
+      "pickLabel": "Broncos (-17.5)",
+      "primaryTitle": "Spread: Broncos (-17.5)",
+      "tier": 0,
+      "tierLabel": "2 Top NFL Sharps Aligned (90% Conviction)",
+      "nAligned": 3,
+      "totalStake": 18383.7225,
+      "avgEntry": 0.49374154509512425,
+      "curPrice": 0.49033497717886027,
+      "convictionPct": 90.5,
+      "startEt": "4:05 PM ET",
+      "gameStartUtc": "2026-12-06T21:05:00Z",
+      "gameDateEt": "2026-12-06",
+      "alignedNames": [
+        "primm",
+        "keeptheblueflagflyinghigh",
+        "NFL Pick Model"
+      ],
+      "whaleDetails": [
+        {
+          "name": "primm",
+          "netCost": 15638.2384,
+          "avgPrice": 0.4979272200607966,
+          "pickLabel": "Broncos (-17.5)"
+        },
+        {
+          "name": "keeptheblueflagflyinghigh",
+          "netCost": 2745.4841,
+          "avgPrice": 0.4699,
+          "pickLabel": "Broncos (-17.5)"
+        },
+        {
+          "name": "NFL Pick Model",
+          "netCost": 0.0,
+          "avgPrice": 0.52,
+          "pickLabel": "Denver Broncos -16.5"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": false,
+      "liveClock": "",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": null,
+      "alertedAt": "2026-12-06T15:59:05.434670+00:00",
+      "fanduelOdds": "-120",
+      "fanduelOddsInt": -120,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+100",
+      "polyOdds": "+104",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 1.0,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5387,
+      "playableUpTo": "Playable to -17.5 (-126 / 54\u00a2)",
+      "lineMoved": false,
+      "clvCents": -0.3,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "3 tracked sharp accounts ($18k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow."
+    },
+    {
       "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
       "sport": "SOCCER",
       "eventSlug": "lal-osa-elc-2026-12-06",
@@ -1462,7 +1619,7 @@
       "nAligned": 4,
       "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4386244453909271,
+      "curPrice": 0.4174,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1499,7 +1656,7 @@
           "pickLabel": "Jaguars (+2.5)"
         }
       ],
-      "exitWarned": false,
+      "exitWarned": true,
       "isLivePlay": false,
       "liveClock": "",
       "liveScore": "",
@@ -1517,9 +1674,10 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4433,
-      "clvCents": 0.2,
-      "countsTowardRecord": true,
+      "closingProb": 0.4174,
+      "clvCents": -1.9,
+      "countsTowardRecord": false,
+      "polyUnitsPnl": 0.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
@@ -1527,11 +1685,11 @@
       "playableUpTo": "Playable to +2.5 (+101 / 48\u00a2)",
       "lineMoved": false,
       "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "shortReason": "4 tracked sharp accounts ($89k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow."
+      "ticketAction": "EXIT_NOW",
+      "ticketVerdictLabel": "\ud83d\udea8 EXIT POSITION NOW \u00b7 Pre-Game Scratch (0u)",
+      "clvBadge": "\u26a0\ufe0f -1.9\u00a2 vs Entry (44\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Thesis Invalidated: Pre-game sharp flow reversed (44\u00a2 \u2192 42\u00a2). Haven't bet yet? Do NOT enter (0u scratch). Already on sportsbook? Cash out if offered \u226590% of stake or hedge opposite side.",
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start."
     },
     {
       "signalKey": "epl-mun-cov-2026-12-05::DOUBLE_CHANCE::Not Manchester United FC",
@@ -7347,9 +7505,9 @@
   "modelVsWhales": {
     "unitSizeDollars": 10.0,
     "aligned": {
-      "games": 3,
+      "games": 4,
       "settledGames": 3,
-      "openGames": 0,
+      "openGames": 1,
       "model": {
         "wins": 2,
         "losses": 1,
@@ -7397,6 +7555,19 @@
       }
     },
     "matchups": [
+      {
+        "date": "2026-12-06",
+        "game": "Miami Dolphins at Denver Broncos",
+        "family": "TEAM",
+        "relation": "ALIGNED",
+        "status": "OPEN",
+        "modelPick": "Denver Broncos -16.5",
+        "modelResult": "OPEN",
+        "modelUnits": 0.0,
+        "whalePick": "Broncos (-17.5)",
+        "whaleResult": "OPEN",
+        "whaleUnits": 0.0
+      },
       {
         "date": "2026-11-26",
         "game": "Green Bay Packers at Los Angeles Rams",
