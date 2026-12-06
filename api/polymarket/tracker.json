@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T04:55:37.684801+00:00",
+  "updatedAt": "2026-12-06T05:38:03.771774+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,24 +21,24 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 0,
-    "total": 65,
+    "pending": 1,
+    "total": 66,
     "units": 4.33,
     "unitSizeDollars": 10.0,
     "dollarPnl": 43.3
   },
   "clvStats": {
-    "trackedCount": 42,
-    "beatOrHeldCount": 35,
-    "beatOrHeldPct": 83.3,
-    "avgClvCents": 0.87
+    "trackedCount": 43,
+    "beatOrHeldCount": 36,
+    "beatOrHeldPct": 83.7,
+    "avgClvCents": 0.85
   },
   "summary": {
     "NFL": {
       "wins": 13,
       "losses": 3,
-      "pending": 0,
-      "total": 16,
+      "pending": 1,
+      "total": 17,
       "units": 6.15,
       "unitSizeDollars": 10.0,
       "dollarPnl": 61.5
@@ -528,6 +528,168 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
+    "NFL": {
+      "Jaguars": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 85847.82,
+        "winRate": 0.0,
+        "picks": [
+          "Jaguars (+2.5) (OPEN)"
+        ]
+      },
+      "Browns": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.29,
+        "dollarPnl": -2.9,
+        "staked": 632418.56,
+        "winRate": 50.0,
+        "picks": [
+          "Browns (-3.5) (L)",
+          "Browns (+3.5) (W)"
+        ]
+      },
+      "Rams": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.72,
+        "dollarPnl": 7.2,
+        "staked": 209099.35,
+        "winRate": 100.0,
+        "picks": [
+          "Rams ML (W)"
+        ]
+      },
+      "NFL Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.82,
+        "dollarPnl": 8.2,
+        "staked": 140603.06,
+        "winRate": 66.7,
+        "picks": [
+          "Under 54.5 (W)",
+          "Under 44.5 (L)",
+          "Over 46.5 (W)"
+        ]
+      },
+      "49ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.91,
+        "dollarPnl": 9.1,
+        "staked": 125505.59,
+        "winRate": 100.0,
+        "picks": [
+          "49ers (-3.5) (W)"
+        ]
+      },
+      "Ravens": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -10.0,
+        "staked": 39883.07,
+        "winRate": 0.0,
+        "picks": [
+          "Ravens ML (L)"
+        ]
+      },
+      "Bengals": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.67,
+        "dollarPnl": 6.7,
+        "staked": 144397.17,
+        "winRate": 100.0,
+        "picks": [
+          "Bengals (-3.5) (W)"
+        ]
+      },
+      "Colts": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.61,
+        "dollarPnl": 6.1,
+        "staked": 186429.06,
+        "winRate": 100.0,
+        "picks": [
+          "Colts ML (W)"
+        ]
+      },
+      "Chiefs": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.53,
+        "dollarPnl": 5.3,
+        "staked": 272998.72,
+        "winRate": 100.0,
+        "picks": [
+          "Chiefs ML (W)"
+        ]
+      },
+      "Bears": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.61,
+        "dollarPnl": 16.1,
+        "staked": 283929.15,
+        "winRate": 100.0,
+        "picks": [
+          "Bears ML (W)",
+          "Bears (+2.5) (W)"
+        ]
+      },
+      "Commanders": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.36,
+        "dollarPnl": 3.6,
+        "staked": 257214.63,
+        "winRate": 100.0,
+        "picks": [
+          "Commanders ML (W)"
+        ]
+      },
+      "Patriots": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.26,
+        "dollarPnl": 2.6,
+        "staked": 84420.66,
+        "winRate": 100.0,
+        "picks": [
+          "Patriots ML (W)"
+        ]
+      },
+      "Broncos": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.95,
+        "dollarPnl": 9.5,
+        "staked": 12717.07,
+        "winRate": 100.0,
+        "picks": [
+          "Broncos ML (W)"
+        ]
+      }
+    },
     "NHL": {
       "Senators": {
         "wins": 1,
@@ -833,156 +995,6 @@
         ]
       }
     },
-    "NFL": {
-      "Browns": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.29,
-        "dollarPnl": -2.9,
-        "staked": 632418.56,
-        "winRate": 50.0,
-        "picks": [
-          "Browns (-3.5) (L)",
-          "Browns (+3.5) (W)"
-        ]
-      },
-      "Rams": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.72,
-        "dollarPnl": 7.2,
-        "staked": 209099.35,
-        "winRate": 100.0,
-        "picks": [
-          "Rams ML (W)"
-        ]
-      },
-      "NFL Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.82,
-        "dollarPnl": 8.2,
-        "staked": 140603.06,
-        "winRate": 66.7,
-        "picks": [
-          "Under 54.5 (W)",
-          "Under 44.5 (L)",
-          "Over 46.5 (W)"
-        ]
-      },
-      "49ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.91,
-        "dollarPnl": 9.1,
-        "staked": 125505.59,
-        "winRate": 100.0,
-        "picks": [
-          "49ers (-3.5) (W)"
-        ]
-      },
-      "Ravens": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -10.0,
-        "staked": 39883.07,
-        "winRate": 0.0,
-        "picks": [
-          "Ravens ML (L)"
-        ]
-      },
-      "Bengals": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.67,
-        "dollarPnl": 6.7,
-        "staked": 144397.17,
-        "winRate": 100.0,
-        "picks": [
-          "Bengals (-3.5) (W)"
-        ]
-      },
-      "Colts": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.61,
-        "dollarPnl": 6.1,
-        "staked": 186429.06,
-        "winRate": 100.0,
-        "picks": [
-          "Colts ML (W)"
-        ]
-      },
-      "Chiefs": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.53,
-        "dollarPnl": 5.3,
-        "staked": 272998.72,
-        "winRate": 100.0,
-        "picks": [
-          "Chiefs ML (W)"
-        ]
-      },
-      "Bears": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.61,
-        "dollarPnl": 16.1,
-        "staked": 283929.15,
-        "winRate": 100.0,
-        "picks": [
-          "Bears ML (W)",
-          "Bears (+2.5) (W)"
-        ]
-      },
-      "Commanders": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.36,
-        "dollarPnl": 3.6,
-        "staked": 257214.63,
-        "winRate": 100.0,
-        "picks": [
-          "Commanders ML (W)"
-        ]
-      },
-      "Patriots": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.26,
-        "dollarPnl": 2.6,
-        "staked": 84420.66,
-        "winRate": 100.0,
-        "picks": [
-          "Patriots ML (W)"
-        ]
-      },
-      "Broncos": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.95,
-        "dollarPnl": 9.5,
-        "staked": 12717.07,
-        "winRate": 100.0,
-        "picks": [
-          "Broncos ML (W)"
-        ]
-      }
-    },
     "CFB": {
       "Utah State": {
         "wins": 1,
@@ -1154,7 +1166,85 @@
       }
     }
   },
-  "activePicks": [],
+  "activePicks": [
+    {
+      "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
+      "sport": "NFL",
+      "eventSlug": "nfl-jax-chi-2026-12-06",
+      "eventTitle": "Jaguars vs. Bears",
+      "family": "TEAM",
+      "side": "Jaguars",
+      "pickLabel": "Jaguars (+2.5)",
+      "primaryTitle": "Spread: Bears (-2.5)",
+      "tier": 0,
+      "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
+      "nAligned": 3,
+      "totalStake": 85847.8235,
+      "avgEntry": 0.43618080475226023,
+      "curPrice": 0.43948948468681914,
+      "convictionPct": 89.0,
+      "startEt": "1:00 PM ET",
+      "gameStartUtc": "2026-12-06T18:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "alignedNames": [
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "bands1",
+        "CUTJALENHURTS"
+      ],
+      "whaleDetails": [
+        {
+          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+          "netCost": 44070.275,
+          "avgPrice": 0.4299,
+          "pickLabel": "Jaguars (+2.5)"
+        },
+        {
+          "name": "bands1",
+          "netCost": 35327.5485,
+          "avgPrice": 0.4451444321974393,
+          "pickLabel": "Jaguars (+2.5)"
+        },
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 6450.0,
+          "avgPrice": 0.43,
+          "pickLabel": "Jaguars (+2.5)"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": false,
+      "liveClock": "",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": null,
+      "alertedAt": "2026-12-06T05:37:14.848672+00:00",
+      "fanduelOdds": "-106",
+      "fanduelOddsInt": -106,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-105",
+      "polyOdds": "+128",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 7.3,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.4812,
+      "playableUpTo": "Playable to +2.5 (+101 / 48\u00a2)",
+      "lineMoved": false,
+      "clvCents": 0.3,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "3 tracked sharp accounts ($86k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow."
+    }
+  ],
   "activeExitWarnings": [],
   "exitedPreGameCount": 11,
   "exitedPreGameLog": [
@@ -1292,6 +1382,83 @@
     }
   ],
   "picks": [
+    {
+      "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
+      "sport": "NFL",
+      "eventSlug": "nfl-jax-chi-2026-12-06",
+      "eventTitle": "Jaguars vs. Bears",
+      "family": "TEAM",
+      "side": "Jaguars",
+      "pickLabel": "Jaguars (+2.5)",
+      "primaryTitle": "Spread: Bears (-2.5)",
+      "tier": 0,
+      "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
+      "nAligned": 3,
+      "totalStake": 85847.8235,
+      "avgEntry": 0.43618080475226023,
+      "curPrice": 0.43948948468681914,
+      "convictionPct": 89.0,
+      "startEt": "1:00 PM ET",
+      "gameStartUtc": "2026-12-06T18:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "alignedNames": [
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "bands1",
+        "CUTJALENHURTS"
+      ],
+      "whaleDetails": [
+        {
+          "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+          "netCost": 44070.275,
+          "avgPrice": 0.4299,
+          "pickLabel": "Jaguars (+2.5)"
+        },
+        {
+          "name": "bands1",
+          "netCost": 35327.5485,
+          "avgPrice": 0.4451444321974393,
+          "pickLabel": "Jaguars (+2.5)"
+        },
+        {
+          "name": "CUTJALENHURTS",
+          "netCost": 6450.0,
+          "avgPrice": 0.43,
+          "pickLabel": "Jaguars (+2.5)"
+        }
+      ],
+      "exitWarned": false,
+      "isLivePlay": false,
+      "liveClock": "",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": null,
+      "alertedAt": "2026-12-06T05:37:14.848672+00:00",
+      "fanduelOdds": "-106",
+      "fanduelOddsInt": -106,
+      "bestBook": "DraftKings",
+      "bestBookOdds": "-105",
+      "polyOdds": "+128",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 7.3,
+      "recommendedUnits": 1.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 10.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.4812,
+      "playableUpTo": "Playable to +2.5 (+101 / 48\u00a2)",
+      "lineMoved": false,
+      "clvCents": 0.3,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "3 tracked sharp accounts ($86k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow."
+    },
     {
       "signalKey": "epl-mun-cov-2026-12-05::DOUBLE_CHANCE::Not Manchester United FC",
       "sport": "SOCCER",
