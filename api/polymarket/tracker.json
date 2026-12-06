@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T15:28:16.200585+00:00",
+  "updatedAt": "2026-12-06T15:35:35.565730+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,13 +19,13 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 40,
+    "wins": 41,
     "losses": 25,
-    "pending": 2,
+    "pending": 1,
     "total": 67,
-    "units": 4.33,
+    "units": 6.79,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 43.3
+    "dollarPnl": 67.9
   },
   "clvStats": {
     "trackedCount": 44,
@@ -89,13 +89,13 @@
       "dollarPnl": 0.0
     },
     "SOCCER": {
-      "wins": 3,
+      "wins": 4,
       "losses": 2,
-      "pending": 1,
+      "pending": 0,
       "total": 6,
-      "units": -2.5,
+      "units": -0.04,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -25.0
+      "dollarPnl": -0.4
     },
     "TENNIS": {
       "wins": 0,
@@ -530,15 +530,15 @@
   "teams": {
     "SOCCER": {
       "CA Osasuna": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
-        "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
+        "pending": 0,
+        "units": 2.46,
+        "dollarPnl": 24.6,
         "staked": 221484.27,
-        "winRate": 0.0,
+        "winRate": 100.0,
         "picks": [
-          "CA Osasuna 3-Way ML (OPEN)"
+          "CA Osasuna 3-Way ML (W)"
         ]
       },
       "Nottingham Forest FC": {
@@ -1180,58 +1180,6 @@
   },
   "activePicks": [
     {
-      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
-      "sport": "SOCCER",
-      "eventSlug": "lal-osa-elc-2026-12-06",
-      "eventTitle": "CA Osasuna vs. Elche CF",
-      "family": "TEAM",
-      "side": "CA Osasuna",
-      "pickLabel": "CA Osasuna 3-Way ML",
-      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
-      "tier": 0,
-      "tierLabel": "Multi-Sharp Alignment",
-      "recommendedUnits": 3.0,
-      "recommendedDollars": 30.0,
-      "nAligned": 2,
-      "totalStake": 221484.27,
-      "avgEntry": 0.5299,
-      "curPrice": 0.535,
-      "fanduelOdds": "-122",
-      "bestBook": null,
-      "bestBookOdds": null,
-      "polyOdds": "-111",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 2.5,
-      "polyUnitsPnl": null,
-      "convictionPct": 82.0,
-      "startEt": "8:00 AM ET",
-      "alignedNames": [
-        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-        "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186"
-      ],
-      "exitWarned": false,
-      "countsTowardRecord": true,
-      "gameStartUtc": "2026-12-06T13:00:00Z",
-      "gameDateEt": "2026-12-06",
-      "kickoff": "2026-12-06T13:00:00Z",
-      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
-      "maxBuyProb": 0.5749,
-      "playableUpTo": "Playable to -147 (57\u00a2)",
-      "lineMoved": false,
-      "clvCents": 0.5,
-      "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow."
-    },
-    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -1477,7 +1425,7 @@
       "polyOdds": "-111",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 2.5,
-      "polyUnitsPnl": null,
+      "polyUnitsPnl": 2.67,
       "convictionPct": 82.0,
       "startEt": "8:00 AM ET",
       "alignedNames": [
@@ -1490,20 +1438,14 @@
       "gameDateEt": "2026-12-06",
       "kickoff": "2026-12-06T13:00:00Z",
       "alertedAt": "2026-12-06T12:29:42.458381+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 2.46,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
+      "dollarPnl": 24.6,
       "maxBuyProb": 0.5749,
       "playableUpTo": "Playable to -147 (57\u00a2)",
       "lineMoved": false,
-      "clvCents": 0.5,
-      "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
       "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow."
     },
     {
@@ -5651,7 +5593,7 @@
     },
     {
       "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-      "wins": 14,
+      "wins": 15,
       "losses": 4,
       "NFL_w": 5,
       "NFL_l": 1,
@@ -5665,14 +5607,14 @@
       "NCAAB_l": 0,
       "staked": 739723.71,
       "dollarPnl": 18286.18,
-      "units": 7.02,
+      "units": 9.48,
       "UFC_w": 0,
       "UFC_l": 0,
-      "SOCCER_w": 3,
+      "SOCCER_w": 4,
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 70.2
+      "unitDollarPnl": 94.8
     },
     {
       "name": "primm",
@@ -6000,6 +5942,31 @@
       "unitDollarPnl": -10.0
     },
     {
+      "name": "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186",
+      "wins": 2,
+      "losses": 1,
+      "NFL_w": 1,
+      "NFL_l": 0,
+      "NBA_w": 0,
+      "NBA_l": 0,
+      "NHL_w": 0,
+      "NHL_l": 0,
+      "CFB_w": 0,
+      "CFB_l": 1,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "staked": 1692.63,
+      "dollarPnl": 911.82,
+      "units": 2.07,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 1,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": 20.7
+    },
+    {
       "name": "purplegatto",
       "wins": 1,
       "losses": 0,
@@ -6198,31 +6165,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 11.3
-    },
-    {
-      "name": "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186",
-      "wins": 1,
-      "losses": 1,
-      "NFL_w": 1,
-      "NFL_l": 0,
-      "NBA_w": 0,
-      "NBA_l": 0,
-      "NHL_w": 0,
-      "NHL_l": 0,
-      "CFB_w": 0,
-      "CFB_l": 1,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "staked": 1692.63,
-      "dollarPnl": 911.82,
-      "units": -0.39,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": -3.9
     },
     {
       "name": "takeormake",
