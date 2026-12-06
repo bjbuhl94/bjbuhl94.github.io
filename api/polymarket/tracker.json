@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-06T12:37:58.197299+00:00",
+  "updatedAt": "2026-12-06T12:44:45.588007+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,17 +21,17 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 1,
-    "total": 66,
+    "pending": 2,
+    "total": 67,
     "units": 4.33,
     "unitSizeDollars": 10.0,
     "dollarPnl": 43.3
   },
   "clvStats": {
-    "trackedCount": 43,
-    "beatOrHeldCount": 36,
-    "beatOrHeldPct": 83.7,
-    "avgClvCents": 0.85
+    "trackedCount": 44,
+    "beatOrHeldCount": 37,
+    "beatOrHeldPct": 84.1,
+    "avgClvCents": 0.84
   },
   "summary": {
     "NFL": {
@@ -91,8 +91,8 @@
     "SOCCER": {
       "wins": 3,
       "losses": 2,
-      "pending": 0,
-      "total": 5,
+      "pending": 1,
+      "total": 6,
       "units": -2.5,
       "unitSizeDollars": 10.0,
       "dollarPnl": -25.0
@@ -528,6 +528,47 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
+    "SOCCER": {
+      "CA Osasuna": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 221484.27,
+        "winRate": 0.0,
+        "picks": [
+          "CA Osasuna 3-Way ML (OPEN)"
+        ]
+      },
+      "Nottingham Forest FC": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.64,
+        "dollarPnl": -6.4,
+        "staked": 227349.73,
+        "winRate": 50.0,
+        "picks": [
+          "Nottingham Forest FC 3-Way ML (L)",
+          "Nottingham Forest FC 3-Way ML (W)"
+        ]
+      },
+      "SOCCER Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.86,
+        "dollarPnl": -18.6,
+        "staked": 387744.72,
+        "winRate": 66.7,
+        "picks": [
+          "Double Chance: Leeds United FC or Tie (L)",
+          "Double Chance: Nottingham Forest FC or Tie (W)",
+          "Double Chance: CF Am\u00e9rica or Tie (W)"
+        ]
+      }
+    },
     "NFL": {
       "Jaguars": {
         "wins": 0,
@@ -535,7 +576,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 85853.61,
+        "staked": 85969.48,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -788,35 +829,6 @@
         "winRate": 100.0,
         "picks": [
           "Kraken ML (W)"
-        ]
-      }
-    },
-    "SOCCER": {
-      "Nottingham Forest FC": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.64,
-        "dollarPnl": -6.4,
-        "staked": 227349.73,
-        "winRate": 50.0,
-        "picks": [
-          "Nottingham Forest FC 3-Way ML (L)",
-          "Nottingham Forest FC 3-Way ML (W)"
-        ]
-      },
-      "SOCCER Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.86,
-        "dollarPnl": -18.6,
-        "staked": 387744.72,
-        "winRate": 66.7,
-        "picks": [
-          "Double Chance: Leeds United FC or Tie (L)",
-          "Double Chance: Nottingham Forest FC or Tie (W)",
-          "Double Chance: CF Am\u00e9rica or Tie (W)"
         ]
       }
     },
@@ -1168,6 +1180,58 @@
   },
   "activePicks": [
     {
+      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
+      "sport": "SOCCER",
+      "eventSlug": "lal-osa-elc-2026-12-06",
+      "eventTitle": "CA Osasuna vs. Elche CF",
+      "family": "TEAM",
+      "side": "CA Osasuna",
+      "pickLabel": "CA Osasuna 3-Way ML",
+      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 30.0,
+      "nAligned": 2,
+      "totalStake": 221484.27,
+      "avgEntry": 0.5299,
+      "curPrice": 0.535,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Playable to -147 (57\u00a2)",
+      "lineMoved": false,
+      "clvCents": 0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow."
+    },
+    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -1179,9 +1243,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1194,8 +1258,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44076.0582,
-          "avgPrice": 0.4299,
+          "netCost": 44191.9328,
+          "avgPrice": 0.42990000000000006,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
@@ -1384,6 +1448,58 @@
   ],
   "picks": [
     {
+      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
+      "sport": "SOCCER",
+      "eventSlug": "lal-osa-elc-2026-12-06",
+      "eventTitle": "CA Osasuna vs. Elche CF",
+      "family": "TEAM",
+      "side": "CA Osasuna",
+      "pickLabel": "CA Osasuna 3-Way ML",
+      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 30.0,
+      "nAligned": 2,
+      "totalStake": 221484.27,
+      "avgEntry": 0.5299,
+      "curPrice": 0.535,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [
+        "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+        "0xb4F978BE63cDF75554b0B46a4262a6dB597cc9A7-1779258330186"
+      ],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 10.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Playable to -147 (57\u00a2)",
+      "lineMoved": false,
+      "clvCents": 0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow."
+    },
+    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -1395,9 +1511,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1410,8 +1526,8 @@
       "whaleDetails": [
         {
           "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-          "netCost": 44076.0582,
-          "avgPrice": 0.4299,
+          "netCost": 44191.9328,
+          "avgPrice": 0.42990000000000006,
           "pickLabel": "Jaguars (+2.5)"
         },
         {
